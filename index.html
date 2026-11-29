@@ -152,7 +152,14 @@ h1{font-weight:400;letter-spacing:-.055em;line-height:1.04;font-size:clamp(44px,
 .sp-head{background:#183e34;color:#fff;padding:clamp(22px,4vw,48px)}.sp-head .eyebrow{color:#c7d9bb}.sp-head h2{font:400 clamp(32px,4.5vw,58px)/1.08 Georgia,serif;margin:10px 0}.sp-head>p:last-child{max-width:72ch;color:#e2ebe2}
 .sp-layout,.sp-options{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.3fr);gap:clamp(18px,3vw,38px)}.sp-layout,.sp-paths{padding:clamp(20px,3vw,36px)}.sp h3{font:400 1.65rem/1.2 Georgia,serif;margin-bottom:16px}.sp form label{display:block;font-weight:650;font-size:.88rem;margin:14px 0 4px}.sp select,.sp button{font:inherit;color:inherit}.sp select{width:100%;border:1px solid #91a59a;border-radius:4px;background:white;padding:10px 6px}.sp button{cursor:pointer;border:1px solid #557766;border-radius:5px;padding:9px 13px;background:white;margin-top:16px}.sp-brief{background:#edf2e8;border-left:3px solid #64806a;padding:clamp(16px,2.5vw,28px)}.sp-brief h4{margin:14px 0 4px}.sp-brief #sp-verdict{font:400 1.55rem Georgia,serif;color:#245c45}.sp-brief ul,.sp-option ol{padding-left:1.4em}.sp li+li{margin-top:5px}.sp #sp-print{background:#204b3b;color:white}.sp-options{grid-template-columns:1fr 1fr}.sp-option{border-top:2px solid #8ba28a;padding-top:12px}.sp-option h4{margin-bottom:8px}.sp-foot{padding:0 clamp(20px,3vw,36px) 24px;color:var(--muted);font-size:.88rem}
 @media(max-width:760px){.sp-layout,.sp-options{grid-template-columns:minmax(0,1fr)}}
-@media print{body{background:white}.mast,main>:not(#planner),.footer,.sp button{display:none!important}.wrap{padding:0}.sp{margin:0;border:0;overflow:visible}.sp-head,.sp-brief{background:white;color:black;padding:8px 0}.sp-head p,.sp-head .eyebrow,.sp-head>p:last-child{color:black}.sp-layout,.sp-paths{display:block;padding:10px 0}.sp form{display:grid;grid-template-columns:1fr 1.4fr;align-items:center}.sp form h3{grid-column:1/-1}.sp form label{margin:0}.sp select{appearance:none;border:0;padding:3px}.sp-foot{padding:0}.sp-brief,.sp-option{break-inside:avoid}.sp-head h2{font-size:26pt}.sp-options{display:grid;grid-template-columns:1fr 1fr}.sp-brief{border:0}}
+@media print{body{background:white}.mast,main:has(#planner:target)>:not(#planner),.footer,.sp button{display:none!important}.wrap{padding:0}.sp{margin:0;border:0;overflow:visible}.sp-head,.sp-brief{background:white;color:black;padding:8px 0}.sp-head p,.sp-head .eyebrow,.sp-head>p:last-child{color:black}.sp-layout,.sp-paths{display:block;padding:10px 0}.sp form{display:grid;grid-template-columns:1fr 1.4fr;align-items:center}.sp form h3{grid-column:1/-1}.sp form label{margin:0}.sp select{appearance:none;border:0;padding:3px}.sp-foot{padding:0}.sp-brief,.sp-option{break-inside:avoid}.sp-head h2{font-size:26pt}.sp-options{display:grid;grid-template-columns:1fr 1fr}.sp-brief{border:0}}
+
+.hero.home{display:block;max-width:900px;padding-bottom:32px}.hero.home h1{max-width:20ch}.directory{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px;margin:12px 0 24px}
+.directory a{padding:16px 0;border-top:1px solid var(--line);color:inherit;text-decoration:none}.directory strong,.directory small{display:block}.directory span{float:right;color:var(--green)}.directory small{color:var(--muted);margin-top:2px}.directory a:hover strong{text-decoration:underline}
+.back{display:none;color:var(--green);margin:22px 0 12px}.view{display:none}.view:target,.view:has(:target){display:block}main:has(.view:target,.view :target) .home{display:none}main:has(.view:target,.view :target) .back{display:inline-block}
+.view.section,.sp.view{margin-top:8px}.view .guide{margin:24px 0}.enquiry{max-width:720px;padding:30px 0}.enquiry h2{font:400 clamp(32px,5vw,55px) Georgia,serif;margin:10px 0}.enquiry .address{margin:18px 0 4px;color:var(--muted)}.enquiry>a{color:var(--green)}
+@media(max-width:580px){.directory{grid-template-columns:1fr}.directory a{padding:12px 0}}
+@media print{.back{display:none!important}}
 </style>
 </head>
 <body>
@@ -160,24 +167,27 @@ h1{font-weight:400;letter-spacing:-.055em;line-height:1.04;font-size:clamp(44px,
 <div class="wrap">
 
 <!-- ── Hero ── -->
-<header class="mast"><a class="signature" href="./">Sahir Vhora</a><nav aria-label="Main navigation"><a href="#planner">Planner</a><a href="#architecture">Approach</a><a href="#tools">Tools</a><a href="#articles">Writing</a></nav></header>
-<main><section class="hero" aria-labelledby="intro"><div><p class="eyebrow">Sahir Vhora · Technical Solution Architect</p>
+<header class="mast"><a class="signature" href="./">Sahir Vhora</a><nav aria-label="Main navigation"><a href="#home">Home</a><a href="#contact">Contact ↗</a></nav></header>
+<main id="home"><section class="hero home" aria-labelledby="intro"><div><p class="eyebrow">Sahir Vhora · Technical Solution Architect</p>
 <h1 id="intro">HR transformation across <em>SAP HCM and SAP SuccessFactors.</em></h1>
-<p class="lead">I help clients decide how HR and payroll should work across both platforms. I bring 17+ years in HR transformation and a particular interest in the places where a design decision changes someone’s working day, payslip or ability to trust the data.</p>
-<div class="actions"><a class="btn" href="#planner">Try the scenario planner ↓</a><a class="btn sec" href="https://www.linkedin.com/in/sahir-vhora-9242439/">Connect on LinkedIn ↗</a></div></div>
-<aside class="guide"><h2>Two platforms, one HR service</h2><div class="domain"><h3>SAP HCM</h3><p>Personnel administration, organisational management, payroll dependencies and the controls teams rely on today.</p></div><div class="domain"><h3>SAP SuccessFactors</h3><p>Employee Central, effective-dated changes, business rules and the integrations that carry HR decisions downstream.</p></div></aside></section>
-<section id="planner" class="sp" aria-labelledby="sp-title">
+<p class="lead">I bring 17+ years in HR transformation to the decisions that connect people data, payroll and automation. I help clients design services their HR and payroll teams can run with confidence.</p>
+<div class="actions"><a class="btn" href="#planner">Try the scenario planner →</a><a class="btn sec" href="#contact">Get in touch</a></div></div>
+</section>
+<nav class="directory home" aria-label="Explore my work"><a href="#architecture"><strong>My approach <span aria-hidden="true">↗</span></strong><small>How I design across HR and payroll</small></a><a href="#tools"><strong>Open-source tools <span aria-hidden="true">↗</span></strong><small>Explore the SuccessFactors toolkit</small></a><a href="#articles"><strong>Technical writing <span aria-hidden="true">↗</span></strong><small>Read the thinking behind the tools</small></a><a href="#projects"><strong>Other projects <span aria-hidden="true">↗</span></strong><small>Explore my work beyond HR</small></a></nav>
+<a class="back" href="#home">← Back to home</a>
+<section id="planner" class="sp view" aria-labelledby="sp-title">
 <header class="sp-head"><p class="eyebrow">Interactive workshop · Fictional UK programme</p><h2 id="sp-title">HR Transformation Scenario Planner</h2><p>Would you move core HR and payroll together? A UK employer wants Employee Central live in October. Today, SAP HCM runs payroll and sends cost postings to Finance. Explore which rollout sequence the team can support.</p></header>
 <div class="sp-layout"><form id="sp-form"><h3>Programme assumptions</h3><label for="sp-window">Payroll cutover window</label><select id="sp-window"><option value="0">Flexible payroll date</option><option value="1">Payroll change freeze at HR launch</option><option value="2">Fixed HCM retirement at HR launch</option></select><label for="sp-bridge">Employee Central to HCM interface</label><select id="sp-bridge"><option value="0">Tested end to end</option><option value="1">Designed, testing outstanding</option><option value="2">No interim interface planned</option></select><label for="sp-runs">Parallel payroll evidence</label><select id="sp-runs"><option value="0">One comparison run available</option><option value="1">Multiple reconciled runs signed off</option><option value="2">No parallel run available</option></select><label for="sp-people">Local team availability</label><select id="sp-people"><option value="0">Same leads cover HR and payroll</option><option value="1">Dedicated HR and payroll leads</option></select><button type="reset">Restore starting scenario</button></form>
 <div class="sp-brief"><h3>Design decision brief</h3><div aria-live="polite" aria-atomic="true"><h4 id="sp-verdict"></h4><p id="sp-why"></p></div><h4>Evidence and trade-offs</h4><ul id="sp-evidence"></ul><h4>What could change this decision?</h4><p id="sp-change"></p><h4>Question for design authority</h4><p id="sp-question"></p><button type="button" id="sp-print">Print or save decision brief</button></div></div>
 <div class="sp-paths"><h3>Architecture options</h3><div class="sp-options"><article class="sp-option"><h4>HR first · interim landscape</h4><ol><li>Employee Central owns HR changes.</li><li>An interim interface delivers effective-dated changes to SAP HCM Payroll. Integration support owns failed handoffs.</li><li>Payroll reconciles the run. Finance verifies the cost posting. Retire the interface after payroll moves.</li></ol></article><article class="sp-option"><h4>Coordinated wave · target landscape</h4><ol><li>Employee Central owns HR changes from cutover.</li><li>Replication delivers payroll-relevant changes to Employee Central Payroll. Integration support resolves exceptions.</li><li>Payroll signs off reconciled results and Finance verifies postings before the legacy payroll is retired.</li></ol></article></div></div><p class="sp-foot">Workshop assumptions are illustrative. Agree payroll acceptance criteria, owners and recovery plans with the client before approving either route.</p></section>
-<section class="field-notes" aria-labelledby="architecture"><h2 id="architecture">How I approach a programme</h2><p class="notes-intro">I start with the client’s operating model. Who owns the decision? When does payroll need it? Who takes over when the interface fails?</p>
+<div class="view"><section class="field-notes" aria-labelledby="architecture"><h2 id="architecture">How I approach a programme</h2><p class="notes-intro">I start with the client’s operating model. Who owns the decision? When does payroll need it? Who takes over when the interface fails?</p>
 <div class="notes-grid"><article><h3>Agree who owns each change</h3><p>For a phased rollout, I map where a hire, transfer or pay change starts, which system owns it at each stage, and where local teams still need control. That gives HR, payroll and IT a shared basis for choosing the target design.</p></article>
 <article><h3>Design around the pay cycle</h3><p>I work backwards from payroll cut-off. A design needs to account for late changes, retroactive corrections, reconciliation and the person authorised to release the run.</p></article>
 <article><h3>Automate checks people can explain</h3><p>I look for repetitive checks that software can perform consistently. Each exception should show what failed, which records are affected and who can resolve it before the next handoff.</p></article></div></section>
 <section class="decision" aria-labelledby="decision"><div><p class="eyebrow">Illustrative design decision</p><h2 id="decision">A transfer arrives after payroll cut-off.</h2></div><div><p>An employee moves to a new cost centre in Employee Central after payroll has closed in SAP HCM. HR needs the correct effective date. Payroll needs a controlled way to account for the change.</p><p>I’d bring the HR and payroll owners together to agree whether policy calls for a retroactive correction or an adjustment in the next run. Then I’d define who approves exceptions, how an unsuccessful replication is retried and what evidence confirms the posting reached the right cost centre.</p><strong>Acceptance test</strong><p>Replay the same transfer twice. Check that its effective date survives, that the adjustment appears once and that payroll can trace it back to the approved change.</p></div></section>
+<aside class="guide"><h2>Two platforms, one HR service</h2><div class="domain"><h3>SAP HCM</h3><p>Personnel administration, organisational management, payroll dependencies and the controls teams rely on today.</p></div><div class="domain"><h3>SAP SuccessFactors</h3><p>Employee Central, effective-dated changes, business rules and the integrations that carry HR decisions downstream.</p></div></aside></div>
 <!-- ── SF Tools ── -->
-<div class="section">
+<div class="section view">
   <div class="section-header">
     <h2 id="tools">Architecture tools in practice</h2>
     
@@ -290,7 +300,7 @@ h1{font-weight:400;letter-spacing:-.055em;line-height:1.04;font-size:clamp(44px,
 </div>
 
 <!-- ── Other Projects ── -->
-<div class="section">
+<div class="section view">
   <div class="section-header">
     <h2 id="projects">Beyond HR technology</h2>
   </div>
@@ -316,7 +326,7 @@ h1{font-weight:400;letter-spacing:-.055em;line-height:1.04;font-size:clamp(44px,
 </div>
 
 <!-- ── Articles ── -->
-<div class="section">
+<div class="section view">
   <div class="section-header">
     <h2 id="articles">Technical writing</h2>
   </div>
@@ -336,7 +346,7 @@ h1{font-weight:400;letter-spacing:-.055em;line-height:1.04;font-size:clamp(44px,
   </div>
 </div>
 
-</main>
+<section class="view enquiry" id="contact"><p class="eyebrow">Contact</p><h2>What are you working on?</h2><p>For an HR transformation question, a tool suggestion or a collaboration, tell me a little about your programme and the decision you’re facing.</p><div class="actions"><a class="btn" href="mailto:sahir.vhora@gmail.com?subject=HR%20transformation%20enquiry">Email Sahir ↗</a><a class="btn sec" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=sahir.vhora@gmail.com&amp;su=HR%20transformation%20enquiry">Compose in Gmail ↗</a></div><p class="address">sahir.vhora@gmail.com</p><a href="https://www.linkedin.com/in/sahir-vhora-9242439/">Connect on LinkedIn ↗</a></section></main>
 <!-- ── Footer ── -->
 <footer class="footer">
   <a href="https://github.com/SahirVhora">GitHub</a> &middot; <a href="https://www.linkedin.com/in/sahir-vhora-9242439/">LinkedIn</a><br>
