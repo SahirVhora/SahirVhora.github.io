@@ -3,21 +3,21 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sahir Vhora - SAP SuccessFactors Tools & Consulting</title>
-<meta name="description" content="Open-source SAP SuccessFactors tools for consultants: config audit, position integrity, object sync, pay transparency, AI agent governance and more.">
+<title>Sahir Vhora | Technical Solution Architect for HR Transformation</title>
+<meta name="description" content="Sahir Vhora’s approach to HR transformation across SAP HCM and SAP SuccessFactors, covering payroll, integration, data and automation.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://sahirvhora.github.io/">
 <link rel="sitemap" type="application/xml" href="sitemap.xml">
-<meta property="og:title" content="Sahir Vhora">
-<meta property="og:description" content="Open-source SAP SuccessFactors tools for consultants - config audit, position integrity, object sync, pay transparency, release tracking.">
+<meta property="og:title" content="Sahir Vhora | Technical Solution Architect for HR Transformation">
+<meta property="og:description" content="Sahir Vhora’s approach to HR transformation across SAP HCM and SAP SuccessFactors, covering payroll, integration, data and automation.">
 <meta property="og:image" content="https://sahirvhora.github.io/images/sf-compass.png">
 <meta property="og:url" content="https://sahirvhora.github.io/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Sahir Vhora - SAP SuccessFactors Tools & Consulting">
+<meta name="twitter:title" content="Sahir Vhora | Technical Solution Architect for HR Transformation">
 <meta name="twitter:image" content="https://sahirvhora.github.io/images/sf-compass.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","@id":"https://sahirvhora.github.io/#person","name":"Sahir Vhora","url":"https://sahirvhora.github.io/","jobTitle":"SAP SuccessFactors Employee Central consultant","sameAs":["https://github.com/SahirVhora"]}
+{"@context":"https://schema.org","@type":"Person","@id":"https://sahirvhora.github.io/#person","name":"Sahir Vhora","url":"https://sahirvhora.github.io/","jobTitle":"Technical Solution Architect for HR Transformation","sameAs":["https://github.com/SahirVhora"]}
 </script>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔧</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -146,6 +146,7 @@ h1{font-weight:400;letter-spacing:-.055em;line-height:1.04;font-size:clamp(44px,
 .notes-grid h3{font:400 1.45rem/1.2 Georgia,serif}.notes-grid p{font-size:.94rem;margin:12px 0 18px}
 .notes-grid a{color:var(--blue);font-weight:600;font-size:.9rem;margin-top:auto;text-underline-offset:4px}
 @media(max-width:760px){.notes-grid{grid-template-columns:1fr}.mast{flex-wrap:wrap;row-gap:8px}.mast nav{flex-wrap:wrap}}
+.hero h1{font-size:clamp(40px,4.9vw,66px)}.hero h1 em{display:block}.domain{border-top:1px solid #57776b;padding:16px 0 4px;margin-top:12px}.domain h3{font-size:1.1rem}.domain p{font-size:.94rem;color:#dbe6dc;margin-top:5px}.decision{margin:42px 0;padding:clamp(24px,4vw,50px);background:#e7eee3;display:grid;grid-template-columns:1fr 1.4fr;gap:32px}.decision h2{font:400 clamp(30px,4vw,47px)/1.08 Georgia,serif;margin-top:12px}.decision p+p,.decision strong{display:block;margin-top:14px}.catalog-intro{max-width:78ch;color:var(--muted);margin:0 0 22px}.notes-grid article p:last-child{margin-bottom:0}@media(max-width:760px){.decision{grid-template-columns:1fr;gap:18px}}
 </style>
 </head>
 <body>
@@ -153,40 +154,24 @@ h1{font-weight:400;letter-spacing:-.055em;line-height:1.04;font-size:clamp(44px,
 <div class="wrap">
 
 <!-- ── Hero ── -->
-<header class="mast"><a class="signature" href="./">Sahir Vhora</a><nav aria-label="Main navigation"><a href="#field-notes">Field notes</a><a href="#tools">Tools</a><a href="#projects">Projects</a><a href="#articles">Articles</a></nav></header>
-<main><div class="hero">
-  <div><p class="eyebrow">SAP SuccessFactors · Open source</p>
-    <h1>Tools for the work behind <em>Employee Central.</em></h1>
-    <p class="lead">I’m Sahir Vhora, a data migration lead. I build tools for the questions that come up in delivery: Which positions have invalid references? What changed between tenants? What needs testing before the next release?</p>
-    <div class="actions"><a class="btn" href="#tools">Explore the tools ↓</a><a class="btn sec" href="https://github.com/SahirVhora">GitHub profile ↗</a></div>
-  </div>
-  <aside class="guide"><h2>What are you working on?</h2>
-  <a href="#positions"><small>Data migration</small>Check position records <b>↘</b></a>
-  <a href="#config"><small>Configuration</small>Compare two tenants <b>↘</b></a>
-  <a href="#release"><small>Release planning</small>Review upcoming changes <b>↘</b></a></aside>
-</div>
-<section class="field-notes" aria-labelledby="field-notes">
-  <h2 id="field-notes">Field notes from migration work</h2>
-  <p class="notes-intro">Three examples of where to start, what to look for, and what to do with the result.</p>
-  <div class="notes-grid">
-    <article><h3>Will the target accept our data?</h3>
-      <p>Suppose an assignment ID allows 100 characters in the source tenant and only 32 in the target. Config Compare flags the difference. Check how many actual IDs exceed 32 before deciding whether to change the field or revise the mapping.</p>
-      <a href="https://github.com/SahirVhora/sf-config-compare#explainable-migration-readiness-analysis">See the example finding →</a></article>
-    <article><h3>Why do these positions keep failing?</h3>
-      <p>If several positions point to the same invalid cost centre, reviewing each row separately repeats the investigation. Use the Position Integrity Checker’s grouped findings to trace the shared reference, then ask the data owner whether the correction belongs on the positions or the foundation object.</p>
-      <a href="https://github.com/SahirVhora/sf-position-integrity-checker">Explore the position checks →</a></article>
-    <article><h3>What belongs in our release test plan?</h3>
-      <p>For a team running Employee Central and Payroll, start by selecting those modules and the release in Impact Brief. Review the “Should Test” items with process owners, agree which payroll scenarios to rerun, and save the brief as a PDF for the test-planning meeting.</p>
-      <a href="https://sahirvhora.github.io/sf-impact-brief/">Build a release brief →</a></article>
-  </div>
-</section>
+<header class="mast"><a class="signature" href="./">Sahir Vhora</a><nav aria-label="Main navigation"><a href="#architecture">Approach</a><a href="#tools">Tools</a><a href="#articles">Writing</a></nav></header>
+<main><section class="hero" aria-labelledby="intro"><div><p class="eyebrow">Sahir Vhora · Technical Solution Architect</p>
+<h1 id="intro">HR transformation across <em>SAP HCM and SAP SuccessFactors.</em></h1>
+<p class="lead">I help clients decide how HR and payroll should work across both platforms. I bring 17+ years in HR transformation and a particular interest in the places where a design decision changes someone’s working day, payslip or ability to trust the data.</p>
+<div class="actions"><a class="btn" href="#architecture">Explore my approach ↓</a><a class="btn sec" href="https://www.linkedin.com/in/sahir-vhora-9242439/">Connect on LinkedIn ↗</a></div></div>
+<aside class="guide"><h2>Two platforms, one HR service</h2><div class="domain"><h3>SAP HCM</h3><p>Personnel administration, organisational management, payroll dependencies and the controls teams rely on today.</p></div><div class="domain"><h3>SAP SuccessFactors</h3><p>Employee Central, effective-dated changes, business rules and the integrations that carry HR decisions downstream.</p></div></aside></section>
+<section class="field-notes" aria-labelledby="architecture"><h2 id="architecture">How I approach a programme</h2><p class="notes-intro">I start with the client’s operating model. Who owns the decision? When does payroll need it? Who takes over when the interface fails?</p>
+<div class="notes-grid"><article><h3>Agree who owns each change</h3><p>For a phased rollout, I map where a hire, transfer or pay change starts, which system owns it at each stage, and where local teams still need control. That gives HR, payroll and IT a shared basis for choosing the target design.</p></article>
+<article><h3>Design around the pay cycle</h3><p>I work backwards from payroll cut-off. A design needs to account for late changes, retroactive corrections, reconciliation and the person authorised to release the run.</p></article>
+<article><h3>Automate checks people can explain</h3><p>I look for repetitive checks that software can perform consistently. Each exception should show what failed, which records are affected and who can resolve it before the next handoff.</p></article></div></section>
+<section class="decision" aria-labelledby="decision"><div><p class="eyebrow">Illustrative design decision</p><h2 id="decision">A transfer arrives after payroll cut-off.</h2></div><div><p>An employee moves to a new cost centre in Employee Central after payroll has closed in SAP HCM. HR needs the correct effective date. Payroll needs a controlled way to account for the change.</p><p>I’d bring the HR and payroll owners together to agree whether policy calls for a retroactive correction or an adjustment in the next run. Then I’d define who approves exceptions, how an unsuccessful replication is retried and what evidence confirms the posting reached the right cost centre.</p><strong>Acceptance test</strong><p>Replay the same transfer twice. Check that its effective date survives, that the adjustment appears once and that payroll can trace it back to the approved change.</p></div></section>
 <!-- ── SF Tools ── -->
 <div class="section">
   <div class="section-header">
-    <h2 id="tools">SuccessFactors tools</h2>
+    <h2 id="tools">Architecture tools in practice</h2>
     
   </div>
-  <div class="card-grid">
+  <p class="catalog-intro">These open-source SuccessFactors projects show how I turn recurring delivery questions into repeatable checks. Start with Config Compare for tenant differences, Position Integrity Checker for organisational data, or Impact Brief for release planning.</p><div class="card-grid">
 
     <div class="card">
       <img class="card-img" src="images/sf-compass.png" alt="SF Compass screenshot" loading="lazy">
@@ -296,7 +281,7 @@ h1{font-weight:400;letter-spacing:-.055em;line-height:1.04;font-size:clamp(44px,
 <!-- ── Other Projects ── -->
 <div class="section">
   <div class="section-header">
-    <h2 id="projects">Other projects</h2>
+    <h2 id="projects">Beyond HR technology</h2>
   </div>
   <div class="project-list">
     <a href="https://sahirvhora.github.io/ai-yesterday" class="project-item">
@@ -322,7 +307,7 @@ h1{font-weight:400;letter-spacing:-.055em;line-height:1.04;font-size:clamp(44px,
 <!-- ── Articles ── -->
 <div class="section">
   <div class="section-header">
-    <h2 id="articles">Articles</h2>
+    <h2 id="articles">Technical writing</h2>
   </div>
   <div class="article-list">
     <a href="https://www.linkedin.com/feed/update/urn:li:activity:7471120571628642304/" class="article-item">
@@ -344,7 +329,7 @@ h1{font-weight:400;letter-spacing:-.055em;line-height:1.04;font-size:clamp(44px,
 <!-- ── Footer ── -->
 <footer class="footer">
   <a href="https://github.com/SahirVhora">GitHub</a> &middot; <a href="https://www.linkedin.com/in/sahir-vhora-9242439/">LinkedIn</a><br>
-  Sahir Vhora · SAP SuccessFactors &amp; open-source software
+  Sahir Vhora · Technical Solution Architect · SAP HCM &amp; SAP SuccessFactors
 </footer>
 
 </div>
