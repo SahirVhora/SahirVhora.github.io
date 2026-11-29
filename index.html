@@ -120,6 +120,24 @@ a.btn.sec:hover { border-color:var(--gold); color:var(--gold); }
 /* ── Responsive ── */
 @media (max-width:860px){ .hero{grid-template-columns:1fr} .wrap{padding:30px 16px} }
 @media (max-width:640px){ .card-grid{grid-template-columns:1fr} }
+/* Editorial palette and task navigation */
+:root{color-scheme:light;--text:#172e2a;--muted:#4d625c;--line:#ccd6cc;--panel2:#edf2ea;--blue:#175e4a;--green:#225d48;--gold:#77531b}
+body{background:#f7f7ef}
+.wrap{padding-top:0}
+.mast,.mast nav{display:flex;align-items:center;gap:clamp(14px,3vw,36px)}
+.mast{justify-content:space-between;padding:22px 0;border-bottom:1px solid var(--line)}
+.mast a{color:inherit;text-decoration:none}.mast nav a{font-size:.9rem}.mast a:hover{text-decoration:underline}
+.signature,.guide h2,h1,.section-header h2{font-family:Georgia,serif}
+.signature{font-size:1.4rem}.hero{padding:clamp(38px,6vw,82px) 0;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(24px,6vw,80px)}
+h1{font-weight:400;letter-spacing:-.055em;line-height:1.04;font-size:clamp(44px,5.7vw,78px)}h1 em{color:#386a52}
+.lead{font-size:1.05rem;max-width:58ch}.eyebrow{font-size:.72rem}.actions .btn{border-radius:5px}.actions .btn:first-child{color:white}
+.guide{background:#193e34;color:#fff;padding:clamp(20px,3vw,38px);border-radius:4px}.guide h2{font-weight:400;font-size:1.7rem;margin-bottom:16px}.guide a{display:block;position:relative;border-top:1px solid #557267;color:inherit;padding:12px 25px 12px 0;text-decoration:none}.guide small{display:block;color:#c7d9c6;font-size:.77rem}.guide b{position:absolute;right:2px;top:40%}.guide a:hover{text-decoration:underline}
+.section-header h2{font-weight:400;font-size:clamp(28px,4vw,44px);letter-spacing:-.035em}
+.card,.article-item,.project-item{background:#fffefa;border-radius:7px;box-shadow:none}.card-body{padding:20px}.card-body h3{font-size:1.15rem}.card-body .tags span,.count{background:#edf2ea;color:#385747}.card-body .links{justify-content:space-between}
+:target{scroll-margin-top:20px}.card:target{outline:2px solid var(--green)}a:focus-visible{outline:3px solid #b87927;outline-offset:3px}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.guide{max-width:none}.wrap{padding-top:0}}
+@media(max-width:380px){.signature{font-size:1.12rem}.mast nav{gap:10px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.card:hover,.project-item:hover,.article-item:hover{transform:none}}
 </style>
 </head>
 <body>
@@ -127,24 +145,22 @@ a.btn.sec:hover { border-color:var(--gold); color:var(--gold); }
 <div class="wrap">
 
 <!-- ── Hero ── -->
-<div class="hero">
-  <div>
-    <div class="eyebrow">SAP SuccessFactors Consultant - Tool Builder</div>
-    <h1>Sahir <span class="gold">Vhora</span></h1>
-    <div class="lead">Build open-source tools that help SAP SuccessFactors consultants work faster - config audits, position integrity, object sync, pay transparency, and release tracking. No fluff, no vendor lock-in.</div>
-    <div class="actions">
-      <a href="https://github.com/SahirVhora" class="btn">GitHub</a>
-      <a href="https://www.linkedin.com/in/sahir-vhora-9242439/" class="btn sec">LinkedIn</a>
-      <a href="https://sahirvhora.github.io/ai-yesterday" class="btn sec">AI Yesterday</a>
-    </div>
+<header class="mast"><a class="signature" href="./">Sahir Vhora</a><nav aria-label="Main navigation"><a href="#tools">Tools</a><a href="#projects">Projects</a><a href="#articles">Articles</a></nav></header>
+<main><div class="hero">
+  <div><p class="eyebrow">SAP SuccessFactors · Open source</p>
+    <h1>Tools for the work behind <em>Employee Central.</em></h1>
+    <p class="lead">I’m Sahir Vhora, a data migration lead. I build tools for the questions that come up in delivery: Which positions have invalid references? What changed between tenants? What needs testing before the next release?</p>
+    <div class="actions"><a class="btn" href="#tools">Explore the tools ↓</a><a class="btn sec" href="https://github.com/SahirVhora">GitHub profile ↗</a></div>
   </div>
-  <div></div>
+  <aside class="guide"><h2>What are you working on?</h2>
+  <a href="#positions"><small>Data migration</small>Check position records <b>↘</b></a>
+  <a href="#config"><small>Configuration</small>Compare two tenants <b>↘</b></a>
+  <a href="#release"><small>Release planning</small>Review upcoming changes <b>↘</b></a></aside>
 </div>
-
 <!-- ── SF Tools ── -->
 <div class="section">
   <div class="section-header">
-    <h2>SF Tools</h2>
+    <h2 id="tools">SuccessFactors tools</h2>
     <span class="count">9</span>
   </div>
   <div class="card-grid">
@@ -153,29 +169,29 @@ a.btn.sec:hover { border-color:var(--gold); color:var(--gold); }
       <img class="card-img" src="images/sf-compass.png" alt="SF Compass screenshot" loading="lazy">
       <div class="card-body">
         <h3>SF Compass</h3>
-        <div class="desc">94 feasibility scenarios across 8 SF modules. Client-safe answers during workshops. Zero deps, single HTML file.</div>
+        <div class="desc">Explore 94 feasibility scenarios across eight SuccessFactors modules to prepare for design workshops.</div>
         <div class="tags"><span>HTML</span><span>JS</span></div>
-        <div class="links"><a href="https://github.com/SahirVhora/sf-compass">Repo &rarr;</a> <a href="https://sahirvhora.github.io/sf-compass/">Live &rarr;</a></div>
+        <div class="links"><a href="https://github.com/SahirVhora/sf-compass">Source code</a> <a href="https://sahirvhora.github.io/sf-compass/">Open tool ↗</a></div>
       </div>
     </div>
 
-    <div class="card">
+    <div class="card" id="release">
       <img class="card-img" src="images/sf-release-update.png" alt="Release Tracker screenshot" loading="lazy">
       <div class="card-body">
         <h3>Release Tracker</h3>
-        <div class="desc">Live tracker for 1H/2H SAP SF release changes. Impact-classified, plain-English summaries, always current.</div>
+        <div class="desc">Review half-yearly SuccessFactors releases and use impact summaries to prioritise testing.</div>
         <div class="tags"><span>Python</span><span>Playwright</span><span>HTML</span></div>
-        <div class="links"><a href="https://github.com/SahirVhora/sf-release-update">Repo &rarr;</a> <a href="https://sahirvhora.github.io/sf-release-update/">Live &rarr;</a></div>
+        <div class="links"><a href="https://github.com/SahirVhora/sf-release-update">Source code</a> <a href="https://sahirvhora.github.io/sf-release-update/">Open tool ↗</a></div>
       </div>
     </div>
 
-    <div class="card">
+    <div class="card" id="positions">
       <img class="card-img" src="images/sf-position-integrity-checker.png" alt="Position Integrity Checker screenshot" loading="lazy">
       <div class="card-body">
         <h3>Position Integrity Checker</h3>
         <div class="desc">Validate position data against foundation objects. HTML/Excel reports, configurable rules, OData v2.</div>
         <div class="tags"><span>Python</span><span>Flask</span><span>OData</span></div>
-        <div class="links"><a href="https://github.com/SahirVhora/sf-position-integrity-checker">Repo &rarr;</a> <a href="https://sahirvhora.github.io/sf-position-integrity-checker/">Demo &rarr;</a></div>
+        <div class="links"><a href="https://github.com/SahirVhora/sf-position-integrity-checker">Source code</a> <a href="https://sahirvhora.github.io/sf-position-integrity-checker/">View demo ↗</a></div>
       </div>
     </div>
 
@@ -185,17 +201,17 @@ a.btn.sec:hover { border-color:var(--gold); color:var(--gold); }
         <h3>ObjectSync</h3>
         <div class="desc">Sync OM foundation objects PRD to Dev via OData v2. CLI + Python lib + web UI for safe controlled syncs.</div>
         <div class="tags"><span>Python</span><span>Flask</span><span>CLI</span></div>
-        <div class="links"><a href="https://github.com/SahirVhora/sf-object-sync">Repo &rarr;</a> <a href="https://sahirvhora.github.io/sf-object-sync/">Demo &rarr;</a></div>
+        <div class="links"><a href="https://github.com/SahirVhora/sf-object-sync">Source code</a> <a href="https://sahirvhora.github.io/sf-object-sync/">View demo ↗</a></div>
       </div>
     </div>
 
-    <div class="card">
+    <div class="card" id="config">
       <img class="card-img" src="images/sf-config-compare.png" alt="Config Compare screenshot" loading="lazy">
       <div class="card-body">
         <h3>Config Compare</h3>
         <div class="desc">Compare metadata and picklists across tenants. Diff reports for before/after change tracking.</div>
         <div class="tags"><span>Python</span><span>HTML</span></div>
-        <div class="links"><a href="https://github.com/SahirVhora/sf-config-compare">Repo &rarr;</a> <a href="https://sahirvhora.github.io/sf-config-compare/">Demo &rarr;</a></div>
+        <div class="links"><a href="https://github.com/SahirVhora/sf-config-compare">Source code</a> <a href="https://sahirvhora.github.io/sf-config-compare/">View demo ↗</a></div>
       </div>
     </div>
 
@@ -205,7 +221,7 @@ a.btn.sec:hover { border-color:var(--gold); color:var(--gold); }
         <h3>Impact Brief</h3>
         <div class="desc">Personalised release impact briefs. Pick modules, get tiered action plan: Must Act / Should Test / Nice To Know.</div>
         <div class="tags"><span>HTML</span><span>JS</span></div>
-        <div class="links"><a href="https://github.com/SahirVhora/sf-impact-brief">Repo &rarr;</a> <a href="https://sahirvhora.github.io/sf-impact-brief/">Demo &rarr;</a></div>
+        <div class="links"><a href="https://github.com/SahirVhora/sf-impact-brief">Source code</a> <a href="https://sahirvhora.github.io/sf-impact-brief/">View demo ↗</a></div>
       </div>
     </div>
 
@@ -215,7 +231,7 @@ a.btn.sec:hover { border-color:var(--gold); color:var(--gold); }
         <h3>Pay Transparency</h3>
         <div class="desc">EU Pay Transparency Directive readiness. Pay range disclosure, Article 9 reporting, evidence workflows.</div>
         <div class="tags"><span>Python</span><span>HTML</span><span>EU</span></div>
-        <div class="links"><a href="https://github.com/SahirVhora/sf-pay-transparency">Repo &rarr;</a> <a href="https://sahirvhora.github.io/sf-pay-transparency/">Demo &rarr;</a></div>
+        <div class="links"><a href="https://github.com/SahirVhora/sf-pay-transparency">Source code</a> <a href="https://sahirvhora.github.io/sf-pay-transparency/">View demo ↗</a></div>
       </div>
     </div>
 
@@ -225,7 +241,7 @@ a.btn.sec:hover { border-color:var(--gold); color:var(--gold); }
         <h3>Agent Workforce</h3>
         <div class="desc">Govern AI agents in SuccessFactors like workers. Data model, 15 checks mapped to the EU AI Act, free HR audit checklist.</div>
         <div class="tags"><span>Python</span><span>EU AI Act</span><span>MDF</span></div>
-        <div class="links"><a href="https://github.com/SahirVhora/sf-agent-workforce">Repo &rarr;</a> <a href="https://sahirvhora.github.io/sf-agent-workforce/">Live &rarr;</a></div>
+        <div class="links"><a href="https://github.com/SahirVhora/sf-agent-workforce">Source code</a> <a href="https://sahirvhora.github.io/sf-agent-workforce/">Open tool ↗</a></div>
       </div>
     </div>
 
@@ -235,7 +251,7 @@ a.btn.sec:hover { border-color:var(--gold); color:var(--gold); }
         <h3>Value Navigator</h3>
         <div class="desc">Interactive consulting framework for EC, Compensation, and Performance & Goals value realisation.</div>
         <div class="tags"><span>HTML</span><span>JS</span></div>
-        <div class="links"><a href="https://github.com/SahirVhora/sf-value-navigator">Repo &rarr;</a> <a href="https://sahirvhora.github.io/sf-value-navigator/">Demo &rarr;</a></div>
+        <div class="links"><a href="https://github.com/SahirVhora/sf-value-navigator">Source code</a> <a href="https://sahirvhora.github.io/sf-value-navigator/">View demo ↗</a></div>
       </div>
     </div>
 
@@ -245,7 +261,7 @@ a.btn.sec:hover { border-color:var(--gold); color:var(--gold); }
         <h3>Agent Skills</h3>
         <div class="desc">AI skills for SF consultants: config health, migration readiness, position audit, HR transformation workflows.</div>
         <div class="tags"><span>AI</span><span>Skills</span></div>
-        <div class="links"><a href="https://github.com/SahirVhora/sf-agent-skills">Repo &rarr;</a> <a href="https://sahirvhora.github.io/sf-agent-skills/">Site &rarr;</a></div>
+        <div class="links"><a href="https://github.com/SahirVhora/sf-agent-skills">Source code</a> <a href="https://sahirvhora.github.io/sf-agent-skills/">Site &rarr;</a></div>
       </div>
     </div>
 
@@ -257,7 +273,7 @@ a.btn.sec:hover { border-color:var(--gold); color:var(--gold); }
 <!-- ── Other Projects ── -->
 <div class="section">
   <div class="section-header">
-    <h2>Other Projects</h2>
+    <h2 id="projects">Other projects</h2>
   </div>
   <div class="project-list">
     <a href="https://sahirvhora.github.io/ai-yesterday" class="project-item">
@@ -283,7 +299,7 @@ a.btn.sec:hover { border-color:var(--gold); color:var(--gold); }
 <!-- ── Articles ── -->
 <div class="section">
   <div class="section-header">
-    <h2>Articles</h2>
+    <h2 id="articles">Articles</h2>
   </div>
   <div class="article-list">
     <a href="https://www.linkedin.com/feed/update/urn:li:activity:7471120571628642304/" class="article-item">
@@ -301,10 +317,11 @@ a.btn.sec:hover { border-color:var(--gold); color:var(--gold); }
   </div>
 </div>
 
+</main>
 <!-- ── Footer ── -->
 <footer class="footer">
   <a href="https://github.com/SahirVhora">GitHub</a> &middot; <a href="https://www.linkedin.com/in/sahir-vhora-9242439/">LinkedIn</a><br>
-  Built with intent. No trackers. No sign-ups.
+  Sahir Vhora · SAP SuccessFactors &amp; open-source software
 </footer>
 
 </div>
