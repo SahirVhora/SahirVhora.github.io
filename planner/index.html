@@ -1,0 +1,221 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Would you move HR and payroll together? | Sahir Vhora</title><link rel="canonical" href="https://sahirvhora.github.io/planner/"><meta name="description" content="Compare a phased HR launch with a coordinated payroll cutover and share your design decision brief."><meta property="og:type" content="article"><meta property="og:title" content="Would you move HR and payroll together?"><meta property="og:description" content="Compare a phased HR launch with a coordinated payroll cutover and share your design decision brief."><meta property="og:url" content="https://sahirvhora.github.io/planner/"><meta property="og:image" content="https://sahirvhora.github.io/images/planner-share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Would you move HR and payroll together? — Sahir Vhora"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://sahirvhora.github.io/images/planner-share.png"><style>
+:root { color-scheme:dark; --bg:#07101d; --panel:#101927; --panel2:#152338; --line:#29394f; --text:#edf4ff; --muted:#a6b4c7; --blue:#60a5fa; --green:#34d399; --red:#fb7185; --gold:#fbbf24; --purple:#c084fc; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body {
+  margin:0;
+  font-family:Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background:radial-gradient(circle at 80% 0%, #21446f 0, var(--bg) 42%);
+  color:var(--text); line-height:1.55; min-height:100vh;
+}
+.wrap { max-width:1200px; margin:0 auto; padding:46px 22px; }
+
+/* ── Hero ── */
+.hero { display:grid; grid-template-columns:1.1fr .9fr; gap:26px; align-items:center; }
+.eyebrow { color:var(--green); text-transform:uppercase; letter-spacing:.14em; font-size:13px; font-weight:800; }
+h1 { margin:12px 0 16px; font-size:clamp(34px,6vw,64px); line-height:1; font-weight:700; letter-spacing:-.02em; }
+h1 .gold { color:var(--gold); }
+.lead { color:var(--muted); font-size:20px; max-width:760px; }
+.actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:26px; }
+a.btn { color:#06101d; background:var(--green); padding:12px 20px; border-radius:10px; text-decoration:none; font-weight:700; font-size:14px; transition:.2s; }
+a.btn:hover { filter:brightness(1.15); }
+a.btn.sec { color:var(--text); background:transparent; border:1px solid var(--line); }
+a.btn.sec:hover { border-color:var(--gold); color:var(--gold); }
+
+/* ── Section ── */
+.section { margin-top:44px; }
+.section-header { display:flex; align-items:center; gap:12px; margin-bottom:18px; }
+.section-header h2 { font-size:clamp(20px,3vw,28px); font-weight:700; }
+.section-header .count {
+  font-size:12px; color:var(--muted); font-weight:700; background:var(--panel2);
+  padding:3px 10px; border-radius:8px; border:1px solid var(--line);
+}
+
+/* ── Tool cards ── */
+.card-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:18px; }
+.card {
+  background:linear-gradient(180deg,var(--panel),#0b1422); border:1px solid var(--line);
+  border-radius:18px; overflow:hidden; transition:all .3s;
+  display:flex; flex-direction:column; box-shadow:0 20px 60px rgba(0,0,0,.25);
+}
+.card:hover { border-color:var(--gold); transform:translateY(-3px); }
+.card-img {
+  width:100%; height:160px; object-fit:cover; object-position:top;
+  border-bottom:1px solid var(--line); display:block; background:var(--panel2);
+}
+.card-body { padding:16px 18px 18px; display:flex; flex-direction:column; flex:1; }
+.card-body h3 { font-size:16px; font-weight:700; }
+.card-body .desc { font-size:14px; color:var(--muted); margin-top:6px; flex:1; }
+.card-body .tags { margin-top:10px; display:flex; gap:5px; flex-wrap:wrap; }
+.card-body .tags span {
+  font-size:11px; padding:3px 8px; border-radius:6px; font-weight:700; letter-spacing:.04em;
+  background:#09101c; border:1px solid var(--line); color:var(--muted);
+  font-family:"Cascadia Code","Fira Code",monospace;
+}
+.card-body .links { margin-top:14px; display:flex; gap:14px; font-size:13px; }
+.card-body .links a { color:var(--blue); text-decoration:none; font-weight:600; }
+.card-body .links a:hover { color:var(--gold); text-decoration:underline; }
+
+/* ── Project list ── */
+.project-list { display:flex; flex-direction:column; gap:10px; }
+.project-item {
+  display:flex; align-items:center; justify-content:space-between;
+  background:linear-gradient(180deg,var(--panel),#0b1422); border:1px solid var(--line);
+  border-radius:14px; padding:14px 18px; transition:all .25s;
+  text-decoration:none; color:inherit; box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+.project-item:hover { border-color:var(--gold); transform:translateY(-1px); }
+.project-item .left { display:flex; align-items:center; gap:14px; }
+.project-item .emoji { font-size:22px; line-height:1; }
+.project-item .name { font-weight:600; font-size:15px; }
+.project-item .brief { font-size:13px; color:var(--muted); margin-top:1px; }
+.project-item .arrow { color:var(--muted); font-size:16px; }
+
+/* ── Articles ── */
+.article-list { display:flex; flex-direction:column; gap:8px; }
+.article-item {
+  display:block; padding:14px 18px; border:1px solid var(--line);
+  border-radius:14px; background:linear-gradient(180deg,var(--panel),#0b1422);
+  text-decoration:none; color:inherit; transition:all .25s;
+}
+.article-item:hover { border-color:var(--gold); transform:translateY(-1px); }
+.article-item .a-title { font-weight:600; font-size:15px; }
+.article-item .a-meta { font-size:13px; color:var(--muted); margin-top:3px; }
+.article-item .a-meta .tag {
+  display:inline-block; font-size:11px; font-weight:700; padding:2px 8px;
+  border-radius:6px; background:var(--panel2); border:1px solid var(--line);
+  color:var(--green); margin-right:6px;
+}
+
+/* ── Footer ── */
+.footer { text-align:center; padding:48px 0 16px; color:var(--muted); font-size:13px; }
+.footer a { color:var(--blue); text-decoration:none; font-weight:600; }
+.footer a:hover { color:var(--gold); text-decoration:underline; }
+
+/* ── Responsive ── */
+@media (max-width:860px){ .hero{grid-template-columns:1fr} .wrap{padding:30px 16px} }
+@media (max-width:640px){ .card-grid{grid-template-columns:1fr} }
+/* Editorial palette and task navigation */
+:root{color-scheme:light;--text:#172e2a;--muted:#4d625c;--line:#ccd6cc;--panel2:#edf2ea;--blue:#175e4a;--green:#225d48;--gold:#77531b}
+body{background:#f7f7ef}
+.wrap{padding-top:0}
+.mast,.mast nav{display:flex;align-items:center;gap:clamp(14px,3vw,36px)}
+.mast{justify-content:space-between;padding:22px 0;border-bottom:1px solid var(--line)}
+.mast a{color:inherit;text-decoration:none}.mast nav a{font-size:.9rem}.mast a:hover{text-decoration:underline}
+.signature,.guide h2,h1,.section-header h2{font-family:Georgia,serif}
+.signature{font-size:1.4rem}.hero{padding:clamp(38px,6vw,82px) 0;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(24px,6vw,80px)}
+h1{font-weight:400;letter-spacing:-.055em;line-height:1.04;font-size:clamp(44px,5.7vw,78px)}h1 em{color:#386a52}
+.lead{font-size:1.05rem;max-width:58ch}.eyebrow{font-size:.72rem}.actions .btn{border-radius:5px}.actions .btn:first-child{color:white}
+.guide{background:#193e34;color:#fff;padding:clamp(20px,3vw,38px);border-radius:4px}.guide h2{font-weight:400;font-size:1.7rem;margin-bottom:16px}.guide a{display:block;position:relative;border-top:1px solid #557267;color:inherit;padding:12px 25px 12px 0;text-decoration:none}.guide small{display:block;color:#c7d9c6;font-size:.77rem}.guide b{position:absolute;right:2px;top:40%}.guide a:hover{text-decoration:underline}
+.section-header h2{font-weight:400;font-size:clamp(28px,4vw,44px);letter-spacing:-.035em}
+.card,.article-item,.project-item{background:#fffefa;border-radius:7px;box-shadow:none}.card-body{padding:20px}.card-body h3{font-size:1.15rem}.card-body .tags span,.count{background:#edf2ea;color:#385747}.card-body .links{justify-content:space-between}
+:target{scroll-margin-top:20px}.card:target{outline:2px solid var(--green)}a:focus-visible{outline:3px solid #b87927;outline-offset:3px}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.guide{max-width:none}.wrap{padding-top:0}}
+@media(max-width:380px){.signature{font-size:1.12rem}.mast nav{gap:10px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.card:hover,.project-item:hover,.article-item:hover{transform:none}}
+.field-notes{border-block:1px solid var(--line);padding:clamp(26px,4vw,48px) 0}
+.field-notes h2{font:400 clamp(28px,4vw,44px)/1.15 Georgia,serif;letter-spacing:-.035em}
+.notes-intro,.notes-grid p{color:var(--muted)}.notes-intro{margin:.6rem 0 1.5rem}
+.notes-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.notes-grid article{display:flex;flex-direction:column;align-items:flex-start;border-top:2px solid #849f88;padding-top:16px}
+.notes-grid h3{font:400 1.45rem/1.2 Georgia,serif}.notes-grid p{font-size:.94rem;margin:12px 0 18px}
+.notes-grid a{color:var(--blue);font-weight:600;font-size:.9rem;margin-top:auto;text-underline-offset:4px}
+@media(max-width:760px){.notes-grid{grid-template-columns:1fr}.mast{flex-wrap:wrap;row-gap:8px}.mast nav{flex-wrap:wrap}}
+.hero h1{font-size:clamp(40px,4.9vw,66px)}.hero h1 em{display:block}.domain{border-top:1px solid #57776b;padding:16px 0 4px;margin-top:12px}.domain h3{font-size:1.1rem}.domain p{font-size:.94rem;color:#dbe6dc;margin-top:5px}.decision{margin:42px 0;padding:clamp(24px,4vw,50px);background:#e7eee3;display:grid;grid-template-columns:1fr 1.4fr;gap:32px}.decision h2{font:400 clamp(30px,4vw,47px)/1.08 Georgia,serif;margin-top:12px}.decision p+p,.decision strong{display:block;margin-top:14px}.catalog-intro{max-width:78ch;color:var(--muted);margin:0 0 22px}.notes-grid article p:last-child{margin-bottom:0}@media(max-width:760px){.decision{grid-template-columns:1fr;gap:18px}}
+
+.sp{margin:48px 0;background:#fffeF8;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.sp-head{background:#183e34;color:#fff;padding:clamp(22px,4vw,48px)}.sp-head .eyebrow{color:#c7d9bb}.sp-head h2{font:400 clamp(32px,4.5vw,58px)/1.08 Georgia,serif;margin:10px 0}.sp-head>p:last-child{max-width:72ch;color:#e2ebe2}
+.sp-layout,.sp-options{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.3fr);gap:clamp(18px,3vw,38px)}.sp-layout,.sp-paths{padding:clamp(20px,3vw,36px)}.sp h3{font:400 1.65rem/1.2 Georgia,serif;margin-bottom:16px}.sp form label{display:block;font-weight:650;font-size:.88rem;margin:14px 0 4px}.sp select,.sp button{font:inherit;color:inherit}.sp select{width:100%;border:1px solid #91a59a;border-radius:4px;background:white;padding:10px 6px}.sp button{cursor:pointer;border:1px solid #557766;border-radius:5px;padding:9px 13px;background:white;margin-top:16px}.sp-brief{background:#edf2e8;border-left:3px solid #64806a;padding:clamp(16px,2.5vw,28px)}.sp-brief h4{margin:14px 0 4px}.sp-brief #sp-verdict{font:400 1.55rem Georgia,serif;color:#245c45}.sp-brief ul,.sp-option ol{padding-left:1.4em}.sp li+li{margin-top:5px}.sp #sp-print{background:#204b3b;color:white}.sp-options{grid-template-columns:1fr 1fr}.sp-option{border-top:2px solid #8ba28a;padding-top:12px}.sp-option h4{margin-bottom:8px}.sp-foot{padding:0 clamp(20px,3vw,36px) 24px;color:var(--muted);font-size:.88rem}
+@media(max-width:760px){.sp-layout,.sp-options{grid-template-columns:minmax(0,1fr)}}
+@media print{body{background:white}.mast,main:has(#planner:target)>:not(#planner),.footer,.sp button{display:none!important}.wrap{padding:0}.sp{margin:0;border:0;overflow:visible}.sp-head,.sp-brief{background:white;color:black;padding:8px 0}.sp-head p,.sp-head .eyebrow,.sp-head>p:last-child{color:black}.sp-layout,.sp-paths{display:block;padding:10px 0}.sp form{display:grid;grid-template-columns:1fr 1.4fr;align-items:center}.sp form h3{grid-column:1/-1}.sp form label{margin:0}.sp select{appearance:none;border:0;padding:3px}.sp-foot{padding:0}.sp-brief,.sp-option{break-inside:avoid}.sp-head h2{font-size:26pt}.sp-options{display:grid;grid-template-columns:1fr 1fr}.sp-brief{border:0}}
+
+.hero.home{display:block;max-width:900px;padding-bottom:32px}.hero.home h1{max-width:20ch}.directory{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px;margin:12px 0 24px}
+.directory a{padding:16px 0;border-top:1px solid var(--line);color:inherit;text-decoration:none}.directory strong,.directory small{display:block}.directory span{float:right;color:var(--green)}.directory small{color:var(--muted);margin-top:2px}.directory a:hover strong{text-decoration:underline}
+.back{display:none;color:var(--green);margin:22px 0 12px}.view{display:none}.view:target,.view:has(:target){display:block}main:has(.view:target,.view :target) .home{display:none}main:has(.view:target,.view :target) .back{display:inline-block}
+.view.section,.sp.view{margin-top:8px}.view .guide{margin:24px 0}.enquiry{max-width:720px;padding:30px 0}.enquiry h2{font:400 clamp(32px,5vw,55px) Georgia,serif;margin:10px 0}.enquiry .address{margin:18px 0 4px;color:var(--muted)}.enquiry>a{color:var(--green)}
+@media(max-width:580px){.directory{grid-template-columns:1fr}.directory a{padding:12px 0}}
+@media print{.back{display:none!important}}
+.brief-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:18px}.sp .brief-actions button{margin:0}.brief-actions a{color:var(--blue);font-weight:600;text-underline-offset:3px}#sp-feedback:not(:empty){margin-top:8px}#sp-link{width:100%;padding:8px}@media print{.brief-actions,#sp-feedback,#sp-link{display:none!important}}
+.decision h3{font-size:1rem;margin:18px 0 4px}.decision a{color:var(--blue);text-underline-offset:3px}
+.hero.home{display:grid;max-width:none;grid-template-columns:minmax(0,1.45fr) minmax(0,.85fr);align-items:center;gap:clamp(24px,4vw,60px)}.hero-photo{position:relative;margin:0;overflow:hidden;border-radius:90px 6px 6px 6px;background:#dae4d6}.hero-photo img{width:100%;height:auto;display:block}.cutover-map{margin:24px 0 0;padding:18px 20px;background:#f6f8f0;border-radius:6px}.cutover-map figcaption{font-weight:650;margin-bottom:12px}.cutover-map ol{list-style:none;padding:0;margin-left:5px}.cutover-map li{position:relative;border-left:1px solid #789682;padding:0 0 15px 16px;font-size:.9rem}.cutover-map li:last-child{border-color:transparent;padding-bottom:0}.cutover-map li::before{content:"";position:absolute;left:-4px;top:5px;width:7px;height:7px;background:#33624b;border-radius:50%}.cutover-map strong{display:block;margin:0}
+@media(max-width:760px){.hero.home{grid-template-columns:1fr}.hero-photo{border-radius:28px 5px 5px 5px}.hero-photo img{height:clamp(155px,39vw,235px);object-fit:cover;object-position:50% 42%}}
+</style><style>.sp-head h1,.decision h1{font:400 clamp(34px,5vw,60px)/1.06 Georgia,serif;margin:10px 0 16px}.decision{margin-top:30px}.sp{margin-top:30px}@media print{main>.sp{display:block!important}}</style></head><body><div class="wrap"><header class="mast"><a class="signature" href="/">Sahir Vhora</a><nav aria-label="Main navigation"><a href="/#architecture">My approach</a><a href="/#contact">Contact</a></nav></header><main><section id="planner" class="sp" aria-labelledby="sp-title">
+<header class="sp-head"><p class="eyebrow">Interactive workshop · Fictional UK programme</p><h1 id="sp-title">HR Transformation Scenario Planner</h1><p>Would you move core HR and payroll together? A UK employer wants Employee Central live in October. Today, SAP HCM runs payroll and sends cost postings to Finance. Explore which rollout sequence the team can support.</p></header>
+<div class="sp-layout"><form id="sp-form"><h3>Programme assumptions</h3><label for="sp-window">Payroll cutover window</label><select id="sp-window"><option value="0">Flexible payroll date</option><option value="1">Payroll change freeze at HR launch</option><option value="2">Fixed HCM retirement at HR launch</option></select><label for="sp-bridge">Employee Central to HCM interface</label><select id="sp-bridge"><option value="0">Tested end to end</option><option value="1">Designed, testing outstanding</option><option value="2">No interim interface planned</option></select><label for="sp-runs">Parallel payroll evidence</label><select id="sp-runs"><option value="0">One comparison run available</option><option value="1">Multiple reconciled runs signed off</option><option value="2">No parallel run available</option></select><label for="sp-people">Local team availability</label><select id="sp-people"><option value="0">Same leads cover HR and payroll</option><option value="1">Dedicated HR and payroll leads</option></select><button type="reset">Restore starting scenario</button></form>
+<div class="sp-brief"><h3>Design decision brief</h3><div aria-live="polite" aria-atomic="true"><h4 id="sp-verdict"></h4><p id="sp-why"></p></div><h4>Sahir’s take</h4><p id="sp-take"></p><h4>Evidence and trade-offs</h4><ul id="sp-evidence"></ul><h4>What could change this decision?</h4><p id="sp-change"></p><h4>Question for design authority</h4><p id="sp-question"></p><div class="brief-actions"><button type="button" id="sp-print">Print brief</button><button type="button" id="sp-share">Copy scenario link</button><a id="sp-enquire" href="mailto:sahir.vhora@gmail.com">Discuss this scenario ↗</a></div><p id="sp-feedback" role="status"></p><input id="sp-link" aria-label="Scenario link to copy" readonly hidden></div></div>
+<div class="sp-paths"><h3>Architecture options</h3><div class="sp-options"><article class="sp-option"><h4>HR first · interim landscape</h4><ol><li>Employee Central owns HR changes.</li><li>An interim interface delivers effective-dated changes to SAP HCM Payroll. Integration support owns failed handoffs.</li><li>Payroll reconciles the run. Finance verifies the cost posting. Retire the interface after payroll moves.</li></ol></article><article class="sp-option"><h4>Coordinated wave · target landscape</h4><ol><li>Employee Central owns HR changes from cutover.</li><li>Replication delivers payroll-relevant changes to Employee Central Payroll. Integration support resolves exceptions.</li><li>Payroll signs off reconciled results and Finance verifies postings before the legacy payroll is retired.</li></ol></article></div></div><p class="sp-foot">Workshop assumptions are illustrative. Agree payroll acceptance criteria, owners and recovery plans with the client before approving either route.</p></section><script>
+(() => {
+  const form = document.getElementById('sp-form');
+  const output = (id, value) => { document.getElementById('sp-' + id).textContent = value; };
+  const keys = ['window','bridge','runs','people'];
+  const controls = keys.map(key => document.getElementById('sp-' + key));
+  const initial = new URLSearchParams(location.search).get('scenario');
+  if (/^[0-2]{3}[01]$/.test(initial || '')) {
+    controls.forEach((control, index) => { control.value = initial[index]; });
+  }
+  function scenarioUrl() {
+    const url = new URL(location.href);
+    url.hash = '';
+    url.searchParams.set('scenario', controls.map(control => control.value).join(''));
+    return url.href;
+  }
+  function update() {
+    const [windowChoice, bridge, runs, people] = controls.map(control => Number(control.value));
+    const phased = windowChoice !== 2 && bridge === 0;
+    const coordinated = windowChoice !== 1 && runs === 1 && people === 1;
+    const evidence = [
+      ['A flexible payroll date leaves room for either sequence.','The freeze rules out moving payroll at HR launch. Confirm which interface changes are allowed.','Retaining HCM beyond launch requires a formal deadline extension.'][windowChoice],
+      ['The tested interim interface supports an HR-first launch. Budget for operating and retiring it.','The interim design still needs end-to-end testing, including failed messages and retries.','An HR-first launch would require building and proving an interim interface.'][bridge],
+      ['One comparison run leaves limited evidence across pay periods. Agree how to cover exceptions.','Signed-off parallel runs support a payroll move. Confirm coverage of retroactivity and finance postings.','The team lacks parallel-run evidence for switching payroll engines.'][runs],
+      ['Shared leads create a capacity conflict during a combined cutover.','Dedicated leads can cover both workstreams during cutover.'][people]
+    ];
+    let verdict, why, change, question;
+    if (coordinated) {
+      verdict = 'Prefer a coordinated wave';
+      why = 'The payroll window permits a move, reconciled runs are signed off and both teams have dedicated leads.' + (phased ? ' HR first is also viable, but would add an interim interface to support.' : '');
+      change = 'A freeze, lost payroll test coverage or reduced staffing would reopen the sequencing decision.';
+      question = 'Who can stop the cutover if reconciliation or finance posting checks fail?';
+    } else if (phased) {
+      verdict = 'Prefer HR first, with payroll retained in SAP HCM';
+      why = 'The interim interface is tested and HCM can remain in service. Moving HR separately gives payroll its own acceptance window.';
+      change = 'Revisit a combined wave when the window permits it, parallel evidence is signed off and both teams have dedicated leads.';
+      question = 'Who owns interface exceptions at payroll cut-off, and who funds the interim service until retirement?';
+    } else {
+      verdict = 'Hold the sequencing decision';
+      why = 'Neither route meets the assumptions for this workshop. Take the unresolved conditions to the design authority before committing a date.';
+      change = 'For HR first, prove the interim interface and secure permission to retain HCM. For a combined wave, secure a payroll window, signed-off parallel evidence and dedicated leads.';
+      question = 'Which constraint can the sponsor change, who owns that action and when will evidence be available?';
+    }
+    if (new URL(location.href).searchParams.has('scenario')) {
+      history.replaceState(history.state, '', scenarioUrl());
+    }
+    const assumptions = controls.map(control => control.labels[0].textContent + ': ' + control.selectedOptions[0].textContent);
+    const body = ['Hi Sahir,', '', 'I would like to discuss this HR transformation scenario.', '', ...assumptions, '', 'Planner recommendation: ' + verdict, scenarioUrl(), '', 'My question: '].join('\n');
+    document.getElementById('sp-enquire').href = 'mailto:sahir.vhora@gmail.com?subject=HR%20transformation%20scenario&body=' + encodeURIComponent(body);
+    output('feedback','');
+    document.getElementById('sp-link').hidden = true;
+    output('take', coordinated ? 'I’d ask HR, payroll and finance to rehearse the stop decision together. Who calls it if payslips reconcile but the finance posting does not?' : phased ? 'Before I’d recommend this route to a sponsor, I’d want a named owner for failed HR-to-payroll changes on cut-off day.' : 'I’d ask the sponsor which constraint can move, then assign one person to bring back the evidence. A new date alone does not resolve the design.');
+    output('verdict',verdict); output('why',why); output('change',change); output('question',question);
+    document.getElementById('sp-evidence').replaceChildren(...evidence.map(note => {
+      const item = document.createElement('li'); item.textContent = note; return item;
+    }));
+  }
+  document.getElementById('sp-share').addEventListener('click', async () => {
+    const link = scenarioUrl();
+    try {
+      await navigator.clipboard.writeText(link);
+      output('feedback','Scenario link copied.');
+    } catch {
+      const field = document.getElementById('sp-link');
+      field.value = link;
+      field.hidden = false;
+      field.focus();
+      field.select();
+      output('feedback','Copy the selected link to share these assumptions.');
+    }
+  });
+  form.addEventListener('change',update);
+  form.addEventListener('reset',() => requestAnimationFrame(update));
+  document.getElementById('sp-print').addEventListener('click',() => window.print());
+  update();
+})();
+</script></main></div></body></html>
