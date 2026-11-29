@@ -160,6 +160,7 @@ h1{font-weight:400;letter-spacing:-.055em;line-height:1.04;font-size:clamp(44px,
 .view.section,.sp.view{margin-top:8px}.view .guide{margin:24px 0}.enquiry{max-width:720px;padding:30px 0}.enquiry h2{font:400 clamp(32px,5vw,55px) Georgia,serif;margin:10px 0}.enquiry .address{margin:18px 0 4px;color:var(--muted)}.enquiry>a{color:var(--green)}
 @media(max-width:580px){.directory{grid-template-columns:1fr}.directory a{padding:12px 0}}
 @media print{.back{display:none!important}}
+.brief-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:18px}.sp .brief-actions button{margin:0}.brief-actions a{color:var(--blue);font-weight:600;text-underline-offset:3px}#sp-feedback:not(:empty){margin-top:8px}#sp-link{width:100%;padding:8px}@media print{.brief-actions,#sp-feedback,#sp-link{display:none!important}}
 </style>
 </head>
 <body>
@@ -178,7 +179,7 @@ h1{font-weight:400;letter-spacing:-.055em;line-height:1.04;font-size:clamp(44px,
 <section id="planner" class="sp view" aria-labelledby="sp-title">
 <header class="sp-head"><p class="eyebrow">Interactive workshop · Fictional UK programme</p><h2 id="sp-title">HR Transformation Scenario Planner</h2><p>Would you move core HR and payroll together? A UK employer wants Employee Central live in October. Today, SAP HCM runs payroll and sends cost postings to Finance. Explore which rollout sequence the team can support.</p></header>
 <div class="sp-layout"><form id="sp-form"><h3>Programme assumptions</h3><label for="sp-window">Payroll cutover window</label><select id="sp-window"><option value="0">Flexible payroll date</option><option value="1">Payroll change freeze at HR launch</option><option value="2">Fixed HCM retirement at HR launch</option></select><label for="sp-bridge">Employee Central to HCM interface</label><select id="sp-bridge"><option value="0">Tested end to end</option><option value="1">Designed, testing outstanding</option><option value="2">No interim interface planned</option></select><label for="sp-runs">Parallel payroll evidence</label><select id="sp-runs"><option value="0">One comparison run available</option><option value="1">Multiple reconciled runs signed off</option><option value="2">No parallel run available</option></select><label for="sp-people">Local team availability</label><select id="sp-people"><option value="0">Same leads cover HR and payroll</option><option value="1">Dedicated HR and payroll leads</option></select><button type="reset">Restore starting scenario</button></form>
-<div class="sp-brief"><h3>Design decision brief</h3><div aria-live="polite" aria-atomic="true"><h4 id="sp-verdict"></h4><p id="sp-why"></p></div><h4>Evidence and trade-offs</h4><ul id="sp-evidence"></ul><h4>What could change this decision?</h4><p id="sp-change"></p><h4>Question for design authority</h4><p id="sp-question"></p><button type="button" id="sp-print">Print or save decision brief</button></div></div>
+<div class="sp-brief"><h3>Design decision brief</h3><div aria-live="polite" aria-atomic="true"><h4 id="sp-verdict"></h4><p id="sp-why"></p></div><h4>Evidence and trade-offs</h4><ul id="sp-evidence"></ul><h4>What could change this decision?</h4><p id="sp-change"></p><h4>Question for design authority</h4><p id="sp-question"></p><div class="brief-actions"><button type="button" id="sp-print">Print brief</button><button type="button" id="sp-share">Copy scenario link</button><a id="sp-enquire" href="mailto:sahir.vhora@gmail.com">Discuss this scenario ↗</a></div><p id="sp-feedback" role="status"></p><input id="sp-link" aria-label="Scenario link to copy" readonly hidden></div></div>
 <div class="sp-paths"><h3>Architecture options</h3><div class="sp-options"><article class="sp-option"><h4>HR first · interim landscape</h4><ol><li>Employee Central owns HR changes.</li><li>An interim interface delivers effective-dated changes to SAP HCM Payroll. Integration support owns failed handoffs.</li><li>Payroll reconciles the run. Finance verifies the cost posting. Retire the interface after payroll moves.</li></ol></article><article class="sp-option"><h4>Coordinated wave · target landscape</h4><ol><li>Employee Central owns HR changes from cutover.</li><li>Replication delivers payroll-relevant changes to Employee Central Payroll. Integration support resolves exceptions.</li><li>Payroll signs off reconciled results and Finance verifies postings before the legacy payroll is retired.</li></ol></article></div></div><p class="sp-foot">Workshop assumptions are illustrative. Agree payroll acceptance criteria, owners and recovery plans with the client before approving either route.</p></section>
 <div class="view"><section class="field-notes" aria-labelledby="architecture"><h2 id="architecture">How I approach a programme</h2><p class="notes-intro">I start with the client’s operating model. Who owns the decision? When does payroll need it? Who takes over when the interface fails?</p>
 <div class="notes-grid"><article><h3>Agree who owns each change</h3><p>For a phased rollout, I map where a hire, transfer or pay change starts, which system owns it at each stage, and where local teams still need control. That gives HR, payroll and IT a shared basis for choosing the target design.</p></article>
@@ -360,9 +361,20 @@ h1{font-weight:400;letter-spacing:-.055em;line-height:1.04;font-size:clamp(44px,
 (() => {
   const form = document.getElementById('sp-form');
   const output = (id, value) => { document.getElementById('sp-' + id).textContent = value; };
+  const keys = ['window','bridge','runs','people'];
+  const controls = keys.map(key => document.getElementById('sp-' + key));
+  const initial = new URLSearchParams(location.search).get('scenario');
+  if (location.hash === '#planner' && /^[0-2]{3}[01]$/.test(initial || '')) {
+    controls.forEach((control, index) => { control.value = initial[index]; });
+  }
+  function scenarioUrl() {
+    const url = new URL(location.href);
+    url.hash = 'planner';
+    url.searchParams.set('scenario', controls.map(control => control.value).join(''));
+    return url.href;
+  }
   function update() {
-    const [windowChoice, bridge, runs, people] = ['window','bridge','runs','people'].map(key =>
-      Number(document.getElementById('sp-' + key).value));
+    const [windowChoice, bridge, runs, people] = controls.map(control => Number(control.value));
     const phased = windowChoice !== 2 && bridge === 0;
     const coordinated = windowChoice !== 1 && runs === 1 && people === 1;
     const evidence = [
@@ -388,11 +400,33 @@ h1{font-weight:400;letter-spacing:-.055em;line-height:1.04;font-size:clamp(44px,
       change = 'For HR first, prove the interim interface and secure permission to retain HCM. For a combined wave, secure a payroll window, signed-off parallel evidence and dedicated leads.';
       question = 'Which constraint can the sponsor change, who owns that action and when will evidence be available?';
     }
+    if (location.hash === '#planner' && new URL(location.href).searchParams.has('scenario')) {
+      history.replaceState(history.state, '', scenarioUrl());
+    }
+    const assumptions = controls.map(control => control.labels[0].textContent + ': ' + control.selectedOptions[0].textContent);
+    const body = ['Hi Sahir,', '', 'I would like to discuss this HR transformation scenario.', '', ...assumptions, '', 'Planner recommendation: ' + verdict, scenarioUrl(), '', 'My question: '].join('\n');
+    document.getElementById('sp-enquire').href = 'mailto:sahir.vhora@gmail.com?subject=HR%20transformation%20scenario&body=' + encodeURIComponent(body);
+    output('feedback','');
+    document.getElementById('sp-link').hidden = true;
     output('verdict',verdict); output('why',why); output('change',change); output('question',question);
     document.getElementById('sp-evidence').replaceChildren(...evidence.map(note => {
       const item = document.createElement('li'); item.textContent = note; return item;
     }));
   }
+  document.getElementById('sp-share').addEventListener('click', async () => {
+    const link = scenarioUrl();
+    try {
+      await navigator.clipboard.writeText(link);
+      output('feedback','Scenario link copied.');
+    } catch {
+      const field = document.getElementById('sp-link');
+      field.value = link;
+      field.hidden = false;
+      field.focus();
+      field.select();
+      output('feedback','Copy the selected link to share these assumptions.');
+    }
+  });
   form.addEventListener('change',update);
   form.addEventListener('reset',() => requestAnimationFrame(update));
   document.getElementById('sp-print').addEventListener('click',() => window.print());
