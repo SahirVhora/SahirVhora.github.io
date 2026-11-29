@@ -138,6 +138,14 @@ h1{font-weight:400;letter-spacing:-.055em;line-height:1.04;font-size:clamp(44px,
 @media(max-width:800px){.hero{grid-template-columns:1fr}.guide{max-width:none}.wrap{padding-top:0}}
 @media(max-width:380px){.signature{font-size:1.12rem}.mast nav{gap:10px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}.card:hover,.project-item:hover,.article-item:hover{transform:none}}
+.field-notes{border-block:1px solid var(--line);padding:clamp(26px,4vw,48px) 0}
+.field-notes h2{font:400 clamp(28px,4vw,44px)/1.15 Georgia,serif;letter-spacing:-.035em}
+.notes-intro,.notes-grid p{color:var(--muted)}.notes-intro{margin:.6rem 0 1.5rem}
+.notes-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.notes-grid article{display:flex;flex-direction:column;align-items:flex-start;border-top:2px solid #849f88;padding-top:16px}
+.notes-grid h3{font:400 1.45rem/1.2 Georgia,serif}.notes-grid p{font-size:.94rem;margin:12px 0 18px}
+.notes-grid a{color:var(--blue);font-weight:600;font-size:.9rem;margin-top:auto;text-underline-offset:4px}
+@media(max-width:760px){.notes-grid{grid-template-columns:1fr}.mast{flex-wrap:wrap;row-gap:8px}.mast nav{flex-wrap:wrap}}
 </style>
 </head>
 <body>
@@ -145,7 +153,7 @@ h1{font-weight:400;letter-spacing:-.055em;line-height:1.04;font-size:clamp(44px,
 <div class="wrap">
 
 <!-- ── Hero ── -->
-<header class="mast"><a class="signature" href="./">Sahir Vhora</a><nav aria-label="Main navigation"><a href="#tools">Tools</a><a href="#projects">Projects</a><a href="#articles">Articles</a></nav></header>
+<header class="mast"><a class="signature" href="./">Sahir Vhora</a><nav aria-label="Main navigation"><a href="#field-notes">Field notes</a><a href="#tools">Tools</a><a href="#projects">Projects</a><a href="#articles">Articles</a></nav></header>
 <main><div class="hero">
   <div><p class="eyebrow">SAP SuccessFactors · Open source</p>
     <h1>Tools for the work behind <em>Employee Central.</em></h1>
@@ -157,11 +165,26 @@ h1{font-weight:400;letter-spacing:-.055em;line-height:1.04;font-size:clamp(44px,
   <a href="#config"><small>Configuration</small>Compare two tenants <b>↘</b></a>
   <a href="#release"><small>Release planning</small>Review upcoming changes <b>↘</b></a></aside>
 </div>
+<section class="field-notes" aria-labelledby="field-notes">
+  <h2 id="field-notes">Field notes from migration work</h2>
+  <p class="notes-intro">Three examples of where to start, what to look for, and what to do with the result.</p>
+  <div class="notes-grid">
+    <article><h3>Will the target accept our data?</h3>
+      <p>Suppose an assignment ID allows 100 characters in the source tenant and only 32 in the target. Config Compare flags the difference. Check how many actual IDs exceed 32 before deciding whether to change the field or revise the mapping.</p>
+      <a href="https://github.com/SahirVhora/sf-config-compare#explainable-migration-readiness-analysis">See the example finding →</a></article>
+    <article><h3>Why do these positions keep failing?</h3>
+      <p>If several positions point to the same invalid cost centre, reviewing each row separately repeats the investigation. Use the Position Integrity Checker’s grouped findings to trace the shared reference, then ask the data owner whether the correction belongs on the positions or the foundation object.</p>
+      <a href="https://github.com/SahirVhora/sf-position-integrity-checker">Explore the position checks →</a></article>
+    <article><h3>What belongs in our release test plan?</h3>
+      <p>For a team running Employee Central and Payroll, start by selecting those modules and the release in Impact Brief. Review the “Should Test” items with process owners, agree which payroll scenarios to rerun, and save the brief as a PDF for the test-planning meeting.</p>
+      <a href="https://sahirvhora.github.io/sf-impact-brief/">Build a release brief →</a></article>
+  </div>
+</section>
 <!-- ── SF Tools ── -->
 <div class="section">
   <div class="section-header">
     <h2 id="tools">SuccessFactors tools</h2>
-    <span class="count">9</span>
+    
   </div>
   <div class="card-grid">
 
