@@ -4,7 +4,103 @@
     <title>The Observatory</title>
     <link>https://sahirvhora.github.io/observatory/</link>
     <description>AI, physics and consulting. A small daily reading ritual.</description>
-    <lastBuildDate>Sun, 29 Nov 2026 23:10:02 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 19:21:28 +0000</lastBuildDate>
+    <item>
+      <title>Introducing Olmicro: Small, efficient hybrid models built in the open</title>
+      <link>https://huggingface.co/blog/allenai/olmicro</link>
+      <guid>https://huggingface.co/blog/allenai/olmicro</guid>
+      <pubDate>Mon, 30 Nov 2026 16:17:39 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion</title>
+      <link>https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</link>
+      <guid>https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</guid>
+      <pubDate>Mon, 30 Nov 2026 15:10:01 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>AutoFA: Towards Targeted AI Improvement</title>
+      <link>https://huggingface.co/blog/nvidia/autofa</link>
+      <guid>https://huggingface.co/blog/nvidia/autofa</guid>
+      <pubDate>Mon, 30 Nov 2026 13:56:10 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>How SAP Store Private Offers Changed the Way SCT Software Goes to Market</title>
+      <link>https://news.sap.com/2026/11/sap-store-private-offers-sct-software/</link>
+      <guid>https://news.sap.com/2026/11/sap-store-private-offers-sct-software/</guid>
+      <pubDate>Mon, 30 Nov 2026 12:15:00 +0000</pubDate>
+      <description>When procurement moves at the speed of the solution, the whole sales…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>Edge AI in wonderland</title>
+      <link>https://huggingface.co/blog/Arm/edge-ai-in-wonderland</link>
+      <guid>https://huggingface.co/blog/Arm/edge-ai-in-wonderland</guid>
+      <pubDate>Mon, 30 Nov 2026 11:16:32 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Netomi unlocks the agentic web for the enterprise</title>
+      <link>https://openai.com/business/customer-stories/netomi-2026</link>
+      <guid>https://openai.com/business/customer-stories/netomi-2026</guid>
+      <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+      <description>Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each…</description>
+      <category>ai</category>
+    </item>
+    <item>
+      <title>How SAP Is Helping Accelerate India’s Growth</title>
+      <link>https://news.sap.com/2026/11/how-sap-helps-accelerate-india-growth/</link>
+      <guid>https://news.sap.com/2026/11/how-sap-helps-accelerate-india-growth/</guid>
+      <pubDate>Mon, 30 Nov 2026 05:15:00 +0000</pubDate>
+      <description>SAP is deeply embedded in India’s economic modernization, powering critical industries, enabling cloud transformation, and helping organizations adopt…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>Smart Biz iT builds a cyber coach for small businesses with dots</title>
+      <link>https://openai.com/business/customer-stories/smart-biz-it-dots</link>
+      <guid>https://openai.com/business/customer-stories/smart-biz-it-dots</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his…</description>
+      <category>ai</category>
+    </item>
+    <item>
+      <title>The pharma operations reset: Choosing what matters</title>
+      <link>https://www.mckinsey.com/industries/life-sciences/our-insights/the-pharma-operations-reset-choosing-what-matters</link>
+      <guid>https://www.mckinsey.com/industries/life-sciences/our-insights/the-pharma-operations-reset-choosing-what-matters</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Faster launches, regionalized networks, and AI are expanding pharma’s operational agenda. Portfolio economics can help leaders concentrate capital,…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>How M Group built a platform-led operating model to deliver better and faster outcomes for its clients</title>
+      <link>https://www.mckinsey.com/capabilities/operations/how-we-help-clients/how-m-group-built-a-platform-led-operating-model-to-deliver-better-and-faster-outcomes-for-its-clients</link>
+      <guid>https://www.mckinsey.com/capabilities/operations/how-we-help-clients/how-m-group-built-a-platform-led-operating-model-to-deliver-better-and-faster-outcomes-for-its-clients</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Working with McKinsey, UK infrastructure services company M…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>State of Fashion 2027: Designing the next wave of growth</title>
+      <link>https://www.mckinsey.com/industries/retail/our-insights/state-of-fashion</link>
+      <guid>https://www.mckinsey.com/industries/retail/our-insights/state-of-fashion</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>In a low-growth 2027, there are still emerging demand pockets, from hot spot US cities…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>How cash optimization can make AI pay for itself</title>
+      <link>https://www.mckinsey.com/industries/industrials/our-insights/how-cash-optimization-can-make-ai-pay-for-itself</link>
+      <guid>https://www.mckinsey.com/industries/industrials/our-insights/how-cash-optimization-can-make-ai-pay-for-itself</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Manufacturers don’t have to choose between protecting the balance sheet and investing in AI. The technology…</description>
+      <category>consulting</category>
+    </item>
     <item>
       <title>Mastering CBAM Compliance: What SAP’s Latest Release Means for Declarants</title>
       <link>https://news.sap.com/2026/11/mastering-cbam-compliance-what-latest-sap-release-means-for-declarants/</link>
@@ -54,26 +150,10 @@
       <category>ai</category>
     </item>
     <item>
-      <title>Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference</title>
-      <link>https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin</link>
-      <guid>https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin</guid>
-      <pubDate>Thu, 26 Nov 2026 05:05:36 +0000</pubDate>
-      <description />
-      <category>ai</category>
-    </item>
-    <item>
       <title>Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems</title>
       <link>https://huggingface.co/blog/training-swarms</link>
       <guid>https://huggingface.co/blog/training-swarms</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <description />
-      <category>ai</category>
-    </item>
-    <item>
-      <title>Where scientists draw the line on AI agents</title>
-      <link>https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents</link>
-      <guid>https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents</guid>
-      <pubDate>Wed, 25 Nov 2026 18:52:55 +0000</pubDate>
       <description />
       <category>ai</category>
     </item>
@@ -84,14 +164,6 @@
       <pubDate>Wed, 25 Nov 2026 11:15:00 +0000</pubDate>
       <description>The future of work cannot be built without young people.</description>
       <category>consulting</category>
-    </item>
-    <item>
-      <title>An Indic Voice Agent with CUGA</title>
-      <link>https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga</link>
-      <guid>https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga</guid>
-      <pubDate>Wed, 25 Nov 2026 10:22:09 +0000</pubDate>
-      <description />
-      <category>ai</category>
     </item>
     <item>
       <title>Creating Nature’s Magnetic Explosions in the Lab</title>
@@ -108,14 +180,6 @@
       <pubDate>Wed, 25 Nov 2026 10:00:00 +0000</pubDate>
       <description>Author(s): Sophia Chen A new solid-state quantum memory combines multiple innovations to more efficiently store and retrieve photons.…</description>
       <category>physics</category>
-    </item>
-    <item>
-      <title>Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000</title>
-      <link>https://huggingface.co/blog/inkling-2-mini-inference-hillclimb</link>
-      <guid>https://huggingface.co/blog/inkling-2-mini-inference-hillclimb</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <description />
-      <category>ai</category>
     </item>
     <item>
       <title>From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity</title>
@@ -147,14 +211,6 @@
       <guid>https://sloanreview.mit.edu/article/four-habits-of-tech-savvy-leaders/</guid>
       <pubDate>Tue, 24 Nov 2026 12:00:48 +0000</pubDate>
       <description>Sidsel Sorensen / Ikon Images The new technology thundered onto the scene, generating fear and elation. Financial markets gyrated. An…</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>Less Code, More Context: How AI Is Reshaping the Developer Role</title>
-      <link>https://news.sap.com/2026/11/less-code-more-context-how-ai-is-reshaping-developer-role/</link>
-      <guid>https://news.sap.com/2026/11/less-code-more-context-how-ai-is-reshaping-developer-role/</guid>
-      <pubDate>Tue, 24 Nov 2026 11:15:00 +0000</pubDate>
-      <description>As developers delegate more work to AI, where does their expertise matter most?</description>
       <category>consulting</category>
     </item>
     <item>
@@ -190,14 +246,6 @@
       <category>physics</category>
     </item>
     <item>
-      <title>How Intentful uses dots to make more time for growth</title>
-      <link>https://openai.com/business/customer-stories/intentful-dots</link>
-      <guid>https://openai.com/business/customer-stories/intentful-dots</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and…</description>
-      <category>ai</category>
-    </item>
-    <item>
       <title>How iFood scales coding agents across 15,000 repositories</title>
       <link>https://openai.com/business/customer-stories/ifood</link>
       <guid>https://openai.com/business/customer-stories/ifood</guid>
@@ -211,6 +259,14 @@
       <guid>https://openai.com/business/customer-stories/clay-plugins-openai</guid>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
       <description>ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with…</description>
+      <category>ai</category>
+    </item>
+    <item>
+      <title>How Intentful uses dots to make more time for growth</title>
+      <link>https://openai.com/business/customer-stories/intentful-dots</link>
+      <guid>https://openai.com/business/customer-stories/intentful-dots</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and…</description>
       <category>ai</category>
     </item>
     <item>
@@ -230,44 +286,12 @@
       <category>consulting</category>
     </item>
     <item>
-      <title>Global Economics Intelligence executive summary, October 2026</title>
-      <link>https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/global-economics-intelligence</link>
-      <guid>https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/global-economics-intelligence</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Energy market shocks, rising bond yields, mounting sovereign debt, and climbing inflation challenge policymakers and central bankers, but…</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>What is the agentic factory? An update to the machinery of transformation for financial-services businesses</title>
-      <link>https://www.mckinsey.com/capabilities/quantumblack/our-insights/what-is-the-agentic-factory-an-update-to-the-machinery-of-transformation-for-financial-services-businesses</link>
-      <guid>https://www.mckinsey.com/capabilities/quantumblack/our-insights/what-is-the-agentic-factory-an-update-to-the-machinery-of-transformation-for-financial-services-businesses</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <description>An agentic factory is a centralized model to accelerate the…</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>OpenAI and Cisco introduce Shirudo</title>
-      <link>https://openai.com/index/introducing-shirudo</link>
-      <guid>https://openai.com/index/introducing-shirudo</guid>
-      <pubDate>Mon, 23 Nov 2026 21:20:00 +0000</pubDate>
-      <description>OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out…</description>
-      <category>ai</category>
-    </item>
-    <item>
       <title>Finding faster quantum algorithms with agents and formal verification</title>
       <link>https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/</link>
       <guid>https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/</guid>
       <pubDate>Mon, 23 Nov 2026 16:59:40 +0000</pubDate>
       <description>Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.</description>
       <category>ai</category>
-    </item>
-    <item>
-      <title>How SAP Store Certification Turns into Customer Trust for Vertex</title>
-      <link>https://news.sap.com/2026/11/how-sap-store-certification-turns-into-customer-trust-for-vertex/</link>
-      <guid>https://news.sap.com/2026/11/how-sap-store-certification-turns-into-customer-trust-for-vertex/</guid>
-      <pubDate>Mon, 23 Nov 2026 12:15:00 +0000</pubDate>
-      <description>For partners weighing whether SAP Store certification effort is worth it, Vertex's experience makes the…</description>
-      <category>consulting</category>
     </item>
     <item>
       <title>The Trouble With Continuous Personal Growth</title>
@@ -292,30 +316,6 @@
       <pubDate>Mon, 23 Nov 2026 10:00:00 +0000</pubDate>
       <description>Author(s): Michael Schirber A survey of leading researchers finds broad agreement that information escapes from black holes—but little consensus…</description>
       <category>physics</category>
-    </item>
-    <item>
-      <title>Connected intelligence for in-house legal</title>
-      <link>https://openai.com/business/learn/connected-intelligence-for-in-house-legal</link>
-      <guid>https://openai.com/business/learn/connected-intelligence-for-in-house-legal</guid>
-      <pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
-      <description>Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help…</description>
-      <category>ai</category>
-    </item>
-    <item>
-      <title>What it really takes to get value from AI: Highlights from McKinsey Media Day</title>
-      <link>https://www.mckinsey.com/featured-insights/what-it-really-takes-to-get-value-from-ai-highlights-from-mckinsey-media-day</link>
-      <guid>https://www.mckinsey.com/featured-insights/what-it-really-takes-to-get-value-from-ai-highlights-from-mckinsey-media-day</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Companies are pouring money into AI, but few see returns. McKinsey…</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>The unit of activation: How industrial companies can make AI work</title>
-      <link>https://www.mckinsey.com/industries/industrials/our-insights/the-unit-of-activation-how-industrial-companies-can-make-ai-work</link>
-      <guid>https://www.mckinsey.com/industries/industrials/our-insights/the-unit-of-activation-how-industrial-companies-can-make-ai-work</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Industrial companies won’t unlock AI’s full potential by adding new tools to old processes.…</description>
-      <category>consulting</category>
     </item>
     <item>
       <title>A tiny superconducting sandwich could help computers use less energy</title>

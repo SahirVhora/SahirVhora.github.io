@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T23:10:02.341561+00:00",
+  "updatedAt": "2026-11-30T19:21:28.050043+00:00",
   "sources": [
     {
       "name": "APS Physics",
@@ -60,6 +60,138 @@
     }
   ],
   "stories": [
+    {
+      "id": "b0781d4fb6cfd139",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-11-30T16:17:39+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-11-30T19:21:28.050043+00:00"
+    },
+    {
+      "id": "d8ce1ccdf4ac4fcb",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-11-30T15:10:01+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-11-30T19:21:28.050043+00:00"
+    },
+    {
+      "id": "08fba4038b5b168c",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-11-30T13:56:10+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-11-30T19:21:28.050043+00:00"
+    },
+    {
+      "id": "7058a1fc6df862d5",
+      "title": "How SAP Store Private Offers Changed the Way SCT Software Goes to Market",
+      "url": "https://news.sap.com/2026/11/sap-store-private-offers-sct-software/",
+      "category": "consulting",
+      "source": "SAP News",
+      "evidence": "Company announcement",
+      "published": "2026-11-30T12:15:00+00:00",
+      "excerpt": "When procurement moves at the speed of the solution, the whole sales…",
+      "firstSeen": "2026-11-30T19:21:28.050043+00:00"
+    },
+    {
+      "id": "6852b0c2f6764cdd",
+      "title": "Edge AI in wonderland",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-11-30T11:16:32+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-11-30T19:21:28.050043+00:00"
+    },
+    {
+      "id": "c342853d324ffd16",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-11-30T08:00:00+00:00",
+      "excerpt": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each…",
+      "firstSeen": "2026-11-30T19:21:28.050043+00:00"
+    },
+    {
+      "id": "53dd345ba6cd157a",
+      "title": "How SAP Is Helping Accelerate India’s Growth",
+      "url": "https://news.sap.com/2026/11/how-sap-helps-accelerate-india-growth/",
+      "category": "consulting",
+      "source": "SAP News",
+      "evidence": "Company announcement",
+      "published": "2026-11-30T05:15:00+00:00",
+      "excerpt": "SAP is deeply embedded in India’s economic modernization, powering critical industries, enabling cloud transformation, and helping organizations adopt…",
+      "firstSeen": "2026-11-30T19:21:28.050043+00:00"
+    },
+    {
+      "id": "a435f3dde9cf1dba",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-11-30T00:00:00+00:00",
+      "excerpt": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his…",
+      "firstSeen": "2026-11-30T19:21:28.050043+00:00"
+    },
+    {
+      "id": "47054936ec2fda14",
+      "title": "The pharma operations reset: Choosing what matters",
+      "url": "https://www.mckinsey.com/industries/life-sciences/our-insights/the-pharma-operations-reset-choosing-what-matters",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-11-30T00:00:00+00:00",
+      "excerpt": "Faster launches, regionalized networks, and AI are expanding pharma’s operational agenda. Portfolio economics can help leaders concentrate capital,…",
+      "firstSeen": "2026-11-30T19:21:28.050043+00:00"
+    },
+    {
+      "id": "665d4214a076bbdd",
+      "title": "How M Group built a platform-led operating model to deliver better and faster outcomes for its clients",
+      "url": "https://www.mckinsey.com/capabilities/operations/how-we-help-clients/how-m-group-built-a-platform-led-operating-model-to-deliver-better-and-faster-outcomes-for-its-clients",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-11-30T00:00:00+00:00",
+      "excerpt": "Working with McKinsey, UK infrastructure services company M…",
+      "firstSeen": "2026-11-30T19:21:28.050043+00:00"
+    },
+    {
+      "id": "0d0b613c80c63557",
+      "title": "State of Fashion 2027: Designing the next wave of growth",
+      "url": "https://www.mckinsey.com/industries/retail/our-insights/state-of-fashion",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-11-30T00:00:00+00:00",
+      "excerpt": "In a low-growth 2027, there are still emerging demand pockets, from hot spot US cities…",
+      "firstSeen": "2026-11-30T19:21:28.050043+00:00"
+    },
+    {
+      "id": "a1442a642d416780",
+      "title": "How cash optimization can make AI pay for itself",
+      "url": "https://www.mckinsey.com/industries/industrials/our-insights/how-cash-optimization-can-make-ai-pay-for-itself",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-11-30T00:00:00+00:00",
+      "excerpt": "Manufacturers don’t have to choose between protecting the balance sheet and investing in AI. The technology…",
+      "firstSeen": "2026-11-30T19:21:28.050043+00:00"
+    },
     {
       "id": "fb740a5ff9d3d0e5",
       "title": "Mastering CBAM Compliance: What SAP’s Latest Release Means for Declarants",
@@ -127,17 +259,6 @@
       "firstSeen": "2026-11-26T16:58:24.257507+00:00"
     },
     {
-      "id": "3d2697b636d74b83",
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-11-26T05:05:36+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-11-26T16:58:24.257507+00:00"
-    },
-    {
       "id": "819f2bb8e324e5e7",
       "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
       "url": "https://huggingface.co/blog/training-swarms",
@@ -145,17 +266,6 @@
       "source": "Hugging Face",
       "evidence": "Community / technical",
       "published": "2026-11-26T00:00:00+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-11-26T16:58:24.257507+00:00"
-    },
-    {
-      "id": "88bd06d7e0e9b82f",
-      "title": "Where scientists draw the line on AI agents",
-      "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-11-25T18:52:55+00:00",
       "excerpt": "",
       "firstSeen": "2026-11-26T16:58:24.257507+00:00"
     },
@@ -168,17 +278,6 @@
       "evidence": "Company announcement",
       "published": "2026-11-25T11:15:00+00:00",
       "excerpt": "The future of work cannot be built without young people.",
-      "firstSeen": "2026-11-25T17:17:57.090348+00:00"
-    },
-    {
-      "id": "0077e07924e43bf7",
-      "title": "An Indic Voice Agent with CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-11-25T10:22:09+00:00",
-      "excerpt": "",
       "firstSeen": "2026-11-25T17:17:57.090348+00:00"
     },
     {
@@ -202,17 +301,6 @@
       "published": "2026-11-25T10:00:00+00:00",
       "excerpt": "Author(s): Sophia Chen A new solid-state quantum memory combines multiple innovations to more efficiently store and retrieve photons.…",
       "firstSeen": "2026-11-26T16:58:24.257507+00:00"
-    },
-    {
-      "id": "df3be113c8aed13f",
-      "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-      "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-11-25T00:00:00+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-11-25T17:17:57.090348+00:00"
     },
     {
       "id": "10ef75306f1db512",
@@ -256,17 +344,6 @@
       "evidence": "Management perspective",
       "published": "2026-11-24T12:00:48+00:00",
       "excerpt": "Sidsel Sorensen / Ikon Images The new technology thundered onto the scene, generating fear and elation. Financial markets gyrated. An…",
-      "firstSeen": "2026-11-24T17:51:03.676842+00:00"
-    },
-    {
-      "id": "4bb0fbfc69c616a3",
-      "title": "Less Code, More Context: How AI Is Reshaping the Developer Role",
-      "url": "https://news.sap.com/2026/11/less-code-more-context-how-ai-is-reshaping-developer-role/",
-      "category": "consulting",
-      "source": "SAP News",
-      "evidence": "Company announcement",
-      "published": "2026-11-24T11:15:00+00:00",
-      "excerpt": "As developers delegate more work to AI, where does their expertise matter most?",
       "firstSeen": "2026-11-24T17:51:03.676842+00:00"
     },
     {
@@ -314,17 +391,6 @@
       "firstSeen": "2026-11-25T17:17:57.090348+00:00"
     },
     {
-      "id": "7e14b56be6744308",
-      "title": "How Intentful uses dots to make more time for growth",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-11-24T00:00:00+00:00",
-      "excerpt": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and…",
-      "firstSeen": "2026-11-25T17:17:57.090348+00:00"
-    },
-    {
       "id": "89a905d5eae9fa3e",
       "title": "How iFood scales coding agents across 15,000 repositories",
       "url": "https://openai.com/business/customer-stories/ifood",
@@ -344,6 +410,17 @@
       "evidence": "Company announcement",
       "published": "2026-11-24T00:00:00+00:00",
       "excerpt": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with…",
+      "firstSeen": "2026-11-25T17:17:57.090348+00:00"
+    },
+    {
+      "id": "7e14b56be6744308",
+      "title": "How Intentful uses dots to make more time for growth",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-11-24T00:00:00+00:00",
+      "excerpt": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and…",
       "firstSeen": "2026-11-25T17:17:57.090348+00:00"
     },
     {
@@ -369,39 +446,6 @@
       "firstSeen": "2026-11-25T17:17:57.090348+00:00"
     },
     {
-      "id": "aa334d9e6eddd968",
-      "title": "Global Economics Intelligence executive summary, October 2026",
-      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/global-economics-intelligence",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-11-24T00:00:00+00:00",
-      "excerpt": "Energy market shocks, rising bond yields, mounting sovereign debt, and climbing inflation challenge policymakers and central bankers, but…",
-      "firstSeen": "2026-11-24T17:51:03.676842+00:00"
-    },
-    {
-      "id": "65ecd23117de50e0",
-      "title": "What is the agentic factory? An update to the machinery of transformation for financial-services businesses",
-      "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/what-is-the-agentic-factory-an-update-to-the-machinery-of-transformation-for-financial-services-businesses",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-11-24T00:00:00+00:00",
-      "excerpt": "An agentic factory is a centralized model to accelerate the…",
-      "firstSeen": "2026-11-24T17:51:03.676842+00:00"
-    },
-    {
-      "id": "b0689cf87ab570a4",
-      "title": "OpenAI and Cisco introduce Shirudo",
-      "url": "https://openai.com/index/introducing-shirudo",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-11-23T21:20:00+00:00",
-      "excerpt": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out…",
-      "firstSeen": "2026-11-24T17:51:03.676842+00:00"
-    },
-    {
       "id": "3ffa5c39e01e3431",
       "title": "Finding faster quantum algorithms with agents and formal verification",
       "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
@@ -410,17 +454,6 @@
       "evidence": "Company research",
       "published": "2026-11-23T16:59:40+00:00",
       "excerpt": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-      "firstSeen": "2026-11-23T18:17:33.838309+00:00"
-    },
-    {
-      "id": "9c6e2a9370bb8851",
-      "title": "How SAP Store Certification Turns into Customer Trust for Vertex",
-      "url": "https://news.sap.com/2026/11/how-sap-store-certification-turns-into-customer-trust-for-vertex/",
-      "category": "consulting",
-      "source": "SAP News",
-      "evidence": "Company announcement",
-      "published": "2026-11-23T12:15:00+00:00",
-      "excerpt": "For partners weighing whether SAP Store certification effort is worth it, Vertex's experience makes the…",
       "firstSeen": "2026-11-23T18:17:33.838309+00:00"
     },
     {
@@ -455,39 +488,6 @@
       "published": "2026-11-23T10:00:00+00:00",
       "excerpt": "Author(s): Michael Schirber A survey of leading researchers finds broad agreement that information escapes from black holes—but little consensus…",
       "firstSeen": "2026-11-24T17:51:03.676842+00:00"
-    },
-    {
-      "id": "10878202550bbbf9",
-      "title": "Connected intelligence for in-house legal",
-      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-11-23T08:00:00+00:00",
-      "excerpt": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help…",
-      "firstSeen": "2026-11-24T17:51:03.676842+00:00"
-    },
-    {
-      "id": "e7620dd6ef1f4c62",
-      "title": "What it really takes to get value from AI: Highlights from McKinsey Media Day",
-      "url": "https://www.mckinsey.com/featured-insights/what-it-really-takes-to-get-value-from-ai-highlights-from-mckinsey-media-day",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-11-23T00:00:00+00:00",
-      "excerpt": "Companies are pouring money into AI, but few see returns. McKinsey…",
-      "firstSeen": "2026-11-24T17:51:03.676842+00:00"
-    },
-    {
-      "id": "aed2792ec76a543e",
-      "title": "The unit of activation: How industrial companies can make AI work",
-      "url": "https://www.mckinsey.com/industries/industrials/our-insights/the-unit-of-activation-how-industrial-companies-can-make-ai-work",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-11-23T00:00:00+00:00",
-      "excerpt": "Industrial companies won’t unlock AI’s full potential by adding new tools to old processes.…",
-      "firstSeen": "2026-11-23T18:17:33.838309+00:00"
     },
     {
       "id": "06caffa3d555e0ae",
