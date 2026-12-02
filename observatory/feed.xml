@@ -4,12 +4,100 @@
     <title>The Observatory</title>
     <link>https://sahirvhora.github.io/observatory/</link>
     <description>AI, physics and consulting. A small daily reading ritual.</description>
-    <lastBuildDate>Mon, 30 Nov 2026 19:21:28 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 02:44:52 +0000</lastBuildDate>
     <item>
-      <title>Introducing Olmicro: Small, efficient hybrid models built in the open</title>
-      <link>https://huggingface.co/blog/allenai/olmicro</link>
-      <guid>https://huggingface.co/blog/allenai/olmicro</guid>
-      <pubDate>Mon, 30 Nov 2026 16:17:39 +0000</pubDate>
+      <title>CellGemma: Predicting cell responses to help accelerate cancer research</title>
+      <link>https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</link>
+      <guid>https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</guid>
+      <pubDate>Tue, 01 Dec 2026 17:01:46 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Accurate scientific data curation and citation verification with Google Antigravity</title>
+      <link>https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/</link>
+      <guid>https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/</guid>
+      <pubDate>Tue, 01 Dec 2026 16:58:29 +0000</pubDate>
+      <description>New Scientific Literature customizations to turn papers into datasets and verified manuscripts.</description>
+      <category>ai</category>
+    </item>
+    <item>
+      <title>OpenAI and AWS expand partnership at re:Invent</title>
+      <link>https://openai.com/index/openai-aws-reinvent-2026</link>
+      <guid>https://openai.com/index/openai-aws-reinvent-2026</guid>
+      <pubDate>Tue, 01 Dec 2026 16:30:00 +0000</pubDate>
+      <description>OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.</description>
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments</title>
+      <link>https://huggingface.co/blog/allenai/dr-tulu2</link>
+      <guid>https://huggingface.co/blog/allenai/dr-tulu2</guid>
+      <pubDate>Tue, 01 Dec 2026 15:56:55 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Harness Engineering Through Configuration: What VAKRA Taught CUGA</title>
+      <link>https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra</link>
+      <guid>https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra</guid>
+      <pubDate>Tue, 01 Dec 2026 15:50:26 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>The Systems Behind the Mission: USDA Takes on a Generational Challenge</title>
+      <link>https://news.sap.com/2026/12/systems-mission-usda-takes-on-generational-challenge/</link>
+      <guid>https://news.sap.com/2026/12/systems-mission-usda-takes-on-generational-challenge/</guid>
+      <pubDate>Tue, 01 Dec 2026 13:15:00 +0000</pubDate>
+      <description>The USDA has launched one of the most consequential federal payroll modernization efforts in…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>How AI Is Reshaping the SAP S/4HANA Journey</title>
+      <link>https://news.sap.com/2026/12/how-ai-reshapes-sap-s4hana-migration/</link>
+      <guid>https://news.sap.com/2026/12/how-ai-reshapes-sap-s4hana-migration/</guid>
+      <pubDate>Tue, 01 Dec 2026 12:15:00 +0000</pubDate>
+      <description>The foundation for an AI-ready enterprise is built during the SAP S/4HANA transition, not after it.</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>Agentic supply chain: A new operating model for a volatile world</title>
+      <link>https://www.mckinsey.com/capabilities/operations/our-insights/agentic-supply-chain-a-new-operating-model-for-a-volatile-world</link>
+      <guid>https://www.mckinsey.com/capabilities/operations/our-insights/agentic-supply-chain-a-new-operating-model-for-a-volatile-world</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Resilience doesn’t mean redundancy everywhere. Leaders can keep core operations lean, make structural moves…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>Fixing the AI bottleneck: Get more value from the compute you already have</title>
+      <link>https://www.mckinsey.com/capabilities/quantumblack/our-insights/fixing-the-ai-bottleneck-get-more-value-from-the-compute-you-already-have</link>
+      <guid>https://www.mckinsey.com/capabilities/quantumblack/our-insights/fixing-the-ai-bottleneck-get-more-value-from-the-compute-you-already-have</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Smarter allocation of compute could be worth $68 billion of additional economic…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>The outlook for packaging demand in North America: Lessons from grocery</title>
+      <link>https://www.mckinsey.com/industries/packaging-and-paper/our-insights/the-outlook-for-packaging-demand-in-na-lessons-from-grocery</link>
+      <guid>https://www.mckinsey.com/industries/packaging-and-paper/our-insights/the-outlook-for-packaging-demand-in-na-lessons-from-grocery</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The latest grocery research points to a packaging market facing uneven growth, changing consumer…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>How federal leaders can help unlock US defense manufacturing</title>
+      <link>https://www.mckinsey.com/industries/public-sector/our-insights/how-federal-leaders-can-help-unlock-us-defense-manufacturing</link>
+      <guid>https://www.mckinsey.com/industries/public-sector/our-insights/how-federal-leaders-can-help-unlock-us-defense-manufacturing</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A survey of 150 US defense suppliers reveals how government and industry can work together to…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>State of Open Source on Hugging Face: Fall 2026</title>
+      <link>https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</link>
+      <guid>https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</guid>
+      <pubDate>Mon, 30 Nov 2026 22:15:02 +0000</pubDate>
       <description />
       <category>ai</category>
     </item>
@@ -62,6 +150,14 @@
       <category>consulting</category>
     </item>
     <item>
+      <title>People must remain in control of the future</title>
+      <link>https://openai.com/index/people-must-remain-in-control-of-the-future</link>
+      <guid>https://openai.com/index/people-must-remain-in-control-of-the-future</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control…</description>
+      <category>ai</category>
+    </item>
+    <item>
       <title>Smart Biz iT builds a cyber coach for small businesses with dots</title>
       <link>https://openai.com/business/customer-stories/smart-biz-it-dots</link>
       <guid>https://openai.com/business/customer-stories/smart-biz-it-dots</guid>
@@ -94,14 +190,6 @@
       <category>consulting</category>
     </item>
     <item>
-      <title>How cash optimization can make AI pay for itself</title>
-      <link>https://www.mckinsey.com/industries/industrials/our-insights/how-cash-optimization-can-make-ai-pay-for-itself</link>
-      <guid>https://www.mckinsey.com/industries/industrials/our-insights/how-cash-optimization-can-make-ai-pay-for-itself</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Manufacturers don’t have to choose between protecting the balance sheet and investing in AI. The technology…</description>
-      <category>consulting</category>
-    </item>
-    <item>
       <title>Mastering CBAM Compliance: What SAP’s Latest Release Means for Declarants</title>
       <link>https://news.sap.com/2026/11/mastering-cbam-compliance-what-latest-sap-release-means-for-declarants/</link>
       <guid>https://news.sap.com/2026/11/mastering-cbam-compliance-what-latest-sap-release-means-for-declarants/</guid>
@@ -126,43 +214,11 @@
       <category>ai</category>
     </item>
     <item>
-      <title>A blueprint for the United Kingdom’s next era of growth</title>
-      <link>https://www.mckinsey.com/uk/our-insights/a-blueprint-for-the-united-kingdoms-next-era-of-growth</link>
-      <guid>https://www.mckinsey.com/uk/our-insights/a-blueprint-for-the-united-kingdoms-next-era-of-growth</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <description>After years of economic stagnation, the United Kingdom has an opportunity to renew its economic…</description>
-      <category>consulting</category>
-    </item>
-    <item>
       <title>SAP and planqc Bring Quantum Computing into Business Processes</title>
       <link>https://news.sap.com/2026/11/sap-planqc-bring-quantum-computing-business-processes/</link>
       <guid>https://news.sap.com/2026/11/sap-planqc-bring-quantum-computing-business-processes/</guid>
       <pubDate>Thu, 26 Nov 2026 12:30:00 +0000</pubDate>
       <description>MUNICH — With planqc, SAP can develop directly on real quantum hardware and shorten the path…</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon</title>
-      <link>https://huggingface.co/blog/ggml-org/llamacpp-amd-bench</link>
-      <guid>https://huggingface.co/blog/ggml-org/llamacpp-amd-bench</guid>
-      <pubDate>Thu, 26 Nov 2026 11:37:17 +0000</pubDate>
-      <description />
-      <category>ai</category>
-    </item>
-    <item>
-      <title>Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems</title>
-      <link>https://huggingface.co/blog/training-swarms</link>
-      <guid>https://huggingface.co/blog/training-swarms</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <description />
-      <category>ai</category>
-    </item>
-    <item>
-      <title>AI Is Changing the First Job: Why Youth Employment Belongs on Every Business Agenda</title>
-      <link>https://news.sap.com/2026/11/ai-changing-first-job-youth-employment-business-agenda/</link>
-      <guid>https://news.sap.com/2026/11/ai-changing-first-job-youth-employment-business-agenda/</guid>
-      <pubDate>Wed, 25 Nov 2026 11:15:00 +0000</pubDate>
-      <description>The future of work cannot be built without young people.</description>
       <category>consulting</category>
     </item>
     <item>
@@ -196,14 +252,6 @@
       <pubDate>Tue, 24 Nov 2026 13:00:00 +0000</pubDate>
       <description>GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five…</description>
       <category>ai</category>
-    </item>
-    <item>
-      <title>How the Atlas Copco Group Makes Skills Visible Throughout the Organization</title>
-      <link>https://news.sap.com/2026/11/how-atlas-copco-group-makes-skills-visible-throughout-organization/</link>
-      <guid>https://news.sap.com/2026/11/how-atlas-copco-group-makes-skills-visible-throughout-organization/</guid>
-      <pubDate>Tue, 24 Nov 2026 12:15:00 +0000</pubDate>
-      <description>Becoming a skills-enabled organization starts with the way you think about talent.</description>
-      <category>consulting</category>
     </item>
     <item>
       <title>Four Habits of Tech-Savvy Leaders</title>
@@ -246,44 +294,12 @@
       <category>physics</category>
     </item>
     <item>
-      <title>How iFood scales coding agents across 15,000 repositories</title>
-      <link>https://openai.com/business/customer-stories/ifood</link>
-      <guid>https://openai.com/business/customer-stories/ifood</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <description />
-      <category>ai</category>
-    </item>
-    <item>
-      <title>Clay helps sales teams win with Codex and ChatGPT</title>
-      <link>https://openai.com/business/customer-stories/clay-plugins-openai</link>
-      <guid>https://openai.com/business/customer-stories/clay-plugins-openai</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <description>ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with…</description>
-      <category>ai</category>
-    </item>
-    <item>
       <title>How Intentful uses dots to make more time for growth</title>
       <link>https://openai.com/business/customer-stories/intentful-dots</link>
       <guid>https://openai.com/business/customer-stories/intentful-dots</guid>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
       <description>Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and…</description>
       <category>ai</category>
-    </item>
-    <item>
-      <title>The AI readiness gap</title>
-      <link>https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-ai-readiness-gap</link>
-      <guid>https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-ai-readiness-gap</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Employees are ready for the AI transition. What’s preventing leaders from turning that readiness into results?</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>Regaining the competitiveness of Europe’s industrials the European way</title>
-      <link>https://www.mckinsey.com/industries/industrials/our-insights/regaining-the-competitiveness-of-europes-industrials-the-european-way</link>
-      <guid>https://www.mckinsey.com/industries/industrials/our-insights/regaining-the-competitiveness-of-europes-industrials-the-european-way</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Our research shows that 45 percent of European industrial companies exhibit heightened levels of financial stress…</description>
-      <category>consulting</category>
     </item>
     <item>
       <title>Finding faster quantum algorithms with agents and formal verification</title>
@@ -382,28 +398,12 @@
       <category>consulting</category>
     </item>
     <item>
-      <title>AlphaGenome 2: Deciphering how cells read DNA to better understand disease</title>
-      <link>https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/</link>
-      <guid>https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/</guid>
-      <pubDate>Wed, 11 Nov 2026 15:00:15 +0000</pubDate>
-      <description>Predicting how DNA sequences and their variations impact specific human cell types and disease.</description>
-      <category>ai</category>
-    </item>
-    <item>
       <title>Professor Emeritus Jeffrey Goldstone, highly influential theoretical physicist, dies at 93</title>
       <link>https://news.mit.edu/2026/physicist-jeffrey-goldstone-dies-1110</link>
       <guid>https://news.mit.edu/2026/physicist-jeffrey-goldstone-dies-1110</guid>
       <pubDate>Tue, 10 Nov 2026 16:10:00 +0000</pubDate>
       <description>An MIT faculty member for nearly half a century, Goldstone was a “theoretical physicist…</description>
       <category>physics</category>
-    </item>
-    <item>
-      <title>Gemini 4 Carbon is now available</title>
-      <link>https://deepmind.google/blog/gemini-4-carbon-is-now-available/</link>
-      <guid>https://deepmind.google/blog/gemini-4-carbon-is-now-available/</guid>
-      <pubDate>Tue, 10 Nov 2026 16:03:47 +0000</pubDate>
-      <description />
-      <category>ai</category>
     </item>
     <item>
       <title>Do More With Sustainability Data</title>

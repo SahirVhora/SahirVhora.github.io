@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T19:21:28.050043+00:00",
+  "updatedAt": "2026-12-02T02:44:52.185700+00:00",
   "sources": [
     {
       "name": "APS Physics",
@@ -61,15 +61,136 @@
   ],
   "stories": [
     {
-      "id": "b0781d4fb6cfd139",
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "id": "44bff40c9fe9a872",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "category": "ai",
+      "source": "Google DeepMind",
+      "evidence": "Company research",
+      "published": "2026-12-01T17:01:46+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
+    },
+    {
+      "id": "8865f1872d6a4d13",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "category": "ai",
+      "source": "Google DeepMind",
+      "evidence": "Company research",
+      "published": "2026-12-01T16:58:29+00:00",
+      "excerpt": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
+    },
+    {
+      "id": "0578a492dd719d53",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-01T16:30:00+00:00",
+      "excerpt": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
+    },
+    {
+      "id": "4429878c784dc5cc",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
       "category": "ai",
       "source": "Hugging Face",
       "evidence": "Community / technical",
-      "published": "2026-11-30T16:17:39+00:00",
+      "published": "2026-12-01T15:56:55+00:00",
       "excerpt": "",
-      "firstSeen": "2026-11-30T19:21:28.050043+00:00"
+      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
+    },
+    {
+      "id": "167cc122864d48b1",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-12-01T15:50:26+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
+    },
+    {
+      "id": "f24fbcba4ff1bc06",
+      "title": "The Systems Behind the Mission: USDA Takes on a Generational Challenge",
+      "url": "https://news.sap.com/2026/12/systems-mission-usda-takes-on-generational-challenge/",
+      "category": "consulting",
+      "source": "SAP News",
+      "evidence": "Company announcement",
+      "published": "2026-12-01T13:15:00+00:00",
+      "excerpt": "The USDA has launched one of the most consequential federal payroll modernization efforts in…",
+      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
+    },
+    {
+      "id": "2df98650da226faa",
+      "title": "How AI Is Reshaping the SAP S/4HANA Journey",
+      "url": "https://news.sap.com/2026/12/how-ai-reshapes-sap-s4hana-migration/",
+      "category": "consulting",
+      "source": "SAP News",
+      "evidence": "Company announcement",
+      "published": "2026-12-01T12:15:00+00:00",
+      "excerpt": "The foundation for an AI-ready enterprise is built during the SAP S/4HANA transition, not after it.",
+      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
+    },
+    {
+      "id": "20a6a7f032ff269f",
+      "title": "Agentic supply chain: A new operating model for a volatile world",
+      "url": "https://www.mckinsey.com/capabilities/operations/our-insights/agentic-supply-chain-a-new-operating-model-for-a-volatile-world",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-01T00:00:00+00:00",
+      "excerpt": "Resilience doesn’t mean redundancy everywhere. Leaders can keep core operations lean, make structural moves…",
+      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
+    },
+    {
+      "id": "e782c3204791080d",
+      "title": "Fixing the AI bottleneck: Get more value from the compute you already have",
+      "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/fixing-the-ai-bottleneck-get-more-value-from-the-compute-you-already-have",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-01T00:00:00+00:00",
+      "excerpt": "Smarter allocation of compute could be worth $68 billion of additional economic…",
+      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
+    },
+    {
+      "id": "597fce16a0503fc9",
+      "title": "The outlook for packaging demand in North America: Lessons from grocery",
+      "url": "https://www.mckinsey.com/industries/packaging-and-paper/our-insights/the-outlook-for-packaging-demand-in-na-lessons-from-grocery",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-01T00:00:00+00:00",
+      "excerpt": "The latest grocery research points to a packaging market facing uneven growth, changing consumer…",
+      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
+    },
+    {
+      "id": "55a127facbb52f7d",
+      "title": "How federal leaders can help unlock US defense manufacturing",
+      "url": "https://www.mckinsey.com/industries/public-sector/our-insights/how-federal-leaders-can-help-unlock-us-defense-manufacturing",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-01T00:00:00+00:00",
+      "excerpt": "A survey of 150 US defense suppliers reveals how government and industry can work together to…",
+      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
+    },
+    {
+      "id": "10d2162787d225eb",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-11-30T22:15:02+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
     },
     {
       "id": "d8ce1ccdf4ac4fcb",
@@ -138,6 +259,17 @@
       "firstSeen": "2026-11-30T19:21:28.050043+00:00"
     },
     {
+      "id": "ed36a6f663ddfbb0",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-11-30T00:00:00+00:00",
+      "excerpt": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control…",
+      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
+    },
+    {
       "id": "a435f3dde9cf1dba",
       "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
       "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
@@ -182,17 +314,6 @@
       "firstSeen": "2026-11-30T19:21:28.050043+00:00"
     },
     {
-      "id": "a1442a642d416780",
-      "title": "How cash optimization can make AI pay for itself",
-      "url": "https://www.mckinsey.com/industries/industrials/our-insights/how-cash-optimization-can-make-ai-pay-for-itself",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-11-30T00:00:00+00:00",
-      "excerpt": "Manufacturers don’t have to choose between protecting the balance sheet and investing in AI. The technology…",
-      "firstSeen": "2026-11-30T19:21:28.050043+00:00"
-    },
-    {
       "id": "fb740a5ff9d3d0e5",
       "title": "Mastering CBAM Compliance: What SAP’s Latest Release Means for Declarants",
       "url": "https://news.sap.com/2026/11/mastering-cbam-compliance-what-latest-sap-release-means-for-declarants/",
@@ -226,17 +347,6 @@
       "firstSeen": "2026-11-27T16:44:19.842713+00:00"
     },
     {
-      "id": "a663e6e3d7daa34a",
-      "title": "A blueprint for the United Kingdom’s next era of growth",
-      "url": "https://www.mckinsey.com/uk/our-insights/a-blueprint-for-the-united-kingdoms-next-era-of-growth",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-11-27T00:00:00+00:00",
-      "excerpt": "After years of economic stagnation, the United Kingdom has an opportunity to renew its economic…",
-      "firstSeen": "2026-11-27T16:44:19.842713+00:00"
-    },
-    {
       "id": "d8ae01de3d2bd88f",
       "title": "SAP and planqc Bring Quantum Computing into Business Processes",
       "url": "https://news.sap.com/2026/11/sap-planqc-bring-quantum-computing-business-processes/",
@@ -246,39 +356,6 @@
       "published": "2026-11-26T12:30:00+00:00",
       "excerpt": "MUNICH — With planqc, SAP can develop directly on real quantum hardware and shorten the path…",
       "firstSeen": "2026-11-26T16:58:24.257507+00:00"
-    },
-    {
-      "id": "a734da9d3a1d8760",
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-11-26T11:37:17+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-11-26T16:58:24.257507+00:00"
-    },
-    {
-      "id": "819f2bb8e324e5e7",
-      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "url": "https://huggingface.co/blog/training-swarms",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-11-26T00:00:00+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-11-26T16:58:24.257507+00:00"
-    },
-    {
-      "id": "de04c856fa060971",
-      "title": "AI Is Changing the First Job: Why Youth Employment Belongs on Every Business Agenda",
-      "url": "https://news.sap.com/2026/11/ai-changing-first-job-youth-employment-business-agenda/",
-      "category": "consulting",
-      "source": "SAP News",
-      "evidence": "Company announcement",
-      "published": "2026-11-25T11:15:00+00:00",
-      "excerpt": "The future of work cannot be built without young people.",
-      "firstSeen": "2026-11-25T17:17:57.090348+00:00"
     },
     {
       "id": "f2b3efc43e719a95",
@@ -323,17 +400,6 @@
       "published": "2026-11-24T13:00:00+00:00",
       "excerpt": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five…",
       "firstSeen": "2026-11-25T17:17:57.090348+00:00"
-    },
-    {
-      "id": "ca50cb4fe46ca2b1",
-      "title": "How the Atlas Copco Group Makes Skills Visible Throughout the Organization",
-      "url": "https://news.sap.com/2026/11/how-atlas-copco-group-makes-skills-visible-throughout-organization/",
-      "category": "consulting",
-      "source": "SAP News",
-      "evidence": "Company announcement",
-      "published": "2026-11-24T12:15:00+00:00",
-      "excerpt": "Becoming a skills-enabled organization starts with the way you think about talent.",
-      "firstSeen": "2026-11-24T17:51:03.676842+00:00"
     },
     {
       "id": "26d1b790ead3c134",
@@ -391,28 +457,6 @@
       "firstSeen": "2026-11-25T17:17:57.090348+00:00"
     },
     {
-      "id": "89a905d5eae9fa3e",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-11-24T00:00:00+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-11-25T17:17:57.090348+00:00"
-    },
-    {
-      "id": "a3c9028eefd69cfd",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-11-24T00:00:00+00:00",
-      "excerpt": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with…",
-      "firstSeen": "2026-11-25T17:17:57.090348+00:00"
-    },
-    {
       "id": "7e14b56be6744308",
       "title": "How Intentful uses dots to make more time for growth",
       "url": "https://openai.com/business/customer-stories/intentful-dots",
@@ -421,28 +465,6 @@
       "evidence": "Company announcement",
       "published": "2026-11-24T00:00:00+00:00",
       "excerpt": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and…",
-      "firstSeen": "2026-11-25T17:17:57.090348+00:00"
-    },
-    {
-      "id": "dcf3f8cffeeece14",
-      "title": "The AI readiness gap",
-      "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-ai-readiness-gap",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-11-24T00:00:00+00:00",
-      "excerpt": "Employees are ready for the AI transition. What’s preventing leaders from turning that readiness into results?",
-      "firstSeen": "2026-11-25T17:17:57.090348+00:00"
-    },
-    {
-      "id": "ba00c64cf5d66a89",
-      "title": "Regaining the competitiveness of Europe’s industrials the European way",
-      "url": "https://www.mckinsey.com/industries/industrials/our-insights/regaining-the-competitiveness-of-europes-industrials-the-european-way",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-11-24T00:00:00+00:00",
-      "excerpt": "Our research shows that 45 percent of European industrial companies exhibit heightened levels of financial stress…",
       "firstSeen": "2026-11-25T17:17:57.090348+00:00"
     },
     {
@@ -578,17 +600,6 @@
       "firstSeen": "2026-11-12T15:20:36.298221+00:00"
     },
     {
-      "id": "833534b672b8daa3",
-      "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-      "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-      "category": "ai",
-      "source": "Google DeepMind",
-      "evidence": "Company research",
-      "published": "2026-11-11T15:00:15+00:00",
-      "excerpt": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
-      "firstSeen": "2026-11-12T15:20:36.298221+00:00"
-    },
-    {
       "id": "6e8b7f1820153600",
       "title": "Professor Emeritus Jeffrey Goldstone, highly influential theoretical physicist, dies at 93",
       "url": "https://news.mit.edu/2026/physicist-jeffrey-goldstone-dies-1110",
@@ -597,17 +608,6 @@
       "evidence": "University reporting",
       "published": "2026-11-10T16:10:00+00:00",
       "excerpt": "An MIT faculty member for nearly half a century, Goldstone was a “theoretical physicist…",
-      "firstSeen": "2026-11-10T22:23:28.290767+00:00"
-    },
-    {
-      "id": "6d8eb3bcd497222d",
-      "title": "Gemini 4 Carbon is now available",
-      "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-      "category": "ai",
-      "source": "Google DeepMind",
-      "evidence": "Company research",
-      "published": "2026-11-10T16:03:47+00:00",
-      "excerpt": "",
       "firstSeen": "2026-11-10T22:23:28.290767+00:00"
     },
     {
