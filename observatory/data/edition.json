@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T02:44:52.185700+00:00",
+  "updatedAt": "2026-12-03T07:33:01.298798+00:00",
   "sources": [
     {
       "name": "APS Physics",
@@ -61,6 +61,182 @@
   ],
   "stories": [
     {
+      "id": "cbe7fe7c43bf2c42",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-12-03T05:01:31+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-03T07:33:01.298798+00:00"
+    },
+    {
+      "id": "91973d6827106f42",
+      "title": "Geopolitics and the geometry of global trade: December 2026 update",
+      "url": "https://www.mckinsey.com/mgi/our-research/global-trade-regional-updates",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-03T00:00:00+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-03T07:33:01.298798+00:00"
+    },
+    {
+      "id": "b29cd02dde08de01",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-02T20:00:00+00:00",
+      "excerpt": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and…",
+      "firstSeen": "2026-12-03T07:33:01.298798+00:00"
+    },
+    {
+      "id": "cb268dfcb2ffdabc",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-02T20:00:00+00:00",
+      "excerpt": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The…",
+      "firstSeen": "2026-12-03T07:33:01.298798+00:00"
+    },
+    {
+      "id": "b63be8ae138dbd99",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-12-02T15:59:23+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-03T07:33:01.298798+00:00"
+    },
+    {
+      "id": "8d911eb36001a8ea",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-12-02T15:06:47+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-03T07:33:01.298798+00:00"
+    },
+    {
+      "id": "7015dd315a2b3940",
+      "title": "Colleagues on Four Paws: Assistance Dogs at SAP",
+      "url": "https://news.sap.com/2026/12/assistance-dogs-sap-workplace-colleagues-on-four-paws/",
+      "category": "consulting",
+      "source": "SAP News",
+      "evidence": "Company announcement",
+      "published": "2026-12-02T11:15:00+00:00",
+      "excerpt": "Freya as an important part of how he manages everyday life, both at home and at work",
+      "firstSeen": "2026-12-03T07:33:01.298798+00:00"
+    },
+    {
+      "id": "31e8266506598d4f",
+      "title": "Keeping Time with Correlated Quantum Ticks",
+      "url": "http://link.aps.org/doi/10.1103/Physics.19.164",
+      "category": "physics",
+      "source": "APS Physics",
+      "evidence": "Research commentary",
+      "published": "2026-12-02T10:00:00+00:00",
+      "excerpt": "Author(s): Mischa Woods Calculations show that quantum correlations between a clock’s ticks can suppress the accumulation of timing errors,…",
+      "firstSeen": "2026-12-03T07:33:01.298798+00:00"
+    },
+    {
+      "id": "5bd1befd09e03063",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-02T08:00:00+00:00",
+      "excerpt": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s…",
+      "firstSeen": "2026-12-03T07:33:01.298798+00:00"
+    },
+    {
+      "id": "1e64b36b869d8d72",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-02T01:05:00+00:00",
+      "excerpt": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue…",
+      "firstSeen": "2026-12-03T07:33:01.298798+00:00"
+    },
+    {
+      "id": "29451cfad35c65c6",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-02T00:00:00+00:00",
+      "excerpt": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate…",
+      "firstSeen": "2026-12-03T07:33:01.298798+00:00"
+    },
+    {
+      "id": "b0b0d8a03e09294c",
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-02T00:00:00+00:00",
+      "excerpt": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more,…",
+      "firstSeen": "2026-12-03T07:33:01.298798+00:00"
+    },
+    {
+      "id": "02aec8b53abe4b23",
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-02T00:00:00+00:00",
+      "excerpt": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across…",
+      "firstSeen": "2026-12-03T07:33:01.298798+00:00"
+    },
+    {
+      "id": "8fe571ad384ef01f",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-12-02T00:00:00+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-03T07:33:01.298798+00:00"
+    },
+    {
+      "id": "55a127facbb52f7d",
+      "title": "How federal leaders can help unlock US defense manufacturing",
+      "url": "https://www.mckinsey.com/industries/public-sector/our-insights/how-federal-leaders-can-help-unlock-us-defense-manufacturing",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-02T00:00:00+00:00",
+      "excerpt": "A survey of 150 US defense suppliers reveals how government and industry can work together to…",
+      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
+    },
+    {
+      "id": "cdfffedbf27fce1b",
+      "title": "The AI value gap: Adoption everywhere, value still emerging",
+      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-ai-value-gap-adoption-everywhere-value-still-emerging",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-02T00:00:00+00:00",
+      "excerpt": "AI adoption is widespread, but its impact has yet to appear in most companies’ earnings. Closing…",
+      "firstSeen": "2026-12-03T07:33:01.298798+00:00"
+    },
+    {
       "id": "44bff40c9fe9a872",
       "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
       "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
@@ -80,28 +256,6 @@
       "evidence": "Company research",
       "published": "2026-12-01T16:58:29+00:00",
       "excerpt": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
-    },
-    {
-      "id": "0578a492dd719d53",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-01T16:30:00+00:00",
-      "excerpt": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
-    },
-    {
-      "id": "4429878c784dc5cc",
-      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-12-01T15:56:55+00:00",
-      "excerpt": "",
       "firstSeen": "2026-12-02T02:44:52.185700+00:00"
     },
     {
@@ -171,17 +325,6 @@
       "firstSeen": "2026-12-02T02:44:52.185700+00:00"
     },
     {
-      "id": "55a127facbb52f7d",
-      "title": "How federal leaders can help unlock US defense manufacturing",
-      "url": "https://www.mckinsey.com/industries/public-sector/our-insights/how-federal-leaders-can-help-unlock-us-defense-manufacturing",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-01T00:00:00+00:00",
-      "excerpt": "A survey of 150 US defense suppliers reveals how government and industry can work together to…",
-      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
-    },
-    {
       "id": "10d2162787d225eb",
       "title": "State of Open Source on Hugging Face: Fall 2026",
       "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
@@ -204,17 +347,6 @@
       "firstSeen": "2026-11-30T19:21:28.050043+00:00"
     },
     {
-      "id": "08fba4038b5b168c",
-      "title": "AutoFA: Towards Targeted AI Improvement",
-      "url": "https://huggingface.co/blog/nvidia/autofa",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-11-30T13:56:10+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-11-30T19:21:28.050043+00:00"
-    },
-    {
       "id": "7058a1fc6df862d5",
       "title": "How SAP Store Private Offers Changed the Way SCT Software Goes to Market",
       "url": "https://news.sap.com/2026/11/sap-store-private-offers-sct-software/",
@@ -223,28 +355,6 @@
       "evidence": "Company announcement",
       "published": "2026-11-30T12:15:00+00:00",
       "excerpt": "When procurement moves at the speed of the solution, the whole sales…",
-      "firstSeen": "2026-11-30T19:21:28.050043+00:00"
-    },
-    {
-      "id": "6852b0c2f6764cdd",
-      "title": "Edge AI in wonderland",
-      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-11-30T11:16:32+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-11-30T19:21:28.050043+00:00"
-    },
-    {
-      "id": "c342853d324ffd16",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-11-30T08:00:00+00:00",
-      "excerpt": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each…",
       "firstSeen": "2026-11-30T19:21:28.050043+00:00"
     },
     {
@@ -259,28 +369,6 @@
       "firstSeen": "2026-11-30T19:21:28.050043+00:00"
     },
     {
-      "id": "ed36a6f663ddfbb0",
-      "title": "People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-11-30T00:00:00+00:00",
-      "excerpt": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control…",
-      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
-    },
-    {
-      "id": "a435f3dde9cf1dba",
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-11-30T00:00:00+00:00",
-      "excerpt": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his…",
-      "firstSeen": "2026-11-30T19:21:28.050043+00:00"
-    },
-    {
       "id": "47054936ec2fda14",
       "title": "The pharma operations reset: Choosing what matters",
       "url": "https://www.mckinsey.com/industries/life-sciences/our-insights/the-pharma-operations-reset-choosing-what-matters",
@@ -289,28 +377,6 @@
       "evidence": "Consulting perspective",
       "published": "2026-11-30T00:00:00+00:00",
       "excerpt": "Faster launches, regionalized networks, and AI are expanding pharma’s operational agenda. Portfolio economics can help leaders concentrate capital,…",
-      "firstSeen": "2026-11-30T19:21:28.050043+00:00"
-    },
-    {
-      "id": "665d4214a076bbdd",
-      "title": "How M Group built a platform-led operating model to deliver better and faster outcomes for its clients",
-      "url": "https://www.mckinsey.com/capabilities/operations/how-we-help-clients/how-m-group-built-a-platform-led-operating-model-to-deliver-better-and-faster-outcomes-for-its-clients",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-11-30T00:00:00+00:00",
-      "excerpt": "Working with McKinsey, UK infrastructure services company M…",
-      "firstSeen": "2026-11-30T19:21:28.050043+00:00"
-    },
-    {
-      "id": "0d0b613c80c63557",
-      "title": "State of Fashion 2027: Designing the next wave of growth",
-      "url": "https://www.mckinsey.com/industries/retail/our-insights/state-of-fashion",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-11-30T00:00:00+00:00",
-      "excerpt": "In a low-growth 2027, there are still emerging demand pockets, from hot spot US cities…",
       "firstSeen": "2026-11-30T19:21:28.050043+00:00"
     },
     {
@@ -334,28 +400,6 @@
       "published": "2026-11-27T10:15:00+00:00",
       "excerpt": "Enterprise AI success depends on trusted data, business context, human…",
       "firstSeen": "2026-11-27T16:44:19.842713+00:00"
-    },
-    {
-      "id": "c2bd7953104652e4",
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "url": "https://huggingface.co/blog/video-trainium3",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-11-27T00:00:00+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-11-27T16:44:19.842713+00:00"
-    },
-    {
-      "id": "d8ae01de3d2bd88f",
-      "title": "SAP and planqc Bring Quantum Computing into Business Processes",
-      "url": "https://news.sap.com/2026/11/sap-planqc-bring-quantum-computing-business-processes/",
-      "category": "consulting",
-      "source": "SAP News",
-      "evidence": "Company announcement",
-      "published": "2026-11-26T12:30:00+00:00",
-      "excerpt": "MUNICH — With planqc, SAP can develop directly on real quantum hardware and shorten the path…",
-      "firstSeen": "2026-11-26T16:58:24.257507+00:00"
     },
     {
       "id": "f2b3efc43e719a95",
@@ -391,17 +435,6 @@
       "firstSeen": "2026-11-26T16:58:24.257507+00:00"
     },
     {
-      "id": "ac2f786b30f6d457",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-11-24T13:00:00+00:00",
-      "excerpt": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five…",
-      "firstSeen": "2026-11-25T17:17:57.090348+00:00"
-    },
-    {
       "id": "26d1b790ead3c134",
       "title": "Four Habits of Tech-Savvy Leaders",
       "url": "https://sloanreview.mit.edu/article/four-habits-of-tech-savvy-leaders/",
@@ -411,17 +444,6 @@
       "published": "2026-11-24T12:00:48+00:00",
       "excerpt": "Sidsel Sorensen / Ikon Images The new technology thundered onto the scene, generating fear and elation. Financial markets gyrated. An…",
       "firstSeen": "2026-11-24T17:51:03.676842+00:00"
-    },
-    {
-      "id": "7758c04a629331bf",
-      "title": "Searching for distant planets with Astra",
-      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-11-24T11:00:00+00:00",
-      "excerpt": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler…",
-      "firstSeen": "2026-11-25T17:17:57.090348+00:00"
     },
     {
       "id": "b5233d6721cccaf4",
@@ -454,17 +476,6 @@
       "evidence": "Research commentary",
       "published": "2026-11-24T10:00:00+00:00",
       "excerpt": "Author(s): Rachel Berkowitz One promising test fails to distinguish between signals from supermassive black holes and those from primordial gravitational…",
-      "firstSeen": "2026-11-25T17:17:57.090348+00:00"
-    },
-    {
-      "id": "7e14b56be6744308",
-      "title": "How Intentful uses dots to make more time for growth",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-11-24T00:00:00+00:00",
-      "excerpt": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and…",
       "firstSeen": "2026-11-25T17:17:57.090348+00:00"
     },
     {
@@ -501,17 +512,6 @@
       "firstSeen": "2026-11-24T17:51:03.676842+00:00"
     },
     {
-      "id": "913315609fe3d729",
-      "title": "A Paradox That Still Puzzles Physicists",
-      "url": "http://link.aps.org/doi/10.1103/Physics.19.162",
-      "category": "physics",
-      "source": "APS Physics",
-      "evidence": "Research commentary",
-      "published": "2026-11-23T10:00:00+00:00",
-      "excerpt": "Author(s): Michael Schirber A survey of leading researchers finds broad agreement that information escapes from black holes—but little consensus…",
-      "firstSeen": "2026-11-24T17:51:03.676842+00:00"
-    },
-    {
       "id": "06caffa3d555e0ae",
       "title": "A tiny superconducting sandwich could help computers use less energy",
       "url": "https://news.mit.edu/2026/tiny-superconducting-sandwich-could-help-computers-use-less-energy-1120",
@@ -545,6 +545,17 @@
       "firstSeen": "2026-11-18T23:24:57.568209+00:00"
     },
     {
+      "id": "038b605491b0a4a8",
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+      "category": "ai",
+      "source": "Google DeepMind",
+      "evidence": "Company research",
+      "published": "2026-11-18T21:35:43+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-03T07:33:01.298798+00:00"
+    },
+    {
       "id": "cac57b5217ba2caa",
       "title": "Genie 4 is now available",
       "url": "https://deepmind.google/blog/genie-4-is-now-available/",
@@ -576,17 +587,6 @@
       "published": "2026-11-16T12:46:23+00:00",
       "excerpt": "Andrew Baker/Ikon Images As of 2024, over 38 million Americans were providing unpaid care to an older…",
       "firstSeen": "2026-11-16T15:53:06.055481+00:00"
-    },
-    {
-      "id": "c7a410ad3b862809",
-      "title": "Introducing Gemini 4 Hydrogen",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-      "category": "ai",
-      "source": "Google DeepMind",
-      "evidence": "Company research",
-      "published": "2026-11-12T18:00:50+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-11-12T22:44:47.299192+00:00"
     },
     {
       "id": "9b52875eb1c53b2c",
