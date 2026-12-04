@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T07:33:01.298798+00:00",
+  "updatedAt": "2026-12-04T09:10:58.521953+00:00",
   "sources": [
     {
       "name": "APS Physics",
@@ -13,8 +13,9 @@
       "name": "Google DeepMind",
       "category": "ai",
       "url": "https://deepmind.google/blog/rss.xml",
-      "ok": true,
-      "count": 7
+      "ok": false,
+      "count": 7,
+      "error": "ParseError"
     },
     {
       "name": "Hugging Face",
@@ -61,6 +62,105 @@
   ],
   "stories": [
     {
+      "id": "5eca8860eaebf67e",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-12-04T00:00:00+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-04T09:10:58.521953+00:00"
+    },
+    {
+      "id": "24de8b658c512d05",
+      "title": "Heeding the call to serve: An interview with Doug Beck",
+      "url": "https://www.mckinsey.com/industries/public-sector/our-insights/heeding-the-call-to-serve-an-interview-with-doug-beck",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-04T00:00:00+00:00",
+      "excerpt": "The former Apple executive, combat veteran, and Defense Innovation Unit director discusses service-oriented leadership, AI’s…",
+      "firstSeen": "2026-12-04T09:10:58.521953+00:00"
+    },
+    {
+      "id": "c86dc9c84cf7f490",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-12-03T15:55:32+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-04T09:10:58.521953+00:00"
+    },
+    {
+      "id": "4cb875fa8c036c79",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-03T14:00:00+00:00",
+      "excerpt": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "firstSeen": "2026-12-04T09:10:58.521953+00:00"
+    },
+    {
+      "id": "24b49b32db1e8293",
+      "title": "COP31: After Antalya, the Economy Leads",
+      "url": "https://news.sap.com/2026/12/cop31-after-antalya-economy-leads/",
+      "category": "consulting",
+      "source": "SAP News",
+      "evidence": "Company announcement",
+      "published": "2026-12-03T12:15:00+00:00",
+      "excerpt": "Clean energy is advancing for resilience, competitiveness, and security—with or without a political deal.",
+      "firstSeen": "2026-12-04T09:10:58.521953+00:00"
+    },
+    {
+      "id": "945434b71ed25cba",
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-03T12:00:00+00:00",
+      "excerpt": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal…",
+      "firstSeen": "2026-12-04T09:10:58.521953+00:00"
+    },
+    {
+      "id": "3701f3b2df73fe50",
+      "title": "AI May Find the Perfect Gift, But Trusted Brands Still Win the Holidays",
+      "url": "https://news.sap.com/2026/12/sap-holiday-shopping-season-2026/",
+      "category": "consulting",
+      "source": "SAP News",
+      "evidence": "Company announcement",
+      "published": "2026-12-03T11:15:00+00:00",
+      "excerpt": "One in three consumers delegate purchase decisions to AI, but 51% of…",
+      "firstSeen": "2026-12-04T09:10:58.521953+00:00"
+    },
+    {
+      "id": "71a09d8be0856028",
+      "title": "Modeling Radiation Damage in Nuclear Fusion Reactors",
+      "url": "http://link.aps.org/doi/10.1103/Physics.19.s155",
+      "category": "physics",
+      "source": "APS Physics",
+      "evidence": "Research commentary",
+      "published": "2026-12-03T10:00:00+00:00",
+      "excerpt": "Author(s): Michael Schirber Researchers have created a fusion-reactor model that helps to identify the effects of neutron irradiation…",
+      "firstSeen": "2026-12-04T09:10:58.521953+00:00"
+    },
+    {
+      "id": "3e66faa090f5761e",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-03T08:00:00+00:00",
+      "excerpt": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior…",
+      "firstSeen": "2026-12-04T09:10:58.521953+00:00"
+    },
+    {
       "id": "cbe7fe7c43bf2c42",
       "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
       "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
@@ -70,6 +170,39 @@
       "published": "2026-12-03T05:01:31+00:00",
       "excerpt": "",
       "firstSeen": "2026-12-03T07:33:01.298798+00:00"
+    },
+    {
+      "id": "d20d1c7e7616d487",
+      "title": "Not too big or too small: The Goldilocks level for rewiring government",
+      "url": "https://www.mckinsey.com/industries/public-sector/our-insights/not-too-big-or-too-small-the-goldilocks-level-for-rewiring-government",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-03T00:00:00+00:00",
+      "excerpt": "The key to scaling government digital transformations may lie in choosing the right…",
+      "firstSeen": "2026-12-04T09:10:58.521953+00:00"
+    },
+    {
+      "id": "d796d20354277dc9",
+      "title": "AI is changing the way consumers shop. Are CMOs ready?",
+      "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/ai-is-changing-the-way-consumers-shop-are-cmos-ready",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-03T00:00:00+00:00",
+      "excerpt": "The era of campaign-centric marketing is fast becoming obsolete—yet fewer than 10 percent of marketing…",
+      "firstSeen": "2026-12-04T09:10:58.521953+00:00"
+    },
+    {
+      "id": "a1ae93b0a4c592a0",
+      "title": "Insurance’s moonshot: Automated, end-to-end claims processing",
+      "url": "https://www.mckinsey.com/industries/financial-services/our-insights/insurances-moonshot-automated-end-to-end-claims-processing",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-03T00:00:00+00:00",
+      "excerpt": "Assured CEO and Cofounder Justin Lewis-Weber weighs in on how AI could move the efficient frontier in claims and…",
+      "firstSeen": "2026-12-04T09:10:58.521953+00:00"
     },
     {
       "id": "91973d6827106f42",
@@ -102,17 +235,6 @@
       "evidence": "Company announcement",
       "published": "2026-12-02T20:00:00+00:00",
       "excerpt": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The…",
-      "firstSeen": "2026-12-03T07:33:01.298798+00:00"
-    },
-    {
-      "id": "b63be8ae138dbd99",
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "url": "https://huggingface.co/blog/allenai/molmoweb2",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-12-02T15:59:23+00:00",
-      "excerpt": "",
       "firstSeen": "2026-12-03T07:33:01.298798+00:00"
     },
     {
@@ -171,39 +293,6 @@
       "firstSeen": "2026-12-03T07:33:01.298798+00:00"
     },
     {
-      "id": "29451cfad35c65c6",
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "url": "https://openai.com/business/customer-stories/godaddy",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-02T00:00:00+00:00",
-      "excerpt": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate…",
-      "firstSeen": "2026-12-03T07:33:01.298798+00:00"
-    },
-    {
-      "id": "b0b0d8a03e09294c",
-      "title": "Momentic builds software tests that adapt as products change",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-02T00:00:00+00:00",
-      "excerpt": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more,…",
-      "firstSeen": "2026-12-03T07:33:01.298798+00:00"
-    },
-    {
-      "id": "02aec8b53abe4b23",
-      "title": "Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-02T00:00:00+00:00",
-      "excerpt": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across…",
-      "firstSeen": "2026-12-03T07:33:01.298798+00:00"
-    },
-    {
       "id": "8fe571ad384ef01f",
       "title": "Voice Code Bench joins the Open ASR Leaderboard",
       "url": "https://huggingface.co/blog/voice-code-bench",
@@ -245,7 +334,8 @@
       "evidence": "Company research",
       "published": "2026-12-01T17:01:46+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
+      "firstSeen": "2026-12-02T02:44:52.185700+00:00",
+      "retained": true
     },
     {
       "id": "8865f1872d6a4d13",
@@ -256,7 +346,8 @@
       "evidence": "Company research",
       "published": "2026-12-01T16:58:29+00:00",
       "excerpt": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
+      "firstSeen": "2026-12-02T02:44:52.185700+00:00",
+      "retained": true
     },
     {
       "id": "167cc122864d48b1",
@@ -292,39 +383,6 @@
       "firstSeen": "2026-12-02T02:44:52.185700+00:00"
     },
     {
-      "id": "20a6a7f032ff269f",
-      "title": "Agentic supply chain: A new operating model for a volatile world",
-      "url": "https://www.mckinsey.com/capabilities/operations/our-insights/agentic-supply-chain-a-new-operating-model-for-a-volatile-world",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-01T00:00:00+00:00",
-      "excerpt": "Resilience doesn’t mean redundancy everywhere. Leaders can keep core operations lean, make structural moves…",
-      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
-    },
-    {
-      "id": "e782c3204791080d",
-      "title": "Fixing the AI bottleneck: Get more value from the compute you already have",
-      "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/fixing-the-ai-bottleneck-get-more-value-from-the-compute-you-already-have",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-01T00:00:00+00:00",
-      "excerpt": "Smarter allocation of compute could be worth $68 billion of additional economic…",
-      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
-    },
-    {
-      "id": "597fce16a0503fc9",
-      "title": "The outlook for packaging demand in North America: Lessons from grocery",
-      "url": "https://www.mckinsey.com/industries/packaging-and-paper/our-insights/the-outlook-for-packaging-demand-in-na-lessons-from-grocery",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-01T00:00:00+00:00",
-      "excerpt": "The latest grocery research points to a packaging market facing uneven growth, changing consumer…",
-      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
-    },
-    {
       "id": "10d2162787d225eb",
       "title": "State of Open Source on Hugging Face: Fall 2026",
       "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
@@ -334,17 +392,6 @@
       "published": "2026-11-30T22:15:02+00:00",
       "excerpt": "",
       "firstSeen": "2026-12-02T02:44:52.185700+00:00"
-    },
-    {
-      "id": "d8ce1ccdf4ac4fcb",
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-11-30T15:10:01+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-11-30T19:21:28.050043+00:00"
     },
     {
       "id": "7058a1fc6df862d5",
@@ -367,39 +414,6 @@
       "published": "2026-11-30T05:15:00+00:00",
       "excerpt": "SAP is deeply embedded in India’s economic modernization, powering critical industries, enabling cloud transformation, and helping organizations adopt…",
       "firstSeen": "2026-11-30T19:21:28.050043+00:00"
-    },
-    {
-      "id": "47054936ec2fda14",
-      "title": "The pharma operations reset: Choosing what matters",
-      "url": "https://www.mckinsey.com/industries/life-sciences/our-insights/the-pharma-operations-reset-choosing-what-matters",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-11-30T00:00:00+00:00",
-      "excerpt": "Faster launches, regionalized networks, and AI are expanding pharma’s operational agenda. Portfolio economics can help leaders concentrate capital,…",
-      "firstSeen": "2026-11-30T19:21:28.050043+00:00"
-    },
-    {
-      "id": "fb740a5ff9d3d0e5",
-      "title": "Mastering CBAM Compliance: What SAP’s Latest Release Means for Declarants",
-      "url": "https://news.sap.com/2026/11/mastering-cbam-compliance-what-latest-sap-release-means-for-declarants/",
-      "category": "consulting",
-      "source": "SAP News",
-      "evidence": "Company announcement",
-      "published": "2026-11-27T11:15:00+00:00",
-      "excerpt": "Businesses have less than a year to ensure their often manual and fragmented compliance processes…",
-      "firstSeen": "2026-11-27T16:44:19.842713+00:00"
-    },
-    {
-      "id": "301bd3822774fe27",
-      "title": "Building Your First Agentic Use Case: New Whitepaper Offers a Road Map for Enterprise AI",
-      "url": "https://news.sap.com/2026/11/build-first-agentic-use-case-new-whitepaper-road-map-enterprise-ai/",
-      "category": "consulting",
-      "source": "SAP News",
-      "evidence": "Company announcement",
-      "published": "2026-11-27T10:15:00+00:00",
-      "excerpt": "Enterprise AI success depends on trusted data, business context, human…",
-      "firstSeen": "2026-11-27T16:44:19.842713+00:00"
     },
     {
       "id": "f2b3efc43e719a95",
@@ -432,7 +446,8 @@
       "evidence": "Company research",
       "published": "2026-11-24T13:07:53+00:00",
       "excerpt": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass…",
-      "firstSeen": "2026-11-26T16:58:24.257507+00:00"
+      "firstSeen": "2026-11-26T16:58:24.257507+00:00",
+      "retained": true
     },
     {
       "id": "26d1b790ead3c134",
@@ -487,7 +502,8 @@
       "evidence": "Company research",
       "published": "2026-11-23T16:59:40+00:00",
       "excerpt": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-      "firstSeen": "2026-11-23T18:17:33.838309+00:00"
+      "firstSeen": "2026-11-23T18:17:33.838309+00:00",
+      "retained": true
     },
     {
       "id": "291bedbe6039488b",
@@ -499,17 +515,6 @@
       "published": "2026-11-23T12:00:07+00:00",
       "excerpt": "Grundini/Ikon Images For four decades, I have studied work and working lives. During that time, I have watched assumptions…",
       "firstSeen": "2026-11-23T18:17:33.838309+00:00"
-    },
-    {
-      "id": "51319465788bd8e8",
-      "title": "Symmetry Guides the Search for Magnetic Order",
-      "url": "http://link.aps.org/doi/10.1103/Physics.19.157",
-      "category": "physics",
-      "source": "APS Physics",
-      "evidence": "Research commentary",
-      "published": "2026-11-23T10:00:00+00:00",
-      "excerpt": "Author(s): Zhi-Da Song New symmetry-based computational approaches could make it easier to identify magnetic materials for spintronic devices…",
-      "firstSeen": "2026-11-24T17:51:03.676842+00:00"
     },
     {
       "id": "06caffa3d555e0ae",
@@ -542,7 +547,8 @@
       "evidence": "Company research",
       "published": "2026-11-18T21:35:43+00:00",
       "excerpt": "",
-      "firstSeen": "2026-11-18T23:24:57.568209+00:00"
+      "firstSeen": "2026-11-18T23:24:57.568209+00:00",
+      "retained": true
     },
     {
       "id": "038b605491b0a4a8",
@@ -553,7 +559,8 @@
       "evidence": "Company research",
       "published": "2026-11-18T21:35:43+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-03T07:33:01.298798+00:00"
+      "firstSeen": "2026-12-03T07:33:01.298798+00:00",
+      "retained": true
     },
     {
       "id": "cac57b5217ba2caa",
@@ -564,7 +571,8 @@
       "evidence": "Company research",
       "published": "2026-11-18T18:13:42+00:00",
       "excerpt": "",
-      "firstSeen": "2026-11-18T23:24:57.568209+00:00"
+      "firstSeen": "2026-11-18T23:24:57.568209+00:00",
+      "retained": true
     },
     {
       "id": "6b58f7f5b6967ffa",

@@ -4,7 +4,79 @@
     <title>The Observatory</title>
     <link>https://sahirvhora.github.io/observatory/</link>
     <description>AI, physics and consulting. A small daily reading ritual.</description>
-    <lastBuildDate>Thu, 03 Dec 2026 07:33:01 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:10:58 +0000</lastBuildDate>
+    <item>
+      <title>Welcome Qwen 4: Cutting-edge intelligence on-device</title>
+      <link>https://huggingface.co/blog/qwen4</link>
+      <guid>https://huggingface.co/blog/qwen4</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Heeding the call to serve: An interview with Doug Beck</title>
+      <link>https://www.mckinsey.com/industries/public-sector/our-insights/heeding-the-call-to-serve-an-interview-with-doug-beck</link>
+      <guid>https://www.mckinsey.com/industries/public-sector/our-insights/heeding-the-call-to-serve-an-interview-with-doug-beck</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The former Apple executive, combat veteran, and Defense Innovation Unit director discusses service-oriented leadership, AI’s…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</title>
+      <link>https://huggingface.co/blog/allenai/molmo3</link>
+      <guid>https://huggingface.co/blog/allenai/molmo3</guid>
+      <pubDate>Thu, 03 Dec 2026 15:55:32 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Intuit and OpenAI build NightFalcon to secure complex workflows</title>
+      <link>https://openai.com/business/customer-stories/intuit</link>
+      <guid>https://openai.com/business/customer-stories/intuit</guid>
+      <pubDate>Thu, 03 Dec 2026 14:00:00 +0000</pubDate>
+      <description>NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.</description>
+      <category>ai</category>
+    </item>
+    <item>
+      <title>COP31: After Antalya, the Economy Leads</title>
+      <link>https://news.sap.com/2026/12/cop31-after-antalya-economy-leads/</link>
+      <guid>https://news.sap.com/2026/12/cop31-after-antalya-economy-leads/</guid>
+      <pubDate>Thu, 03 Dec 2026 12:15:00 +0000</pubDate>
+      <description>Clean energy is advancing for resilience, competitiveness, and security—with or without a political deal.</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>How we measure alignment</title>
+      <link>https://openai.com/index/how-we-measure-alignment</link>
+      <guid>https://openai.com/index/how-we-measure-alignment</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+      <description>We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal…</description>
+      <category>ai</category>
+    </item>
+    <item>
+      <title>AI May Find the Perfect Gift, But Trusted Brands Still Win the Holidays</title>
+      <link>https://news.sap.com/2026/12/sap-holiday-shopping-season-2026/</link>
+      <guid>https://news.sap.com/2026/12/sap-holiday-shopping-season-2026/</guid>
+      <pubDate>Thu, 03 Dec 2026 11:15:00 +0000</pubDate>
+      <description>One in three consumers delegate purchase decisions to AI, but 51% of…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>Modeling Radiation Damage in Nuclear Fusion Reactors</title>
+      <link>http://link.aps.org/doi/10.1103/Physics.19.s155</link>
+      <guid>http://link.aps.org/doi/10.1103/Physics.19.s155</guid>
+      <pubDate>Thu, 03 Dec 2026 10:00:00 +0000</pubDate>
+      <description>Author(s): Michael Schirber Researchers have created a fusion-reactor model that helps to identify the effects of neutron irradiation…</description>
+      <category>physics</category>
+    </item>
+    <item>
+      <title>Pillsbury is rethinking access to its collective legal knowledge</title>
+      <link>https://openai.com/business/customer-stories/pillsbury</link>
+      <guid>https://openai.com/business/customer-stories/pillsbury</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+      <description>Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior…</description>
+      <category>ai</category>
+    </item>
     <item>
       <title>VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs</title>
       <link>https://huggingface.co/blog/qvac/visionpsy2-blog</link>
@@ -12,6 +84,30 @@
       <pubDate>Thu, 03 Dec 2026 05:01:31 +0000</pubDate>
       <description />
       <category>ai</category>
+    </item>
+    <item>
+      <title>Not too big or too small: The Goldilocks level for rewiring government</title>
+      <link>https://www.mckinsey.com/industries/public-sector/our-insights/not-too-big-or-too-small-the-goldilocks-level-for-rewiring-government</link>
+      <guid>https://www.mckinsey.com/industries/public-sector/our-insights/not-too-big-or-too-small-the-goldilocks-level-for-rewiring-government</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The key to scaling government digital transformations may lie in choosing the right…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>AI is changing the way consumers shop. Are CMOs ready?</title>
+      <link>https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/ai-is-changing-the-way-consumers-shop-are-cmos-ready</link>
+      <guid>https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/ai-is-changing-the-way-consumers-shop-are-cmos-ready</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The era of campaign-centric marketing is fast becoming obsolete—yet fewer than 10 percent of marketing…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>Insurance’s moonshot: Automated, end-to-end claims processing</title>
+      <link>https://www.mckinsey.com/industries/financial-services/our-insights/insurances-moonshot-automated-end-to-end-claims-processing</link>
+      <guid>https://www.mckinsey.com/industries/financial-services/our-insights/insurances-moonshot-automated-end-to-end-claims-processing</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Assured CEO and Cofounder Justin Lewis-Weber weighs in on how AI could move the efficient frontier in claims and…</description>
+      <category>consulting</category>
     </item>
     <item>
       <title>Geopolitics and the geometry of global trade: December 2026 update</title>
@@ -35,14 +131,6 @@
       <guid>https://openai.com/business/customer-stories/leave-a-nest</guid>
       <pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
       <description>The day before a seminar, George Yoshida’s dot spotted an outdated slide. The…</description>
-      <category>ai</category>
-    </item>
-    <item>
-      <title>Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning</title>
-      <link>https://huggingface.co/blog/allenai/molmoweb2</link>
-      <guid>https://huggingface.co/blog/allenai/molmoweb2</guid>
-      <pubDate>Wed, 02 Dec 2026 15:59:23 +0000</pubDate>
-      <description />
       <category>ai</category>
     </item>
     <item>
@@ -83,30 +171,6 @@
       <guid>https://openai.com/index/expanding-our-salesforce-partnership</guid>
       <pubDate>Wed, 02 Dec 2026 01:05:00 +0000</pubDate>
       <description>OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue…</description>
-      <category>ai</category>
-    </item>
-    <item>
-      <title>How GoDaddy brings OpenAI Daybreak into everyday security work</title>
-      <link>https://openai.com/business/customer-stories/godaddy</link>
-      <guid>https://openai.com/business/customer-stories/godaddy</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <description>GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate…</description>
-      <category>ai</category>
-    </item>
-    <item>
-      <title>Momentic builds software tests that adapt as products change</title>
-      <link>https://openai.com/business/customer-stories/momentic</link>
-      <guid>https://openai.com/business/customer-stories/momentic</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more,…</description>
-      <category>ai</category>
-    </item>
-    <item>
-      <title>Bringing dots to more people in ChatGPT</title>
-      <link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
-      <guid>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across…</description>
       <category>ai</category>
     </item>
     <item>
@@ -174,42 +238,10 @@
       <category>consulting</category>
     </item>
     <item>
-      <title>Agentic supply chain: A new operating model for a volatile world</title>
-      <link>https://www.mckinsey.com/capabilities/operations/our-insights/agentic-supply-chain-a-new-operating-model-for-a-volatile-world</link>
-      <guid>https://www.mckinsey.com/capabilities/operations/our-insights/agentic-supply-chain-a-new-operating-model-for-a-volatile-world</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Resilience doesn’t mean redundancy everywhere. Leaders can keep core operations lean, make structural moves…</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>Fixing the AI bottleneck: Get more value from the compute you already have</title>
-      <link>https://www.mckinsey.com/capabilities/quantumblack/our-insights/fixing-the-ai-bottleneck-get-more-value-from-the-compute-you-already-have</link>
-      <guid>https://www.mckinsey.com/capabilities/quantumblack/our-insights/fixing-the-ai-bottleneck-get-more-value-from-the-compute-you-already-have</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Smarter allocation of compute could be worth $68 billion of additional economic…</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>The outlook for packaging demand in North America: Lessons from grocery</title>
-      <link>https://www.mckinsey.com/industries/packaging-and-paper/our-insights/the-outlook-for-packaging-demand-in-na-lessons-from-grocery</link>
-      <guid>https://www.mckinsey.com/industries/packaging-and-paper/our-insights/the-outlook-for-packaging-demand-in-na-lessons-from-grocery</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The latest grocery research points to a packaging market facing uneven growth, changing consumer…</description>
-      <category>consulting</category>
-    </item>
-    <item>
       <title>State of Open Source on Hugging Face: Fall 2026</title>
       <link>https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</link>
       <guid>https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</guid>
       <pubDate>Mon, 30 Nov 2026 22:15:02 +0000</pubDate>
-      <description />
-      <category>ai</category>
-    </item>
-    <item>
-      <title>Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion</title>
-      <link>https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</link>
-      <guid>https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</guid>
-      <pubDate>Mon, 30 Nov 2026 15:10:01 +0000</pubDate>
       <description />
       <category>ai</category>
     </item>
@@ -227,30 +259,6 @@
       <guid>https://news.sap.com/2026/11/how-sap-helps-accelerate-india-growth/</guid>
       <pubDate>Mon, 30 Nov 2026 05:15:00 +0000</pubDate>
       <description>SAP is deeply embedded in India’s economic modernization, powering critical industries, enabling cloud transformation, and helping organizations adopt…</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>The pharma operations reset: Choosing what matters</title>
-      <link>https://www.mckinsey.com/industries/life-sciences/our-insights/the-pharma-operations-reset-choosing-what-matters</link>
-      <guid>https://www.mckinsey.com/industries/life-sciences/our-insights/the-pharma-operations-reset-choosing-what-matters</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Faster launches, regionalized networks, and AI are expanding pharma’s operational agenda. Portfolio economics can help leaders concentrate capital,…</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>Mastering CBAM Compliance: What SAP’s Latest Release Means for Declarants</title>
-      <link>https://news.sap.com/2026/11/mastering-cbam-compliance-what-latest-sap-release-means-for-declarants/</link>
-      <guid>https://news.sap.com/2026/11/mastering-cbam-compliance-what-latest-sap-release-means-for-declarants/</guid>
-      <pubDate>Fri, 27 Nov 2026 11:15:00 +0000</pubDate>
-      <description>Businesses have less than a year to ensure their often manual and fragmented compliance processes…</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>Building Your First Agentic Use Case: New Whitepaper Offers a Road Map for Enterprise AI</title>
-      <link>https://news.sap.com/2026/11/build-first-agentic-use-case-new-whitepaper-road-map-enterprise-ai/</link>
-      <guid>https://news.sap.com/2026/11/build-first-agentic-use-case-new-whitepaper-road-map-enterprise-ai/</guid>
-      <pubDate>Fri, 27 Nov 2026 10:15:00 +0000</pubDate>
-      <description>Enterprise AI success depends on trusted data, business context, human…</description>
       <category>consulting</category>
     </item>
     <item>
@@ -324,14 +332,6 @@
       <pubDate>Mon, 23 Nov 2026 12:00:07 +0000</pubDate>
       <description>Grundini/Ikon Images For four decades, I have studied work and working lives. During that time, I have watched assumptions…</description>
       <category>consulting</category>
-    </item>
-    <item>
-      <title>Symmetry Guides the Search for Magnetic Order</title>
-      <link>http://link.aps.org/doi/10.1103/Physics.19.157</link>
-      <guid>http://link.aps.org/doi/10.1103/Physics.19.157</guid>
-      <pubDate>Mon, 23 Nov 2026 10:00:00 +0000</pubDate>
-      <description>Author(s): Zhi-Da Song New symmetry-based computational approaches could make it easier to identify magnetic materials for spintronic devices…</description>
-      <category>physics</category>
     </item>
     <item>
       <title>A tiny superconducting sandwich could help computers use less energy</title>
