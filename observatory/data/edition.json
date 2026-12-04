@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T09:10:58.521953+00:00",
+  "updatedAt": "2026-12-04T23:56:34.753175+00:00",
   "sources": [
     {
       "name": "APS Physics",
@@ -13,9 +13,8 @@
       "name": "Google DeepMind",
       "category": "ai",
       "url": "https://deepmind.google/blog/rss.xml",
-      "ok": false,
-      "count": 7,
-      "error": "ParseError"
+      "ok": true,
+      "count": 7
     },
     {
       "name": "Hugging Face",
@@ -62,6 +61,39 @@
   ],
   "stories": [
     {
+      "id": "7dd96501f27b5a89",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-04T16:00:00+00:00",
+      "excerpt": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and…",
+      "firstSeen": "2026-12-04T23:56:34.753175+00:00"
+    },
+    {
+      "id": "4d233fcb8e8623e4",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-12-04T15:30:06+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-04T23:56:34.753175+00:00"
+    },
+    {
+      "id": "82944225c68a9f37",
+      "title": "RK Rose+Krieger Breaks the Product Lifecycle Mold with SAP Cloud ERP",
+      "url": "https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/",
+      "category": "consulting",
+      "source": "SAP News",
+      "evidence": "Company announcement",
+      "published": "2026-12-04T12:15:00+00:00",
+      "excerpt": "The German precision engineering specialist is working to connect engineering, production, and purchasing across…",
+      "firstSeen": "2026-12-04T23:56:34.753175+00:00"
+    },
+    {
       "id": "5eca8860eaebf67e",
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
       "url": "https://huggingface.co/blog/qwen4",
@@ -73,6 +105,28 @@
       "firstSeen": "2026-12-04T09:10:58.521953+00:00"
     },
     {
+      "id": "d5586bff1aad9fb6",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-04T00:00:00+00:00",
+      "excerpt": "Sierra uses Codex to build and scale an internal AI platform that helps employees…",
+      "firstSeen": "2026-12-04T23:56:34.753175+00:00"
+    },
+    {
+      "id": "aa8374553f4a80b3",
+      "title": "Reflections from COP31: For companies, ‘a practical shift to action’",
+      "url": "https://www.mckinsey.com/capabilities/sustainability/our-insights/reflections-from-cop31-for-companies-a-practical-shift-to-action",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-04T00:00:00+00:00",
+      "excerpt": "The official negotiations did not result in an agreement, but the United Nations Conference of…",
+      "firstSeen": "2026-12-04T23:56:34.753175+00:00"
+    },
+    {
       "id": "24de8b658c512d05",
       "title": "Heeding the call to serve: An interview with Doug Beck",
       "url": "https://www.mckinsey.com/industries/public-sector/our-insights/heeding-the-call-to-serve-an-interview-with-doug-beck",
@@ -82,6 +136,28 @@
       "published": "2026-12-04T00:00:00+00:00",
       "excerpt": "The former Apple executive, combat veteran, and Defense Innovation Unit director discusses service-oriented leadership, AI’s…",
       "firstSeen": "2026-12-04T09:10:58.521953+00:00"
+    },
+    {
+      "id": "87aa74e5fc5bdbd0",
+      "title": "Bridging the AI value gap",
+      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/bridging-the-ai-value-gap",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-04T00:00:00+00:00",
+      "excerpt": "Capturing value from AI isn’t a technology problem—it’s an organizational one. Business leaders need to move away from scattered experiments…",
+      "firstSeen": "2026-12-04T23:56:34.753175+00:00"
+    },
+    {
+      "id": "c639e4a3c6b17ed9",
+      "title": "Author Talks: Why broken hierarchies are so hard to fix",
+      "url": "https://www.mckinsey.com/featured-insights/mckinsey-on-books/author-talks-why-broken-hierarchies-are-so-hard-to-fix",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-04T00:00:00+00:00",
+      "excerpt": "Hierarchies can help organizations thrive—or leave employees competing for power and recognition. Stanford professor Nir…",
+      "firstSeen": "2026-12-04T23:56:34.753175+00:00"
     },
     {
       "id": "c86dc9c84cf7f490",
@@ -205,17 +281,6 @@
       "firstSeen": "2026-12-04T09:10:58.521953+00:00"
     },
     {
-      "id": "91973d6827106f42",
-      "title": "Geopolitics and the geometry of global trade: December 2026 update",
-      "url": "https://www.mckinsey.com/mgi/our-research/global-trade-regional-updates",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-03T00:00:00+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-12-03T07:33:01.298798+00:00"
-    },
-    {
       "id": "b29cd02dde08de01",
       "title": "The demand for frontier intelligence",
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
@@ -271,28 +336,6 @@
       "firstSeen": "2026-12-03T07:33:01.298798+00:00"
     },
     {
-      "id": "5bd1befd09e03063",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-02T08:00:00+00:00",
-      "excerpt": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s…",
-      "firstSeen": "2026-12-03T07:33:01.298798+00:00"
-    },
-    {
-      "id": "1e64b36b869d8d72",
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-02T01:05:00+00:00",
-      "excerpt": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue…",
-      "firstSeen": "2026-12-03T07:33:01.298798+00:00"
-    },
-    {
       "id": "8fe571ad384ef01f",
       "title": "Voice Code Bench joins the Open ASR Leaderboard",
       "url": "https://huggingface.co/blog/voice-code-bench",
@@ -304,28 +347,6 @@
       "firstSeen": "2026-12-03T07:33:01.298798+00:00"
     },
     {
-      "id": "55a127facbb52f7d",
-      "title": "How federal leaders can help unlock US defense manufacturing",
-      "url": "https://www.mckinsey.com/industries/public-sector/our-insights/how-federal-leaders-can-help-unlock-us-defense-manufacturing",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-02T00:00:00+00:00",
-      "excerpt": "A survey of 150 US defense suppliers reveals how government and industry can work together to…",
-      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
-    },
-    {
-      "id": "cdfffedbf27fce1b",
-      "title": "The AI value gap: Adoption everywhere, value still emerging",
-      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-ai-value-gap-adoption-everywhere-value-still-emerging",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-02T00:00:00+00:00",
-      "excerpt": "AI adoption is widespread, but its impact has yet to appear in most companies’ earnings. Closing…",
-      "firstSeen": "2026-12-03T07:33:01.298798+00:00"
-    },
-    {
       "id": "44bff40c9fe9a872",
       "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
       "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
@@ -334,8 +355,7 @@
       "evidence": "Company research",
       "published": "2026-12-01T17:01:46+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-02T02:44:52.185700+00:00",
-      "retained": true
+      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
     },
     {
       "id": "8865f1872d6a4d13",
@@ -346,8 +366,7 @@
       "evidence": "Company research",
       "published": "2026-12-01T16:58:29+00:00",
       "excerpt": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "firstSeen": "2026-12-02T02:44:52.185700+00:00",
-      "retained": true
+      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
     },
     {
       "id": "167cc122864d48b1",
@@ -369,28 +388,6 @@
       "evidence": "Company announcement",
       "published": "2026-12-01T13:15:00+00:00",
       "excerpt": "The USDA has launched one of the most consequential federal payroll modernization efforts in…",
-      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
-    },
-    {
-      "id": "2df98650da226faa",
-      "title": "How AI Is Reshaping the SAP S/4HANA Journey",
-      "url": "https://news.sap.com/2026/12/how-ai-reshapes-sap-s4hana-migration/",
-      "category": "consulting",
-      "source": "SAP News",
-      "evidence": "Company announcement",
-      "published": "2026-12-01T12:15:00+00:00",
-      "excerpt": "The foundation for an AI-ready enterprise is built during the SAP S/4HANA transition, not after it.",
-      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
-    },
-    {
-      "id": "10d2162787d225eb",
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-11-30T22:15:02+00:00",
-      "excerpt": "",
       "firstSeen": "2026-12-02T02:44:52.185700+00:00"
     },
     {
@@ -446,8 +443,7 @@
       "evidence": "Company research",
       "published": "2026-11-24T13:07:53+00:00",
       "excerpt": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass…",
-      "firstSeen": "2026-11-26T16:58:24.257507+00:00",
-      "retained": true
+      "firstSeen": "2026-11-26T16:58:24.257507+00:00"
     },
     {
       "id": "26d1b790ead3c134",
@@ -502,8 +498,7 @@
       "evidence": "Company research",
       "published": "2026-11-23T16:59:40+00:00",
       "excerpt": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-      "firstSeen": "2026-11-23T18:17:33.838309+00:00",
-      "retained": true
+      "firstSeen": "2026-11-23T18:17:33.838309+00:00"
     },
     {
       "id": "291bedbe6039488b",
@@ -547,8 +542,7 @@
       "evidence": "Company research",
       "published": "2026-11-18T21:35:43+00:00",
       "excerpt": "",
-      "firstSeen": "2026-11-18T23:24:57.568209+00:00",
-      "retained": true
+      "firstSeen": "2026-11-18T23:24:57.568209+00:00"
     },
     {
       "id": "038b605491b0a4a8",
@@ -559,8 +553,7 @@
       "evidence": "Company research",
       "published": "2026-11-18T21:35:43+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-03T07:33:01.298798+00:00",
-      "retained": true
+      "firstSeen": "2026-12-03T07:33:01.298798+00:00"
     },
     {
       "id": "cac57b5217ba2caa",
@@ -571,8 +564,7 @@
       "evidence": "Company research",
       "published": "2026-11-18T18:13:42+00:00",
       "excerpt": "",
-      "firstSeen": "2026-11-18T23:24:57.568209+00:00",
-      "retained": true
+      "firstSeen": "2026-11-18T23:24:57.568209+00:00"
     },
     {
       "id": "6b58f7f5b6967ffa",

@@ -4,7 +4,31 @@
     <title>The Observatory</title>
     <link>https://sahirvhora.github.io/observatory/</link>
     <description>AI, physics and consulting. A small daily reading ritual.</description>
-    <lastBuildDate>Fri, 04 Dec 2026 09:10:58 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 23:56:34 +0000</lastBuildDate>
+    <item>
+      <title>Expanding AI access for California’s public servants</title>
+      <link>https://openai.com/index/expanding-ai-access-california-government</link>
+      <guid>https://openai.com/index/expanding-ai-access-california-government</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
+      <description>Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and…</description>
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Ash: a leading Physical AI model built for the edge</title>
+      <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</link>
+      <guid>https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</guid>
+      <pubDate>Fri, 04 Dec 2026 15:30:06 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>RK Rose+Krieger Breaks the Product Lifecycle Mold with SAP Cloud ERP</title>
+      <link>https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/</link>
+      <guid>https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/</guid>
+      <pubDate>Fri, 04 Dec 2026 12:15:00 +0000</pubDate>
+      <description>The German precision engineering specialist is working to connect engineering, production, and purchasing across…</description>
+      <category>consulting</category>
+    </item>
     <item>
       <title>Welcome Qwen 4: Cutting-edge intelligence on-device</title>
       <link>https://huggingface.co/blog/qwen4</link>
@@ -14,11 +38,43 @@
       <category>ai</category>
     </item>
     <item>
+      <title>Sierra completes 3 months of work in 2 days with Codex</title>
+      <link>https://openai.com/business/customer-stories/sierra-internal-ai-codex</link>
+      <guid>https://openai.com/business/customer-stories/sierra-internal-ai-codex</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Sierra uses Codex to build and scale an internal AI platform that helps employees…</description>
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Reflections from COP31: For companies, ‘a practical shift to action’</title>
+      <link>https://www.mckinsey.com/capabilities/sustainability/our-insights/reflections-from-cop31-for-companies-a-practical-shift-to-action</link>
+      <guid>https://www.mckinsey.com/capabilities/sustainability/our-insights/reflections-from-cop31-for-companies-a-practical-shift-to-action</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The official negotiations did not result in an agreement, but the United Nations Conference of…</description>
+      <category>consulting</category>
+    </item>
+    <item>
       <title>Heeding the call to serve: An interview with Doug Beck</title>
       <link>https://www.mckinsey.com/industries/public-sector/our-insights/heeding-the-call-to-serve-an-interview-with-doug-beck</link>
       <guid>https://www.mckinsey.com/industries/public-sector/our-insights/heeding-the-call-to-serve-an-interview-with-doug-beck</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <description>The former Apple executive, combat veteran, and Defense Innovation Unit director discusses service-oriented leadership, AI’s…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>Bridging the AI value gap</title>
+      <link>https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/bridging-the-ai-value-gap</link>
+      <guid>https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/bridging-the-ai-value-gap</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Capturing value from AI isn’t a technology problem—it’s an organizational one. Business leaders need to move away from scattered experiments…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>Author Talks: Why broken hierarchies are so hard to fix</title>
+      <link>https://www.mckinsey.com/featured-insights/mckinsey-on-books/author-talks-why-broken-hierarchies-are-so-hard-to-fix</link>
+      <guid>https://www.mckinsey.com/featured-insights/mckinsey-on-books/author-talks-why-broken-hierarchies-are-so-hard-to-fix</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Hierarchies can help organizations thrive—or leave employees competing for power and recognition. Stanford professor Nir…</description>
       <category>consulting</category>
     </item>
     <item>
@@ -110,14 +166,6 @@
       <category>consulting</category>
     </item>
     <item>
-      <title>Geopolitics and the geometry of global trade: December 2026 update</title>
-      <link>https://www.mckinsey.com/mgi/our-research/global-trade-regional-updates</link>
-      <guid>https://www.mckinsey.com/mgi/our-research/global-trade-regional-updates</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <description />
-      <category>consulting</category>
-    </item>
-    <item>
       <title>The demand for frontier intelligence</title>
       <link>https://openai.com/index/the-demand-for-frontier-intelligence</link>
       <guid>https://openai.com/index/the-demand-for-frontier-intelligence</guid>
@@ -158,44 +206,12 @@
       <category>physics</category>
     </item>
     <item>
-      <title>Joint statement on transition to post-quantum cryptography</title>
-      <link>https://openai.com/index/joint-statement-post-quantum-cryptography</link>
-      <guid>https://openai.com/index/joint-statement-post-quantum-cryptography</guid>
-      <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
-      <description>Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s…</description>
-      <category>ai</category>
-    </item>
-    <item>
-      <title>OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots</title>
-      <link>https://openai.com/index/expanding-our-salesforce-partnership</link>
-      <guid>https://openai.com/index/expanding-our-salesforce-partnership</guid>
-      <pubDate>Wed, 02 Dec 2026 01:05:00 +0000</pubDate>
-      <description>OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue…</description>
-      <category>ai</category>
-    </item>
-    <item>
       <title>Voice Code Bench joins the Open ASR Leaderboard</title>
       <link>https://huggingface.co/blog/voice-code-bench</link>
       <guid>https://huggingface.co/blog/voice-code-bench</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <description />
       <category>ai</category>
-    </item>
-    <item>
-      <title>How federal leaders can help unlock US defense manufacturing</title>
-      <link>https://www.mckinsey.com/industries/public-sector/our-insights/how-federal-leaders-can-help-unlock-us-defense-manufacturing</link>
-      <guid>https://www.mckinsey.com/industries/public-sector/our-insights/how-federal-leaders-can-help-unlock-us-defense-manufacturing</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <description>A survey of 150 US defense suppliers reveals how government and industry can work together to…</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>The AI value gap: Adoption everywhere, value still emerging</title>
-      <link>https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-ai-value-gap-adoption-everywhere-value-still-emerging</link>
-      <guid>https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-ai-value-gap-adoption-everywhere-value-still-emerging</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <description>AI adoption is widespread, but its impact has yet to appear in most companies’ earnings. Closing…</description>
-      <category>consulting</category>
     </item>
     <item>
       <title>CellGemma: Predicting cell responses to help accelerate cancer research</title>
@@ -228,22 +244,6 @@
       <pubDate>Tue, 01 Dec 2026 13:15:00 +0000</pubDate>
       <description>The USDA has launched one of the most consequential federal payroll modernization efforts in…</description>
       <category>consulting</category>
-    </item>
-    <item>
-      <title>How AI Is Reshaping the SAP S/4HANA Journey</title>
-      <link>https://news.sap.com/2026/12/how-ai-reshapes-sap-s4hana-migration/</link>
-      <guid>https://news.sap.com/2026/12/how-ai-reshapes-sap-s4hana-migration/</guid>
-      <pubDate>Tue, 01 Dec 2026 12:15:00 +0000</pubDate>
-      <description>The foundation for an AI-ready enterprise is built during the SAP S/4HANA transition, not after it.</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>State of Open Source on Hugging Face: Fall 2026</title>
-      <link>https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</link>
-      <guid>https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</guid>
-      <pubDate>Mon, 30 Nov 2026 22:15:02 +0000</pubDate>
-      <description />
-      <category>ai</category>
     </item>
     <item>
       <title>How SAP Store Private Offers Changed the Way SCT Software Goes to Market</title>
