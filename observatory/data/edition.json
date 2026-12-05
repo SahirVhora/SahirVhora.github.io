@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T23:56:34.753175+00:00",
+  "updatedAt": "2026-12-05T15:42:00.865036+00:00",
   "sources": [
     {
       "name": "APS Physics",
@@ -94,17 +94,6 @@
       "firstSeen": "2026-12-04T23:56:34.753175+00:00"
     },
     {
-      "id": "5eca8860eaebf67e",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "url": "https://huggingface.co/blog/qwen4",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-12-04T00:00:00+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-12-04T09:10:58.521953+00:00"
-    },
-    {
       "id": "d5586bff1aad9fb6",
       "title": "Sierra completes 3 months of work in 2 days with Codex",
       "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
@@ -114,6 +103,17 @@
       "published": "2026-12-04T00:00:00+00:00",
       "excerpt": "Sierra uses Codex to build and scale an internal AI platform that helps employees…",
       "firstSeen": "2026-12-04T23:56:34.753175+00:00"
+    },
+    {
+      "id": "5eca8860eaebf67e",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-12-04T00:00:00+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-04T09:10:58.521953+00:00"
     },
     {
       "id": "aa8374553f4a80b3",
