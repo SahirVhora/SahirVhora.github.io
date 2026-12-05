@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T15:42:00.865036+00:00",
+  "updatedAt": "2026-12-05T23:16:08.572383+00:00",
   "sources": [
     {
       "name": "APS Physics",
@@ -13,8 +13,9 @@
       "name": "Google DeepMind",
       "category": "ai",
       "url": "https://deepmind.google/blog/rss.xml",
-      "ok": true,
-      "count": 7
+      "ok": false,
+      "count": 7,
+      "error": "ParseError"
     },
     {
       "name": "Hugging Face",
@@ -61,6 +62,17 @@
   ],
   "stories": [
     {
+      "id": "4f74d0be62886077",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-05T09:00:00+00:00",
+      "excerpt": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption…",
+      "firstSeen": "2026-12-05T23:16:08.572383+00:00"
+    },
+    {
       "id": "7dd96501f27b5a89",
       "title": "Expanding AI access for California’s public servants",
       "url": "https://openai.com/index/expanding-ai-access-california-government",
@@ -94,17 +106,6 @@
       "firstSeen": "2026-12-04T23:56:34.753175+00:00"
     },
     {
-      "id": "d5586bff1aad9fb6",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-04T00:00:00+00:00",
-      "excerpt": "Sierra uses Codex to build and scale an internal AI platform that helps employees…",
-      "firstSeen": "2026-12-04T23:56:34.753175+00:00"
-    },
-    {
       "id": "5eca8860eaebf67e",
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
       "url": "https://huggingface.co/blog/qwen4",
@@ -114,6 +115,17 @@
       "published": "2026-12-04T00:00:00+00:00",
       "excerpt": "",
       "firstSeen": "2026-12-04T09:10:58.521953+00:00"
+    },
+    {
+      "id": "d5586bff1aad9fb6",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-04T00:00:00+00:00",
+      "excerpt": "Sierra uses Codex to build and scale an internal AI platform that helps employees…",
+      "firstSeen": "2026-12-04T23:56:34.753175+00:00"
     },
     {
       "id": "aa8374553f4a80b3",
@@ -292,17 +304,6 @@
       "firstSeen": "2026-12-03T07:33:01.298798+00:00"
     },
     {
-      "id": "cb268dfcb2ffdabc",
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-02T20:00:00+00:00",
-      "excerpt": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The…",
-      "firstSeen": "2026-12-03T07:33:01.298798+00:00"
-    },
-    {
       "id": "8d911eb36001a8ea",
       "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
       "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
@@ -355,7 +356,8 @@
       "evidence": "Company research",
       "published": "2026-12-01T17:01:46+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
+      "firstSeen": "2026-12-02T02:44:52.185700+00:00",
+      "retained": true
     },
     {
       "id": "8865f1872d6a4d13",
@@ -366,7 +368,8 @@
       "evidence": "Company research",
       "published": "2026-12-01T16:58:29+00:00",
       "excerpt": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
+      "firstSeen": "2026-12-02T02:44:52.185700+00:00",
+      "retained": true
     },
     {
       "id": "167cc122864d48b1",
@@ -443,7 +446,8 @@
       "evidence": "Company research",
       "published": "2026-11-24T13:07:53+00:00",
       "excerpt": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass…",
-      "firstSeen": "2026-11-26T16:58:24.257507+00:00"
+      "firstSeen": "2026-11-26T16:58:24.257507+00:00",
+      "retained": true
     },
     {
       "id": "26d1b790ead3c134",
@@ -498,7 +502,8 @@
       "evidence": "Company research",
       "published": "2026-11-23T16:59:40+00:00",
       "excerpt": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-      "firstSeen": "2026-11-23T18:17:33.838309+00:00"
+      "firstSeen": "2026-11-23T18:17:33.838309+00:00",
+      "retained": true
     },
     {
       "id": "291bedbe6039488b",
@@ -542,7 +547,8 @@
       "evidence": "Company research",
       "published": "2026-11-18T21:35:43+00:00",
       "excerpt": "",
-      "firstSeen": "2026-11-18T23:24:57.568209+00:00"
+      "firstSeen": "2026-11-18T23:24:57.568209+00:00",
+      "retained": true
     },
     {
       "id": "038b605491b0a4a8",
@@ -553,7 +559,8 @@
       "evidence": "Company research",
       "published": "2026-11-18T21:35:43+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-03T07:33:01.298798+00:00"
+      "firstSeen": "2026-12-03T07:33:01.298798+00:00",
+      "retained": true
     },
     {
       "id": "cac57b5217ba2caa",
@@ -564,7 +571,8 @@
       "evidence": "Company research",
       "published": "2026-11-18T18:13:42+00:00",
       "excerpt": "",
-      "firstSeen": "2026-11-18T23:24:57.568209+00:00"
+      "firstSeen": "2026-11-18T23:24:57.568209+00:00",
+      "retained": true
     },
     {
       "id": "6b58f7f5b6967ffa",

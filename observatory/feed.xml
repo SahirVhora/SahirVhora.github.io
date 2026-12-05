@@ -4,7 +4,15 @@
     <title>The Observatory</title>
     <link>https://sahirvhora.github.io/observatory/</link>
     <description>AI, physics and consulting. A small daily reading ritual.</description>
-    <lastBuildDate>Sat, 05 Dec 2026 15:42:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:16:08 +0000</lastBuildDate>
+    <item>
+      <title>Joint statement from OpenAI and Anthropic on recent advances in cryptography</title>
+      <link>https://openai.com/index/joint-statement-recent-advances-cryptography</link>
+      <guid>https://openai.com/index/joint-statement-recent-advances-cryptography</guid>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
+      <description>OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption…</description>
+      <category>ai</category>
+    </item>
     <item>
       <title>Expanding AI access for California’s public servants</title>
       <link>https://openai.com/index/expanding-ai-access-california-government</link>
@@ -30,19 +38,19 @@
       <category>consulting</category>
     </item>
     <item>
-      <title>Sierra completes 3 months of work in 2 days with Codex</title>
-      <link>https://openai.com/business/customer-stories/sierra-internal-ai-codex</link>
-      <guid>https://openai.com/business/customer-stories/sierra-internal-ai-codex</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Sierra uses Codex to build and scale an internal AI platform that helps employees…</description>
-      <category>ai</category>
-    </item>
-    <item>
       <title>Welcome Qwen 4: Cutting-edge intelligence on-device</title>
       <link>https://huggingface.co/blog/qwen4</link>
       <guid>https://huggingface.co/blog/qwen4</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Sierra completes 3 months of work in 2 days with Codex</title>
+      <link>https://openai.com/business/customer-stories/sierra-internal-ai-codex</link>
+      <guid>https://openai.com/business/customer-stories/sierra-internal-ai-codex</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Sierra uses Codex to build and scale an internal AI platform that helps employees…</description>
       <category>ai</category>
     </item>
     <item>
@@ -171,14 +179,6 @@
       <guid>https://openai.com/index/the-demand-for-frontier-intelligence</guid>
       <pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
       <description>OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and…</description>
-      <category>ai</category>
-    </item>
-    <item>
-      <title>How Leave a Nest’s CIO caught an outdated slide with his dot</title>
-      <link>https://openai.com/business/customer-stories/leave-a-nest</link>
-      <guid>https://openai.com/business/customer-stories/leave-a-nest</guid>
-      <pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
-      <description>The day before a seminar, George Yoshida’s dot spotted an outdated slide. The…</description>
       <category>ai</category>
     </item>
     <item>
