@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T23:16:08.572383+00:00",
+  "updatedAt": "2026-12-06T15:43:47.914035+00:00",
   "sources": [
     {
       "name": "APS Physics",
@@ -29,7 +29,7 @@
       "category": "physics",
       "url": "https://news.mit.edu/rss/topic/physics",
       "ok": true,
-      "count": 5
+      "count": 6
     },
     {
       "name": "MIT Sloan Management Review",
@@ -61,6 +61,17 @@
     }
   ],
   "stories": [
+    {
+      "id": "61d9ed248f2d8c4a",
+      "title": "Carmen Guerra-Garcia: Exploring the physics of electrified gases",
+      "url": "https://news.mit.edu/2026/carmen-guerra-garcia-exploring-physics-electrified-gases-1206",
+      "category": "physics",
+      "source": "MIT Physics",
+      "evidence": "University reporting",
+      "published": "2026-12-06T05:00:00+00:00",
+      "excerpt": "The associate professor’s research could advance lightning protection for planes, fuel combustion on land, and atmospheric conversion…",
+      "firstSeen": "2026-12-06T15:43:47.914035+00:00"
+    },
     {
       "id": "4f74d0be62886077",
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -106,17 +117,6 @@
       "firstSeen": "2026-12-04T23:56:34.753175+00:00"
     },
     {
-      "id": "5eca8860eaebf67e",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "url": "https://huggingface.co/blog/qwen4",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-12-04T00:00:00+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-12-04T09:10:58.521953+00:00"
-    },
-    {
       "id": "d5586bff1aad9fb6",
       "title": "Sierra completes 3 months of work in 2 days with Codex",
       "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
@@ -126,6 +126,17 @@
       "published": "2026-12-04T00:00:00+00:00",
       "excerpt": "Sierra uses Codex to build and scale an internal AI platform that helps employees…",
       "firstSeen": "2026-12-04T23:56:34.753175+00:00"
+    },
+    {
+      "id": "5eca8860eaebf67e",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-12-04T00:00:00+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-04T09:10:58.521953+00:00"
     },
     {
       "id": "aa8374553f4a80b3",

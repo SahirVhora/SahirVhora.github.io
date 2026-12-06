@@ -4,7 +4,15 @@
     <title>The Observatory</title>
     <link>https://sahirvhora.github.io/observatory/</link>
     <description>AI, physics and consulting. A small daily reading ritual.</description>
-    <lastBuildDate>Sat, 05 Dec 2026 23:16:08 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 15:43:47 +0000</lastBuildDate>
+    <item>
+      <title>Carmen Guerra-Garcia: Exploring the physics of electrified gases</title>
+      <link>https://news.mit.edu/2026/carmen-guerra-garcia-exploring-physics-electrified-gases-1206</link>
+      <guid>https://news.mit.edu/2026/carmen-guerra-garcia-exploring-physics-electrified-gases-1206</guid>
+      <pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
+      <description>The associate professor’s research could advance lightning protection for planes, fuel combustion on land, and atmospheric conversion…</description>
+      <category>physics</category>
+    </item>
     <item>
       <title>Joint statement from OpenAI and Anthropic on recent advances in cryptography</title>
       <link>https://openai.com/index/joint-statement-recent-advances-cryptography</link>
@@ -38,19 +46,19 @@
       <category>consulting</category>
     </item>
     <item>
-      <title>Welcome Qwen 4: Cutting-edge intelligence on-device</title>
-      <link>https://huggingface.co/blog/qwen4</link>
-      <guid>https://huggingface.co/blog/qwen4</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description />
-      <category>ai</category>
-    </item>
-    <item>
       <title>Sierra completes 3 months of work in 2 days with Codex</title>
       <link>https://openai.com/business/customer-stories/sierra-internal-ai-codex</link>
       <guid>https://openai.com/business/customer-stories/sierra-internal-ai-codex</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <description>Sierra uses Codex to build and scale an internal AI platform that helps employees…</description>
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Welcome Qwen 4: Cutting-edge intelligence on-device</title>
+      <link>https://huggingface.co/blog/qwen4</link>
+      <guid>https://huggingface.co/blog/qwen4</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description />
       <category>ai</category>
     </item>
     <item>
