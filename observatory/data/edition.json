@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T15:43:47.914035+00:00",
+  "updatedAt": "2026-12-06T23:24:49.439231+00:00",
   "sources": [
     {
       "name": "APS Physics",
@@ -13,9 +13,8 @@
       "name": "Google DeepMind",
       "category": "ai",
       "url": "https://deepmind.google/blog/rss.xml",
-      "ok": false,
-      "count": 7,
-      "error": "ParseError"
+      "ok": true,
+      "count": 7
     },
     {
       "name": "Hugging Face",
@@ -117,17 +116,6 @@
       "firstSeen": "2026-12-04T23:56:34.753175+00:00"
     },
     {
-      "id": "d5586bff1aad9fb6",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-04T00:00:00+00:00",
-      "excerpt": "Sierra uses Codex to build and scale an internal AI platform that helps employees…",
-      "firstSeen": "2026-12-04T23:56:34.753175+00:00"
-    },
-    {
       "id": "5eca8860eaebf67e",
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
       "url": "https://huggingface.co/blog/qwen4",
@@ -137,6 +125,17 @@
       "published": "2026-12-04T00:00:00+00:00",
       "excerpt": "",
       "firstSeen": "2026-12-04T09:10:58.521953+00:00"
+    },
+    {
+      "id": "d5586bff1aad9fb6",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-04T00:00:00+00:00",
+      "excerpt": "Sierra uses Codex to build and scale an internal AI platform that helps employees…",
+      "firstSeen": "2026-12-04T23:56:34.753175+00:00"
     },
     {
       "id": "aa8374553f4a80b3",
@@ -367,8 +366,7 @@
       "evidence": "Company research",
       "published": "2026-12-01T17:01:46+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-02T02:44:52.185700+00:00",
-      "retained": true
+      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
     },
     {
       "id": "8865f1872d6a4d13",
@@ -379,8 +377,7 @@
       "evidence": "Company research",
       "published": "2026-12-01T16:58:29+00:00",
       "excerpt": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "firstSeen": "2026-12-02T02:44:52.185700+00:00",
-      "retained": true
+      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
     },
     {
       "id": "167cc122864d48b1",
@@ -457,8 +454,7 @@
       "evidence": "Company research",
       "published": "2026-11-24T13:07:53+00:00",
       "excerpt": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass…",
-      "firstSeen": "2026-11-26T16:58:24.257507+00:00",
-      "retained": true
+      "firstSeen": "2026-11-26T16:58:24.257507+00:00"
     },
     {
       "id": "26d1b790ead3c134",
@@ -513,8 +509,7 @@
       "evidence": "Company research",
       "published": "2026-11-23T16:59:40+00:00",
       "excerpt": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-      "firstSeen": "2026-11-23T18:17:33.838309+00:00",
-      "retained": true
+      "firstSeen": "2026-11-23T18:17:33.838309+00:00"
     },
     {
       "id": "291bedbe6039488b",
@@ -558,8 +553,7 @@
       "evidence": "Company research",
       "published": "2026-11-18T21:35:43+00:00",
       "excerpt": "",
-      "firstSeen": "2026-11-18T23:24:57.568209+00:00",
-      "retained": true
+      "firstSeen": "2026-11-18T23:24:57.568209+00:00"
     },
     {
       "id": "038b605491b0a4a8",
@@ -570,8 +564,7 @@
       "evidence": "Company research",
       "published": "2026-11-18T21:35:43+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-03T07:33:01.298798+00:00",
-      "retained": true
+      "firstSeen": "2026-12-03T07:33:01.298798+00:00"
     },
     {
       "id": "cac57b5217ba2caa",
@@ -582,8 +575,7 @@
       "evidence": "Company research",
       "published": "2026-11-18T18:13:42+00:00",
       "excerpt": "",
-      "firstSeen": "2026-11-18T23:24:57.568209+00:00",
-      "retained": true
+      "firstSeen": "2026-11-18T23:24:57.568209+00:00"
     },
     {
       "id": "6b58f7f5b6967ffa",
