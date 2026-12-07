@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T23:24:49.439231+00:00",
+  "updatedAt": "2026-12-07T19:44:28.205639+00:00",
   "sources": [
     {
       "name": "APS Physics",
@@ -13,8 +13,9 @@
       "name": "Google DeepMind",
       "category": "ai",
       "url": "https://deepmind.google/blog/rss.xml",
-      "ok": true,
-      "count": 7
+      "ok": false,
+      "count": 7,
+      "error": "ParseError"
     },
     {
       "name": "Hugging Face",
@@ -28,7 +29,7 @@
       "category": "physics",
       "url": "https://news.mit.edu/rss/topic/physics",
       "ok": true,
-      "count": 6
+      "count": 7
     },
     {
       "name": "MIT Sloan Management Review",
@@ -60,6 +61,127 @@
     }
   ],
   "stories": [
+    {
+      "id": "9cab83c6b3013610",
+      "title": "Keeping SAP’s Background Processes Running",
+      "url": "https://news.sap.com/2026/12/redwood-keeps-sap-background-processes-running/",
+      "category": "consulting",
+      "source": "SAP News",
+      "evidence": "Company announcement",
+      "published": "2026-12-07T12:15:00+00:00",
+      "excerpt": "Available on SAP Store, Redwood Software's RunMyJobs orchestrates the background processes that large, complex SAP environments depend on.",
+      "firstSeen": "2026-12-07T19:44:28.205639+00:00"
+    },
+    {
+      "id": "b9a2bc0e5e87ae14",
+      "title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
+      "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
+      "category": "physics",
+      "source": "MIT Physics",
+      "evidence": "University reporting",
+      "published": "2026-12-07T10:00:00+00:00",
+      "excerpt": "Their new technique could help scientists explore gravity’s effects at the quantum scale.",
+      "firstSeen": "2026-12-07T19:44:28.205639+00:00"
+    },
+    {
+      "id": "3f43247b70c45ba6",
+      "title": "SAP Expands Finance Leadership Roles of Sebastian Behrendt and Alexandra Steiger",
+      "url": "https://news.sap.com/2026/12/sap-expands-finance-leadership-roles-of-sebastian-behrendt-and-alexandra-steiger/",
+      "category": "consulting",
+      "source": "SAP News",
+      "evidence": "Company announcement",
+      "published": "2026-12-07T08:00:00+00:00",
+      "excerpt": "WALLDORF — Changes within Global Finance and Administration will be effective February 2027.",
+      "firstSeen": "2026-12-07T19:44:28.205639+00:00"
+    },
+    {
+      "id": "9f85f71bac4910af",
+      "title": "Helping Build India’s Future with Inclusive Social Impact Investments",
+      "url": "https://news.sap.com/2026/12/build-india-future-inclusive-social-impact-investments/",
+      "category": "consulting",
+      "source": "SAP News",
+      "evidence": "Company announcement",
+      "published": "2026-12-07T05:15:00+00:00",
+      "excerpt": "SAP’s Social Responsibility, Inclusion, & Communities (SRI&C) investments in India focus on technology, entrepreneurship, and skills…",
+      "firstSeen": "2026-12-07T19:44:28.205639+00:00"
+    },
+    {
+      "id": "467a837907e22bb4",
+      "title": "Mastering the high-stakes art of pharma production ramp-ups",
+      "url": "https://www.mckinsey.com/capabilities/operations/our-insights/mastering-the-high-stakes-art-of-pharma-production-ramp-ups",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-07T00:00:00+00:00",
+      "excerpt": "As a historic wave of investment brings new manufacturing facilities online, pharma companies can maximize the value…",
+      "firstSeen": "2026-12-07T19:44:28.205639+00:00"
+    },
+    {
+      "id": "de68d5fe0a0a9b76",
+      "title": "‘Guardrails before scale’ key to speed in agentic software development",
+      "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/guardrails-before-scale-key-to-speed-in-agentic-software-development",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-07T00:00:00+00:00",
+      "excerpt": "Sonatype CEO Bhagwat Swaroop makes a case for redesigning software development around continuous verification, developer-native…",
+      "firstSeen": "2026-12-07T19:44:28.205639+00:00"
+    },
+    {
+      "id": "60356a977e2d71dc",
+      "title": "How to succeed in a shifting cementitious, concrete, and aggregates market",
+      "url": "https://www.mckinsey.com/industries/engineering-construction-and-building-materials/our-insights/how-to-succeed-in-a-shifting-cementitious-concrete-and-aggregates-market",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-07T00:00:00+00:00",
+      "excerpt": "After years of growth, the cement, concrete, and aggregates industry faces a shift away…",
+      "firstSeen": "2026-12-07T19:44:28.205639+00:00"
+    },
+    {
+      "id": "6250b63666ca7f70",
+      "title": "The new CPG growth equation: Global scale, local relevance",
+      "url": "https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/the-new-cpg-growth-equation-global-scale-local-relevance",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-07T00:00:00+00:00",
+      "excerpt": "As discovery moves from the shelf to social feeds and AI platforms, local brands are outcompeting…",
+      "firstSeen": "2026-12-07T19:44:28.205639+00:00"
+    },
+    {
+      "id": "9812b9824f03edc2",
+      "title": "Fit for the race: The anatomy of an AI-native organization",
+      "url": "https://www.mckinsey.com/capabilities/people-and-organization/fit-for-the-race-the-anatomy-of-an-ai-native-organization",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-07T00:00:00+00:00",
+      "excerpt": "The structure of AI-native companies provides established organizations with valuable insights as they rethink their…",
+      "firstSeen": "2026-12-07T19:44:28.205639+00:00"
+    },
+    {
+      "id": "49cb608263d6d52a",
+      "title": "Where trailblazer meets tradition: Figen Ulgen at Daiichi Life Group",
+      "url": "https://www.mckinsey.com/industries/financial-services/our-insights/where-trailblazer-meets-tradition-figen-ulgen-at-daiichi-life-group",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-07T00:00:00+00:00",
+      "excerpt": "Daiichi’s group chief data and AI officer talks about trading speed for stewardship, protecting lifetime…",
+      "firstSeen": "2026-12-07T19:44:28.205639+00:00"
+    },
+    {
+      "id": "d46886757902f8d6",
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-12-07T00:00:00+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-07T19:44:28.205639+00:00"
+    },
     {
       "id": "61d9ed248f2d8c4a",
       "title": "Carmen Guerra-Garcia: Exploring the physics of electrified gases",
@@ -116,17 +238,6 @@
       "firstSeen": "2026-12-04T23:56:34.753175+00:00"
     },
     {
-      "id": "5eca8860eaebf67e",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "url": "https://huggingface.co/blog/qwen4",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-12-04T00:00:00+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-12-04T09:10:58.521953+00:00"
-    },
-    {
       "id": "d5586bff1aad9fb6",
       "title": "Sierra completes 3 months of work in 2 days with Codex",
       "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
@@ -135,17 +246,6 @@
       "evidence": "Company announcement",
       "published": "2026-12-04T00:00:00+00:00",
       "excerpt": "Sierra uses Codex to build and scale an internal AI platform that helps employees…",
-      "firstSeen": "2026-12-04T23:56:34.753175+00:00"
-    },
-    {
-      "id": "aa8374553f4a80b3",
-      "title": "Reflections from COP31: For companies, ‘a practical shift to action’",
-      "url": "https://www.mckinsey.com/capabilities/sustainability/our-insights/reflections-from-cop31-for-companies-a-practical-shift-to-action",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-04T00:00:00+00:00",
-      "excerpt": "The official negotiations did not result in an agreement, but the United Nations Conference of…",
       "firstSeen": "2026-12-04T23:56:34.753175+00:00"
     },
     {
@@ -160,26 +260,15 @@
       "firstSeen": "2026-12-04T09:10:58.521953+00:00"
     },
     {
-      "id": "87aa74e5fc5bdbd0",
-      "title": "Bridging the AI value gap",
-      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/bridging-the-ai-value-gap",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
+      "id": "5eca8860eaebf67e",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
       "published": "2026-12-04T00:00:00+00:00",
-      "excerpt": "Capturing value from AI isn’t a technology problem—it’s an organizational one. Business leaders need to move away from scattered experiments…",
-      "firstSeen": "2026-12-04T23:56:34.753175+00:00"
-    },
-    {
-      "id": "c639e4a3c6b17ed9",
-      "title": "Author Talks: Why broken hierarchies are so hard to fix",
-      "url": "https://www.mckinsey.com/featured-insights/mckinsey-on-books/author-talks-why-broken-hierarchies-are-so-hard-to-fix",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-04T00:00:00+00:00",
-      "excerpt": "Hierarchies can help organizations thrive—or leave employees competing for power and recognition. Stanford professor Nir…",
-      "firstSeen": "2026-12-04T23:56:34.753175+00:00"
+      "excerpt": "",
+      "firstSeen": "2026-12-04T09:10:58.521953+00:00"
     },
     {
       "id": "c86dc9c84cf7f490",
@@ -270,39 +359,6 @@
       "firstSeen": "2026-12-03T07:33:01.298798+00:00"
     },
     {
-      "id": "d20d1c7e7616d487",
-      "title": "Not too big or too small: The Goldilocks level for rewiring government",
-      "url": "https://www.mckinsey.com/industries/public-sector/our-insights/not-too-big-or-too-small-the-goldilocks-level-for-rewiring-government",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-03T00:00:00+00:00",
-      "excerpt": "The key to scaling government digital transformations may lie in choosing the right…",
-      "firstSeen": "2026-12-04T09:10:58.521953+00:00"
-    },
-    {
-      "id": "d796d20354277dc9",
-      "title": "AI is changing the way consumers shop. Are CMOs ready?",
-      "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/ai-is-changing-the-way-consumers-shop-are-cmos-ready",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-03T00:00:00+00:00",
-      "excerpt": "The era of campaign-centric marketing is fast becoming obsolete—yet fewer than 10 percent of marketing…",
-      "firstSeen": "2026-12-04T09:10:58.521953+00:00"
-    },
-    {
-      "id": "a1ae93b0a4c592a0",
-      "title": "Insurance’s moonshot: Automated, end-to-end claims processing",
-      "url": "https://www.mckinsey.com/industries/financial-services/our-insights/insurances-moonshot-automated-end-to-end-claims-processing",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-03T00:00:00+00:00",
-      "excerpt": "Assured CEO and Cofounder Justin Lewis-Weber weighs in on how AI could move the efficient frontier in claims and…",
-      "firstSeen": "2026-12-04T09:10:58.521953+00:00"
-    },
-    {
       "id": "b29cd02dde08de01",
       "title": "The demand for frontier intelligence",
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
@@ -366,7 +422,8 @@
       "evidence": "Company research",
       "published": "2026-12-01T17:01:46+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
+      "firstSeen": "2026-12-02T02:44:52.185700+00:00",
+      "retained": true
     },
     {
       "id": "8865f1872d6a4d13",
@@ -377,51 +434,8 @@
       "evidence": "Company research",
       "published": "2026-12-01T16:58:29+00:00",
       "excerpt": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
-    },
-    {
-      "id": "167cc122864d48b1",
-      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-12-01T15:50:26+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
-    },
-    {
-      "id": "f24fbcba4ff1bc06",
-      "title": "The Systems Behind the Mission: USDA Takes on a Generational Challenge",
-      "url": "https://news.sap.com/2026/12/systems-mission-usda-takes-on-generational-challenge/",
-      "category": "consulting",
-      "source": "SAP News",
-      "evidence": "Company announcement",
-      "published": "2026-12-01T13:15:00+00:00",
-      "excerpt": "The USDA has launched one of the most consequential federal payroll modernization efforts in…",
-      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
-    },
-    {
-      "id": "7058a1fc6df862d5",
-      "title": "How SAP Store Private Offers Changed the Way SCT Software Goes to Market",
-      "url": "https://news.sap.com/2026/11/sap-store-private-offers-sct-software/",
-      "category": "consulting",
-      "source": "SAP News",
-      "evidence": "Company announcement",
-      "published": "2026-11-30T12:15:00+00:00",
-      "excerpt": "When procurement moves at the speed of the solution, the whole sales…",
-      "firstSeen": "2026-11-30T19:21:28.050043+00:00"
-    },
-    {
-      "id": "53dd345ba6cd157a",
-      "title": "How SAP Is Helping Accelerate India’s Growth",
-      "url": "https://news.sap.com/2026/11/how-sap-helps-accelerate-india-growth/",
-      "category": "consulting",
-      "source": "SAP News",
-      "evidence": "Company announcement",
-      "published": "2026-11-30T05:15:00+00:00",
-      "excerpt": "SAP is deeply embedded in India’s economic modernization, powering critical industries, enabling cloud transformation, and helping organizations adopt…",
-      "firstSeen": "2026-11-30T19:21:28.050043+00:00"
+      "firstSeen": "2026-12-02T02:44:52.185700+00:00",
+      "retained": true
     },
     {
       "id": "f2b3efc43e719a95",
@@ -454,7 +468,8 @@
       "evidence": "Company research",
       "published": "2026-11-24T13:07:53+00:00",
       "excerpt": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass…",
-      "firstSeen": "2026-11-26T16:58:24.257507+00:00"
+      "firstSeen": "2026-11-26T16:58:24.257507+00:00",
+      "retained": true
     },
     {
       "id": "26d1b790ead3c134",
@@ -509,7 +524,8 @@
       "evidence": "Company research",
       "published": "2026-11-23T16:59:40+00:00",
       "excerpt": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-      "firstSeen": "2026-11-23T18:17:33.838309+00:00"
+      "firstSeen": "2026-11-23T18:17:33.838309+00:00",
+      "retained": true
     },
     {
       "id": "291bedbe6039488b",
@@ -553,7 +569,8 @@
       "evidence": "Company research",
       "published": "2026-11-18T21:35:43+00:00",
       "excerpt": "",
-      "firstSeen": "2026-11-18T23:24:57.568209+00:00"
+      "firstSeen": "2026-11-18T23:24:57.568209+00:00",
+      "retained": true
     },
     {
       "id": "038b605491b0a4a8",
@@ -564,7 +581,8 @@
       "evidence": "Company research",
       "published": "2026-11-18T21:35:43+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-03T07:33:01.298798+00:00"
+      "firstSeen": "2026-12-03T07:33:01.298798+00:00",
+      "retained": true
     },
     {
       "id": "cac57b5217ba2caa",
@@ -575,7 +593,8 @@
       "evidence": "Company research",
       "published": "2026-11-18T18:13:42+00:00",
       "excerpt": "",
-      "firstSeen": "2026-11-18T23:24:57.568209+00:00"
+      "firstSeen": "2026-11-18T23:24:57.568209+00:00",
+      "retained": true
     },
     {
       "id": "6b58f7f5b6967ffa",
