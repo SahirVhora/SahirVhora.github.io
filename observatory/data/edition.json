@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T19:44:28.205639+00:00",
+  "updatedAt": "2026-12-08T18:36:32.447345+00:00",
   "sources": [
     {
       "name": "APS Physics",
@@ -62,6 +62,94 @@
   ],
   "stories": [
     {
+      "id": "b64c46cbf0d80cb9",
+      "title": "SAP Is Part of the First United Nations Youth Townhall to Prepare the Next Generation for an AI-Shaped Future",
+      "url": "https://news.sap.com/2026/12/first-un-youth-townhall-prepare-next-generation-ai-shaped-future/",
+      "category": "consulting",
+      "source": "SAP News",
+      "evidence": "Company announcement",
+      "published": "2026-12-08T11:15:00+00:00",
+      "excerpt": "The UN Youth Office is hosting…",
+      "firstSeen": "2026-12-08T18:36:32.447345+00:00"
+    },
+    {
+      "id": "6e720a665ec56d08",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-08T08:00:00+00:00",
+      "excerpt": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its…",
+      "firstSeen": "2026-12-08T18:36:32.447345+00:00"
+    },
+    {
+      "id": "23e1a095a6e08567",
+      "title": "SAP Business Network Selected by Pirelli to Enhance Vendor-Managed Inventory Collaboration",
+      "url": "https://news.sap.com/2026/12/pirelli-sap-business-network-enhance-vendor-managed-inventory-collaboration/",
+      "category": "consulting",
+      "source": "SAP News",
+      "evidence": "Company announcement",
+      "published": "2026-12-08T08:00:00+00:00",
+      "excerpt": "MILAN — Pirelli needed a supply chain that is connected, transparent and responsive.",
+      "firstSeen": "2026-12-08T18:36:32.447345+00:00"
+    },
+    {
+      "id": "9d9823e93f22dcd6",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-08T05:00:00+00:00",
+      "excerpt": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working…",
+      "firstSeen": "2026-12-08T18:36:32.447345+00:00"
+    },
+    {
+      "id": "21baa3a3dd6fd4ff",
+      "title": "Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-12-08T00:00:00+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-08T18:36:32.447345+00:00"
+    },
+    {
+      "id": "9d433853967707e5",
+      "title": "Where physical and digital AI meet: A talk with Trimble CEO Rob Painter",
+      "url": "https://www.mckinsey.com/industries/engineering-construction-and-building-materials/our-insights/where-physical-and-digital-ai-meet-a-talk-with-trimble-ceo-rob-painter",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-08T00:00:00+00:00",
+      "excerpt": "The leader reflects on his company’s evolution from GPS pioneer to construction…",
+      "firstSeen": "2026-12-08T18:36:32.447345+00:00"
+    },
+    {
+      "id": "ca8ac3123d972945",
+      "title": "More than machines: Building community on the gym floor",
+      "url": "https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/more-than-machines-building-community-on-the-gym-floor",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-08T00:00:00+00:00",
+      "excerpt": "Informed customers aren’t always loyal ones. Life Fitness / Hammer Strength CEO Jim Pisani explains why…",
+      "firstSeen": "2026-12-08T18:36:32.447345+00:00"
+    },
+    {
+      "id": "65dda0ea546dd31f",
+      "title": "Granularity of growth in a turbulent era",
+      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/granularity-of-growth-in-a-turbulent-era",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-08T00:00:00+00:00",
+      "excerpt": "The growth engines of the past decade are faltering, but others are accelerating. New technologies can help leaders…",
+      "firstSeen": "2026-12-08T18:36:32.447345+00:00"
+    },
+    {
       "id": "9cab83c6b3013610",
       "title": "Keeping SAP’s Background Processes Running",
       "url": "https://news.sap.com/2026/12/redwood-keeps-sap-background-processes-running/",
@@ -84,6 +172,28 @@
       "firstSeen": "2026-12-07T19:44:28.205639+00:00"
     },
     {
+      "id": "6e193feae228d37e",
+      "title": "Magnetars in Milliseconds",
+      "url": "http://link.aps.org/doi/10.1103/Physics.19.167",
+      "category": "physics",
+      "source": "APS Physics",
+      "evidence": "Research commentary",
+      "published": "2026-12-07T10:00:00+00:00",
+      "excerpt": "Author(s): Ricard Aguilera Miret High-resolution simulations of merging neutron stars show that these collisions can generate incredibly strong magnetic fields almost immediately.…",
+      "firstSeen": "2026-12-08T18:36:32.447345+00:00"
+    },
+    {
+      "id": "b2aa33ee4ca206f0",
+      "title": "Making the Quantum World Accessible: Quantum Tunneling Explained",
+      "url": "http://link.aps.org/doi/10.1103/Physics.19.169",
+      "category": "physics",
+      "source": "APS Physics",
+      "evidence": "Research commentary",
+      "published": "2026-12-07T10:00:00+00:00",
+      "excerpt": "Jorge Cham, creator of PHD Comics, illustrates how the quantum weirdness of the microscopic world can sneak…",
+      "firstSeen": "2026-12-08T18:36:32.447345+00:00"
+    },
+    {
       "id": "3f43247b70c45ba6",
       "title": "SAP Expands Finance Leadership Roles of Sebastian Behrendt and Alexandra Steiger",
       "url": "https://news.sap.com/2026/12/sap-expands-finance-leadership-roles-of-sebastian-behrendt-and-alexandra-steiger/",
@@ -103,6 +213,17 @@
       "evidence": "Company announcement",
       "published": "2026-12-07T05:15:00+00:00",
       "excerpt": "SAP’s Social Responsibility, Inclusion, & Communities (SRI&C) investments in India focus on technology, entrepreneurship, and skills…",
+      "firstSeen": "2026-12-07T19:44:28.205639+00:00"
+    },
+    {
+      "id": "d46886757902f8d6",
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-12-07T00:00:00+00:00",
+      "excerpt": "",
       "firstSeen": "2026-12-07T19:44:28.205639+00:00"
     },
     {
@@ -128,6 +249,17 @@
       "firstSeen": "2026-12-07T19:44:28.205639+00:00"
     },
     {
+      "id": "a42b21597c83581d",
+      "title": "2026: The year in charts",
+      "url": "https://www.mckinsey.com/featured-insights/year-in-review/year-in-charts",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-07T00:00:00+00:00",
+      "excerpt": "Here’s a look back at some of our favorite data visualizations from the year.",
+      "firstSeen": "2026-12-08T18:36:32.447345+00:00"
+    },
+    {
       "id": "60356a977e2d71dc",
       "title": "How to succeed in a shifting cementitious, concrete, and aggregates market",
       "url": "https://www.mckinsey.com/industries/engineering-construction-and-building-materials/our-insights/how-to-succeed-in-a-shifting-cementitious-concrete-and-aggregates-market",
@@ -136,50 +268,6 @@
       "evidence": "Consulting perspective",
       "published": "2026-12-07T00:00:00+00:00",
       "excerpt": "After years of growth, the cement, concrete, and aggregates industry faces a shift away…",
-      "firstSeen": "2026-12-07T19:44:28.205639+00:00"
-    },
-    {
-      "id": "6250b63666ca7f70",
-      "title": "The new CPG growth equation: Global scale, local relevance",
-      "url": "https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/the-new-cpg-growth-equation-global-scale-local-relevance",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-07T00:00:00+00:00",
-      "excerpt": "As discovery moves from the shelf to social feeds and AI platforms, local brands are outcompeting…",
-      "firstSeen": "2026-12-07T19:44:28.205639+00:00"
-    },
-    {
-      "id": "9812b9824f03edc2",
-      "title": "Fit for the race: The anatomy of an AI-native organization",
-      "url": "https://www.mckinsey.com/capabilities/people-and-organization/fit-for-the-race-the-anatomy-of-an-ai-native-organization",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-07T00:00:00+00:00",
-      "excerpt": "The structure of AI-native companies provides established organizations with valuable insights as they rethink their…",
-      "firstSeen": "2026-12-07T19:44:28.205639+00:00"
-    },
-    {
-      "id": "49cb608263d6d52a",
-      "title": "Where trailblazer meets tradition: Figen Ulgen at Daiichi Life Group",
-      "url": "https://www.mckinsey.com/industries/financial-services/our-insights/where-trailblazer-meets-tradition-figen-ulgen-at-daiichi-life-group",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-07T00:00:00+00:00",
-      "excerpt": "Daiichi’s group chief data and AI officer talks about trading speed for stewardship, protecting lifetime…",
-      "firstSeen": "2026-12-07T19:44:28.205639+00:00"
-    },
-    {
-      "id": "d46886757902f8d6",
-      "title": "Harness Adapters for All, Now!",
-      "url": "https://huggingface.co/blog/harness-adapters-for-all",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-12-07T00:00:00+00:00",
-      "excerpt": "",
       "firstSeen": "2026-12-07T19:44:28.205639+00:00"
     },
     {
@@ -238,28 +326,6 @@
       "firstSeen": "2026-12-04T23:56:34.753175+00:00"
     },
     {
-      "id": "d5586bff1aad9fb6",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-04T00:00:00+00:00",
-      "excerpt": "Sierra uses Codex to build and scale an internal AI platform that helps employees…",
-      "firstSeen": "2026-12-04T23:56:34.753175+00:00"
-    },
-    {
-      "id": "24de8b658c512d05",
-      "title": "Heeding the call to serve: An interview with Doug Beck",
-      "url": "https://www.mckinsey.com/industries/public-sector/our-insights/heeding-the-call-to-serve-an-interview-with-doug-beck",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-04T00:00:00+00:00",
-      "excerpt": "The former Apple executive, combat veteran, and Defense Innovation Unit director discusses service-oriented leadership, AI’s…",
-      "firstSeen": "2026-12-04T09:10:58.521953+00:00"
-    },
-    {
       "id": "5eca8860eaebf67e",
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
       "url": "https://huggingface.co/blog/qwen4",
@@ -269,6 +335,17 @@
       "published": "2026-12-04T00:00:00+00:00",
       "excerpt": "",
       "firstSeen": "2026-12-04T09:10:58.521953+00:00"
+    },
+    {
+      "id": "d5586bff1aad9fb6",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-04T00:00:00+00:00",
+      "excerpt": "Sierra uses Codex to build and scale an internal AI platform that helps employees…",
+      "firstSeen": "2026-12-04T23:56:34.753175+00:00"
     },
     {
       "id": "c86dc9c84cf7f490",
@@ -315,17 +392,6 @@
       "firstSeen": "2026-12-04T09:10:58.521953+00:00"
     },
     {
-      "id": "3701f3b2df73fe50",
-      "title": "AI May Find the Perfect Gift, But Trusted Brands Still Win the Holidays",
-      "url": "https://news.sap.com/2026/12/sap-holiday-shopping-season-2026/",
-      "category": "consulting",
-      "source": "SAP News",
-      "evidence": "Company announcement",
-      "published": "2026-12-03T11:15:00+00:00",
-      "excerpt": "One in three consumers delegate purchase decisions to AI, but 51% of…",
-      "firstSeen": "2026-12-04T09:10:58.521953+00:00"
-    },
-    {
       "id": "71a09d8be0856028",
       "title": "Modeling Radiation Damage in Nuclear Fusion Reactors",
       "url": "http://link.aps.org/doi/10.1103/Physics.19.s155",
@@ -334,17 +400,6 @@
       "evidence": "Research commentary",
       "published": "2026-12-03T10:00:00+00:00",
       "excerpt": "Author(s): Michael Schirber Researchers have created a fusion-reactor model that helps to identify the effects of neutron irradiation…",
-      "firstSeen": "2026-12-04T09:10:58.521953+00:00"
-    },
-    {
-      "id": "3e66faa090f5761e",
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-03T08:00:00+00:00",
-      "excerpt": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior…",
       "firstSeen": "2026-12-04T09:10:58.521953+00:00"
     },
     {
@@ -359,17 +414,6 @@
       "firstSeen": "2026-12-03T07:33:01.298798+00:00"
     },
     {
-      "id": "b29cd02dde08de01",
-      "title": "The demand for frontier intelligence",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-02T20:00:00+00:00",
-      "excerpt": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and…",
-      "firstSeen": "2026-12-03T07:33:01.298798+00:00"
-    },
-    {
       "id": "8d911eb36001a8ea",
       "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
       "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
@@ -381,17 +425,6 @@
       "firstSeen": "2026-12-03T07:33:01.298798+00:00"
     },
     {
-      "id": "7015dd315a2b3940",
-      "title": "Colleagues on Four Paws: Assistance Dogs at SAP",
-      "url": "https://news.sap.com/2026/12/assistance-dogs-sap-workplace-colleagues-on-four-paws/",
-      "category": "consulting",
-      "source": "SAP News",
-      "evidence": "Company announcement",
-      "published": "2026-12-02T11:15:00+00:00",
-      "excerpt": "Freya as an important part of how he manages everyday life, both at home and at work",
-      "firstSeen": "2026-12-03T07:33:01.298798+00:00"
-    },
-    {
       "id": "31e8266506598d4f",
       "title": "Keeping Time with Correlated Quantum Ticks",
       "url": "http://link.aps.org/doi/10.1103/Physics.19.164",
@@ -400,17 +433,6 @@
       "evidence": "Research commentary",
       "published": "2026-12-02T10:00:00+00:00",
       "excerpt": "Author(s): Mischa Woods Calculations show that quantum correlations between a clock’s ticks can suppress the accumulation of timing errors,…",
-      "firstSeen": "2026-12-03T07:33:01.298798+00:00"
-    },
-    {
-      "id": "8fe571ad384ef01f",
-      "title": "Voice Code Bench joins the Open ASR Leaderboard",
-      "url": "https://huggingface.co/blog/voice-code-bench",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-12-02T00:00:00+00:00",
-      "excerpt": "",
       "firstSeen": "2026-12-03T07:33:01.298798+00:00"
     },
     {
@@ -491,28 +513,6 @@
       "evidence": "Research commentary",
       "published": "2026-11-24T10:00:00+00:00",
       "excerpt": "Author(s): Samuel Jarman Researchers observe spatial confinement of electrons that would normally be conducting in a metal. [Physics…",
-      "firstSeen": "2026-11-25T17:17:57.090348+00:00"
-    },
-    {
-      "id": "d7ae7d9cd85d36ee",
-      "title": "Quantum Computing with Location-Based Bits",
-      "url": "http://link.aps.org/doi/10.1103/Physics.19.163",
-      "category": "physics",
-      "source": "APS Physics",
-      "evidence": "Research commentary",
-      "published": "2026-11-24T10:00:00+00:00",
-      "excerpt": "Author(s): Rachel Berkowitz Researchers demonstrate quantum computing with ultracold atoms in an optical lattice in which information is stored in…",
-      "firstSeen": "2026-11-25T17:17:57.090348+00:00"
-    },
-    {
-      "id": "afd9c7d3c709c3ac",
-      "title": "Pulsar Data Mask Gravitational-Wave Secrets",
-      "url": "http://link.aps.org/doi/10.1103/Physics.19.s143",
-      "category": "physics",
-      "source": "APS Physics",
-      "evidence": "Research commentary",
-      "published": "2026-11-24T10:00:00+00:00",
-      "excerpt": "Author(s): Rachel Berkowitz One promising test fails to distinguish between signals from supermassive black holes and those from primordial gravitational…",
       "firstSeen": "2026-11-25T17:17:57.090348+00:00"
     },
     {

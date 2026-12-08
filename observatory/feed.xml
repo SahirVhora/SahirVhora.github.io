@@ -4,7 +4,71 @@
     <title>The Observatory</title>
     <link>https://sahirvhora.github.io/observatory/</link>
     <description>AI, physics and consulting. A small daily reading ritual.</description>
-    <lastBuildDate>Mon, 07 Dec 2026 19:44:28 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:36:32 +0000</lastBuildDate>
+    <item>
+      <title>SAP Is Part of the First United Nations Youth Townhall to Prepare the Next Generation for an AI-Shaped Future</title>
+      <link>https://news.sap.com/2026/12/first-un-youth-townhall-prepare-next-generation-ai-shaped-future/</link>
+      <guid>https://news.sap.com/2026/12/first-un-youth-townhall-prepare-next-generation-ai-shaped-future/</guid>
+      <pubDate>Tue, 08 Dec 2026 11:15:00 +0000</pubDate>
+      <description>The UN Youth Office is hosting…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>Perplexity builds and secures AI search with Codex and Daybreak</title>
+      <link>https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex</link>
+      <guid>https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+      <description>See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its…</description>
+      <category>ai</category>
+    </item>
+    <item>
+      <title>SAP Business Network Selected by Pirelli to Enhance Vendor-Managed Inventory Collaboration</title>
+      <link>https://news.sap.com/2026/12/pirelli-sap-business-network-enhance-vendor-managed-inventory-collaboration/</link>
+      <guid>https://news.sap.com/2026/12/pirelli-sap-business-network-enhance-vendor-managed-inventory-collaboration/</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+      <description>MILAN — Pirelli needed a supply chain that is connected, transparent and responsive.</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>Millennium expands access to OpenAI models and expertise</title>
+      <link>https://openai.com/index/millennium-expands-openai-access</link>
+      <guid>https://openai.com/index/millennium-expands-openai-access</guid>
+      <pubDate>Tue, 08 Dec 2026 05:00:00 +0000</pubDate>
+      <description>Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working…</description>
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Post-quantum SSH on the Hub</title>
+      <link>https://huggingface.co/blog/ssh-post-quantum</link>
+      <guid>https://huggingface.co/blog/ssh-post-quantum</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Where physical and digital AI meet: A talk with Trimble CEO Rob Painter</title>
+      <link>https://www.mckinsey.com/industries/engineering-construction-and-building-materials/our-insights/where-physical-and-digital-ai-meet-a-talk-with-trimble-ceo-rob-painter</link>
+      <guid>https://www.mckinsey.com/industries/engineering-construction-and-building-materials/our-insights/where-physical-and-digital-ai-meet-a-talk-with-trimble-ceo-rob-painter</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The leader reflects on his company’s evolution from GPS pioneer to construction…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>More than machines: Building community on the gym floor</title>
+      <link>https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/more-than-machines-building-community-on-the-gym-floor</link>
+      <guid>https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/more-than-machines-building-community-on-the-gym-floor</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Informed customers aren’t always loyal ones. Life Fitness / Hammer Strength CEO Jim Pisani explains why…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>Granularity of growth in a turbulent era</title>
+      <link>https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/granularity-of-growth-in-a-turbulent-era</link>
+      <guid>https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/granularity-of-growth-in-a-turbulent-era</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The growth engines of the past decade are faltering, but others are accelerating. New technologies can help leaders…</description>
+      <category>consulting</category>
+    </item>
     <item>
       <title>Keeping SAP’s Background Processes Running</title>
       <link>https://news.sap.com/2026/12/redwood-keeps-sap-background-processes-running/</link>
@@ -19,6 +83,22 @@
       <guid>https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207</guid>
       <pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
       <description>Their new technique could help scientists explore gravity’s effects at the quantum scale.</description>
+      <category>physics</category>
+    </item>
+    <item>
+      <title>Magnetars in Milliseconds</title>
+      <link>http://link.aps.org/doi/10.1103/Physics.19.167</link>
+      <guid>http://link.aps.org/doi/10.1103/Physics.19.167</guid>
+      <pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
+      <description>Author(s): Ricard Aguilera Miret High-resolution simulations of merging neutron stars show that these collisions can generate incredibly strong magnetic fields almost immediately.…</description>
+      <category>physics</category>
+    </item>
+    <item>
+      <title>Making the Quantum World Accessible: Quantum Tunneling Explained</title>
+      <link>http://link.aps.org/doi/10.1103/Physics.19.169</link>
+      <guid>http://link.aps.org/doi/10.1103/Physics.19.169</guid>
+      <pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
+      <description>Jorge Cham, creator of PHD Comics, illustrates how the quantum weirdness of the microscopic world can sneak…</description>
       <category>physics</category>
     </item>
     <item>
@@ -38,6 +118,14 @@
       <category>consulting</category>
     </item>
     <item>
+      <title>Harness Adapters for All, Now!</title>
+      <link>https://huggingface.co/blog/harness-adapters-for-all</link>
+      <guid>https://huggingface.co/blog/harness-adapters-for-all</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
       <title>Mastering the high-stakes art of pharma production ramp-ups</title>
       <link>https://www.mckinsey.com/capabilities/operations/our-insights/mastering-the-high-stakes-art-of-pharma-production-ramp-ups</link>
       <guid>https://www.mckinsey.com/capabilities/operations/our-insights/mastering-the-high-stakes-art-of-pharma-production-ramp-ups</guid>
@@ -54,44 +142,20 @@
       <category>consulting</category>
     </item>
     <item>
+      <title>2026: The year in charts</title>
+      <link>https://www.mckinsey.com/featured-insights/year-in-review/year-in-charts</link>
+      <guid>https://www.mckinsey.com/featured-insights/year-in-review/year-in-charts</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Here’s a look back at some of our favorite data visualizations from the year.</description>
+      <category>consulting</category>
+    </item>
+    <item>
       <title>How to succeed in a shifting cementitious, concrete, and aggregates market</title>
       <link>https://www.mckinsey.com/industries/engineering-construction-and-building-materials/our-insights/how-to-succeed-in-a-shifting-cementitious-concrete-and-aggregates-market</link>
       <guid>https://www.mckinsey.com/industries/engineering-construction-and-building-materials/our-insights/how-to-succeed-in-a-shifting-cementitious-concrete-and-aggregates-market</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <description>After years of growth, the cement, concrete, and aggregates industry faces a shift away…</description>
       <category>consulting</category>
-    </item>
-    <item>
-      <title>The new CPG growth equation: Global scale, local relevance</title>
-      <link>https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/the-new-cpg-growth-equation-global-scale-local-relevance</link>
-      <guid>https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/the-new-cpg-growth-equation-global-scale-local-relevance</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>As discovery moves from the shelf to social feeds and AI platforms, local brands are outcompeting…</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>Fit for the race: The anatomy of an AI-native organization</title>
-      <link>https://www.mckinsey.com/capabilities/people-and-organization/fit-for-the-race-the-anatomy-of-an-ai-native-organization</link>
-      <guid>https://www.mckinsey.com/capabilities/people-and-organization/fit-for-the-race-the-anatomy-of-an-ai-native-organization</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The structure of AI-native companies provides established organizations with valuable insights as they rethink their…</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>Where trailblazer meets tradition: Figen Ulgen at Daiichi Life Group</title>
-      <link>https://www.mckinsey.com/industries/financial-services/our-insights/where-trailblazer-meets-tradition-figen-ulgen-at-daiichi-life-group</link>
-      <guid>https://www.mckinsey.com/industries/financial-services/our-insights/where-trailblazer-meets-tradition-figen-ulgen-at-daiichi-life-group</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Daiichi’s group chief data and AI officer talks about trading speed for stewardship, protecting lifetime…</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>Harness Adapters for All, Now!</title>
-      <link>https://huggingface.co/blog/harness-adapters-for-all</link>
-      <guid>https://huggingface.co/blog/harness-adapters-for-all</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description />
-      <category>ai</category>
     </item>
     <item>
       <title>Carmen Guerra-Garcia: Exploring the physics of electrified gases</title>
@@ -134,27 +198,19 @@
       <category>consulting</category>
     </item>
     <item>
-      <title>Sierra completes 3 months of work in 2 days with Codex</title>
-      <link>https://openai.com/business/customer-stories/sierra-internal-ai-codex</link>
-      <guid>https://openai.com/business/customer-stories/sierra-internal-ai-codex</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Sierra uses Codex to build and scale an internal AI platform that helps employees…</description>
-      <category>ai</category>
-    </item>
-    <item>
-      <title>Heeding the call to serve: An interview with Doug Beck</title>
-      <link>https://www.mckinsey.com/industries/public-sector/our-insights/heeding-the-call-to-serve-an-interview-with-doug-beck</link>
-      <guid>https://www.mckinsey.com/industries/public-sector/our-insights/heeding-the-call-to-serve-an-interview-with-doug-beck</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The former Apple executive, combat veteran, and Defense Innovation Unit director discusses service-oriented leadership, AI’s…</description>
-      <category>consulting</category>
-    </item>
-    <item>
       <title>Welcome Qwen 4: Cutting-edge intelligence on-device</title>
       <link>https://huggingface.co/blog/qwen4</link>
       <guid>https://huggingface.co/blog/qwen4</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Sierra completes 3 months of work in 2 days with Codex</title>
+      <link>https://openai.com/business/customer-stories/sierra-internal-ai-codex</link>
+      <guid>https://openai.com/business/customer-stories/sierra-internal-ai-codex</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Sierra uses Codex to build and scale an internal AI platform that helps employees…</description>
       <category>ai</category>
     </item>
     <item>
@@ -190,14 +246,6 @@
       <category>ai</category>
     </item>
     <item>
-      <title>AI May Find the Perfect Gift, But Trusted Brands Still Win the Holidays</title>
-      <link>https://news.sap.com/2026/12/sap-holiday-shopping-season-2026/</link>
-      <guid>https://news.sap.com/2026/12/sap-holiday-shopping-season-2026/</guid>
-      <pubDate>Thu, 03 Dec 2026 11:15:00 +0000</pubDate>
-      <description>One in three consumers delegate purchase decisions to AI, but 51% of…</description>
-      <category>consulting</category>
-    </item>
-    <item>
       <title>Modeling Radiation Damage in Nuclear Fusion Reactors</title>
       <link>http://link.aps.org/doi/10.1103/Physics.19.s155</link>
       <guid>http://link.aps.org/doi/10.1103/Physics.19.s155</guid>
@@ -206,27 +254,11 @@
       <category>physics</category>
     </item>
     <item>
-      <title>Pillsbury is rethinking access to its collective legal knowledge</title>
-      <link>https://openai.com/business/customer-stories/pillsbury</link>
-      <guid>https://openai.com/business/customer-stories/pillsbury</guid>
-      <pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
-      <description>Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior…</description>
-      <category>ai</category>
-    </item>
-    <item>
       <title>VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs</title>
       <link>https://huggingface.co/blog/qvac/visionpsy2-blog</link>
       <guid>https://huggingface.co/blog/qvac/visionpsy2-blog</guid>
       <pubDate>Thu, 03 Dec 2026 05:01:31 +0000</pubDate>
       <description />
-      <category>ai</category>
-    </item>
-    <item>
-      <title>The demand for frontier intelligence</title>
-      <link>https://openai.com/index/the-demand-for-frontier-intelligence</link>
-      <guid>https://openai.com/index/the-demand-for-frontier-intelligence</guid>
-      <pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
-      <description>OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and…</description>
       <category>ai</category>
     </item>
     <item>
@@ -238,28 +270,12 @@
       <category>ai</category>
     </item>
     <item>
-      <title>Colleagues on Four Paws: Assistance Dogs at SAP</title>
-      <link>https://news.sap.com/2026/12/assistance-dogs-sap-workplace-colleagues-on-four-paws/</link>
-      <guid>https://news.sap.com/2026/12/assistance-dogs-sap-workplace-colleagues-on-four-paws/</guid>
-      <pubDate>Wed, 02 Dec 2026 11:15:00 +0000</pubDate>
-      <description>Freya as an important part of how he manages everyday life, both at home and at work</description>
-      <category>consulting</category>
-    </item>
-    <item>
       <title>Keeping Time with Correlated Quantum Ticks</title>
       <link>http://link.aps.org/doi/10.1103/Physics.19.164</link>
       <guid>http://link.aps.org/doi/10.1103/Physics.19.164</guid>
       <pubDate>Wed, 02 Dec 2026 10:00:00 +0000</pubDate>
       <description>Author(s): Mischa Woods Calculations show that quantum correlations between a clock’s ticks can suppress the accumulation of timing errors,…</description>
       <category>physics</category>
-    </item>
-    <item>
-      <title>Voice Code Bench joins the Open ASR Leaderboard</title>
-      <link>https://huggingface.co/blog/voice-code-bench</link>
-      <guid>https://huggingface.co/blog/voice-code-bench</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <description />
-      <category>ai</category>
     </item>
     <item>
       <title>CellGemma: Predicting cell responses to help accelerate cancer research</title>
@@ -315,22 +331,6 @@
       <guid>http://link.aps.org/doi/10.1103/Physics.19.161</guid>
       <pubDate>Tue, 24 Nov 2026 10:00:00 +0000</pubDate>
       <description>Author(s): Samuel Jarman Researchers observe spatial confinement of electrons that would normally be conducting in a metal. [Physics…</description>
-      <category>physics</category>
-    </item>
-    <item>
-      <title>Quantum Computing with Location-Based Bits</title>
-      <link>http://link.aps.org/doi/10.1103/Physics.19.163</link>
-      <guid>http://link.aps.org/doi/10.1103/Physics.19.163</guid>
-      <pubDate>Tue, 24 Nov 2026 10:00:00 +0000</pubDate>
-      <description>Author(s): Rachel Berkowitz Researchers demonstrate quantum computing with ultracold atoms in an optical lattice in which information is stored in…</description>
-      <category>physics</category>
-    </item>
-    <item>
-      <title>Pulsar Data Mask Gravitational-Wave Secrets</title>
-      <link>http://link.aps.org/doi/10.1103/Physics.19.s143</link>
-      <guid>http://link.aps.org/doi/10.1103/Physics.19.s143</guid>
-      <pubDate>Tue, 24 Nov 2026 10:00:00 +0000</pubDate>
-      <description>Author(s): Rachel Berkowitz One promising test fails to distinguish between signals from supermassive black holes and those from primordial gravitational…</description>
       <category>physics</category>
     </item>
     <item>
