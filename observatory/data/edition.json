@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T18:36:32.447345+00:00",
+  "updatedAt": "2026-12-09T21:10:11.965246+00:00",
   "sources": [
     {
       "name": "APS Physics",
@@ -62,6 +62,204 @@
   ],
   "stories": [
     {
+      "id": "783e3cd05a882b46",
+      "title": "Angelini Technologies – Fameccanica Selects RISE with SAP to Drive Future Growth",
+      "url": "https://news.sap.com/2026/12/angelini-technologies-fameccanica-selects-rise-with-sap-drive-future-growth/",
+      "category": "consulting",
+      "source": "SAP News",
+      "evidence": "Company announcement",
+      "published": "2026-12-09T21:05:00+00:00",
+      "excerpt": "WALLDORF — The company now has a scalable, data-driven system.",
+      "firstSeen": "2026-12-09T21:10:11.965246+00:00"
+    },
+    {
+      "id": "28093f77227eb7cb",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-12-09T19:14:53+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-09T21:10:11.965246+00:00"
+    },
+    {
+      "id": "9aaa3714ce73d712",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-09T18:00:00+00:00",
+      "excerpt": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings…",
+      "firstSeen": "2026-12-09T21:10:11.965246+00:00"
+    },
+    {
+      "id": "43db9794c5546acd",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-12-09T17:04:49+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-09T21:10:11.965246+00:00"
+    },
+    {
+      "id": "8e6b1c07d0ac437b",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-09T16:00:00+00:00",
+      "excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components,…",
+      "firstSeen": "2026-12-09T21:10:11.965246+00:00"
+    },
+    {
+      "id": "2109e8738ecf6403",
+      "title": "SAP Data Migration Acceleration by Palantir Now Generally Available in SAP Solution Extensions",
+      "url": "https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/",
+      "category": "consulting",
+      "source": "SAP News",
+      "evidence": "Company announcement",
+      "published": "2026-12-09T13:00:00+00:00",
+      "excerpt": "Joint customers have a production-ready path to accelerate their migration programs.",
+      "firstSeen": "2026-12-09T21:10:11.965246+00:00"
+    },
+    {
+      "id": "ea14a44299bfa906",
+      "title": "Promocean Puts AI to Work on Procurement with SAP Business AI",
+      "url": "https://news.sap.com/2026/12/promocean-puts-ai-to-work-on-procurement-with-sap-business-ai/",
+      "category": "consulting",
+      "source": "SAP News",
+      "evidence": "Company announcement",
+      "published": "2026-12-09T12:15:00+00:00",
+      "excerpt": "Promocean was named a 2026 SAP Innovation Awards winner in the Technology Pathfinder category.",
+      "firstSeen": "2026-12-09T21:10:11.965246+00:00"
+    },
+    {
+      "id": "eb622fad40b9b978",
+      "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+      "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+      "category": "physics",
+      "source": "MIT Physics",
+      "evidence": "University reporting",
+      "published": "2026-12-09T11:30:00+00:00",
+      "excerpt": "The quantum computing system will enable researchers to work with on-premises hardware…",
+      "firstSeen": "2026-12-09T21:10:11.965246+00:00"
+    },
+    {
+      "id": "43ec0b8366933b65",
+      "title": "Techem Leverages SAP to Build Next-Generation AI-Powered Building Energy Intelligence Solutions",
+      "url": "https://news.sap.com/2026/12/techem-sap-next-generation-ai-powered-building-energy-intelligence-solutions/",
+      "category": "consulting",
+      "source": "SAP News",
+      "evidence": "Company announcement",
+      "published": "2026-12-09T09:00:00+00:00",
+      "excerpt": "WALLDORF — The European leader in building energy services will scale AI-driven innovation.",
+      "firstSeen": "2026-12-09T21:10:11.965246+00:00"
+    },
+    {
+      "id": "49ff7b0793d338f0",
+      "title": "Innovation Creates the Opportunity and Adoption Creates the Value: What’s New in SAP Services and Support",
+      "url": "https://news.sap.com/2026/12/whats-new-in-sap-services-and-support-ai/",
+      "category": "consulting",
+      "source": "SAP News",
+      "evidence": "Company announcement",
+      "published": "2026-12-09T07:00:00+00:00",
+      "excerpt": "The Autonomous Enterprise creates new opportunities across SAP solutions.…",
+      "firstSeen": "2026-12-09T21:10:11.965246+00:00"
+    },
+    {
+      "id": "39b148bd8d8c4167",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-12-09T00:00:00+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-09T21:10:11.965246+00:00"
+    },
+    {
+      "id": "469c5f8b308d47af",
+      "title": "Why fair financing matters for economic mobility",
+      "url": "https://www.mckinsey.com/institute-for-economic-mobility/overview/why-fair-financing-matters-for-economic-mobility",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-09T00:00:00+00:00",
+      "excerpt": "Author Antony Bugg-Levine explains how expanding access to fair financing can help Americans turn hard work and opportunity…",
+      "firstSeen": "2026-12-09T21:10:11.965246+00:00"
+    },
+    {
+      "id": "a97052fc093584cc",
+      "title": "The next phase of AI infrastructure",
+      "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/the-next-phase-of-ai-infrastructure",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-09T00:00:00+00:00",
+      "excerpt": "Vertiv CEO Giordano Albertazzi on why integration, efficiency, scale, and speed will define the decade ahead for data centers.",
+      "firstSeen": "2026-12-09T21:10:11.965246+00:00"
+    },
+    {
+      "id": "9d05f99daa5ea4fe",
+      "title": "Don’t sell to yesterday’s tourist: Ten new shifts in Chinese travel",
+      "url": "https://www.mckinsey.com/industries/travel/our-insights/dont-sell-to-yesterdays-tourist-ten-new-shifts-in-chinese-travel",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-09T00:00:00+00:00",
+      "excerpt": "Evolving spending choices, booking habits, and AI usage are defining the next wave of…",
+      "firstSeen": "2026-12-09T21:10:11.965246+00:00"
+    },
+    {
+      "id": "d8e1b110d8b82a47",
+      "title": "M3 CEO Itaru Tanimura: A philosophy of continuous challenge",
+      "url": "https://www.mckinsey.com/featured-insights/future-of-asia/m3-ceo-itaru-tanimura-a-philosophy-of-continuous-challenge",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-09T00:00:00+00:00",
+      "excerpt": "Itaru Tanimura, one of Japan’s leading executives, unpacks his journey to success with M3.",
+      "firstSeen": "2026-12-09T21:10:11.965246+00:00"
+    },
+    {
+      "id": "c2958e2e2ca572e7",
+      "title": "MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics",
+      "url": "https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208",
+      "category": "physics",
+      "source": "MIT Physics",
+      "evidence": "University reporting",
+      "published": "2026-12-08T21:50:00+00:00",
+      "excerpt": "The MIT Center for Theoretical Physics - A Leinweber…",
+      "firstSeen": "2026-12-09T21:10:11.965246+00:00"
+    },
+    {
+      "id": "4816f202c85eefc0",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-12-08T20:06:21+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-09T21:10:11.965246+00:00"
+    },
+    {
+      "id": "ed1489c8631c87b3",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-08T18:00:00+00:00",
+      "excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before…",
+      "firstSeen": "2026-12-09T21:10:11.965246+00:00"
+    },
+    {
       "id": "b64c46cbf0d80cb9",
       "title": "SAP Is Part of the First United Nations Youth Townhall to Prepare the Next Generation for an AI-Shaped Future",
       "url": "https://news.sap.com/2026/12/first-un-youth-townhall-prepare-next-generation-ai-shaped-future/",
@@ -117,6 +315,17 @@
       "firstSeen": "2026-12-08T18:36:32.447345+00:00"
     },
     {
+      "id": "62f2a6ec947ce412",
+      "title": "Retail banking: Is remote advisory the key to keeping your customers?",
+      "url": "https://www.mckinsey.com/industries/financial-services/our-insights/retail-banking-is-remote-advisory-the-key-to-keeping-your-customers",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-08T00:00:00+00:00",
+      "excerpt": "Neobanks and AI agents are reshaping customer expectations. Remote advisory offers retail banks a…",
+      "firstSeen": "2026-12-09T21:10:11.965246+00:00"
+    },
+    {
       "id": "9d433853967707e5",
       "title": "Where physical and digital AI meet: A talk with Trimble CEO Rob Painter",
       "url": "https://www.mckinsey.com/industries/engineering-construction-and-building-materials/our-insights/where-physical-and-digital-ai-meet-a-talk-with-trimble-ceo-rob-painter",
@@ -137,28 +346,6 @@
       "published": "2026-12-08T00:00:00+00:00",
       "excerpt": "Informed customers aren’t always loyal ones. Life Fitness / Hammer Strength CEO Jim Pisani explains why…",
       "firstSeen": "2026-12-08T18:36:32.447345+00:00"
-    },
-    {
-      "id": "65dda0ea546dd31f",
-      "title": "Granularity of growth in a turbulent era",
-      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/granularity-of-growth-in-a-turbulent-era",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-08T00:00:00+00:00",
-      "excerpt": "The growth engines of the past decade are faltering, but others are accelerating. New technologies can help leaders…",
-      "firstSeen": "2026-12-08T18:36:32.447345+00:00"
-    },
-    {
-      "id": "9cab83c6b3013610",
-      "title": "Keeping SAP’s Background Processes Running",
-      "url": "https://news.sap.com/2026/12/redwood-keeps-sap-background-processes-running/",
-      "category": "consulting",
-      "source": "SAP News",
-      "evidence": "Company announcement",
-      "published": "2026-12-07T12:15:00+00:00",
-      "excerpt": "Available on SAP Store, Redwood Software's RunMyJobs orchestrates the background processes that large, complex SAP environments depend on.",
-      "firstSeen": "2026-12-07T19:44:28.205639+00:00"
     },
     {
       "id": "b9a2bc0e5e87ae14",
@@ -194,28 +381,6 @@
       "firstSeen": "2026-12-08T18:36:32.447345+00:00"
     },
     {
-      "id": "3f43247b70c45ba6",
-      "title": "SAP Expands Finance Leadership Roles of Sebastian Behrendt and Alexandra Steiger",
-      "url": "https://news.sap.com/2026/12/sap-expands-finance-leadership-roles-of-sebastian-behrendt-and-alexandra-steiger/",
-      "category": "consulting",
-      "source": "SAP News",
-      "evidence": "Company announcement",
-      "published": "2026-12-07T08:00:00+00:00",
-      "excerpt": "WALLDORF — Changes within Global Finance and Administration will be effective February 2027.",
-      "firstSeen": "2026-12-07T19:44:28.205639+00:00"
-    },
-    {
-      "id": "9f85f71bac4910af",
-      "title": "Helping Build India’s Future with Inclusive Social Impact Investments",
-      "url": "https://news.sap.com/2026/12/build-india-future-inclusive-social-impact-investments/",
-      "category": "consulting",
-      "source": "SAP News",
-      "evidence": "Company announcement",
-      "published": "2026-12-07T05:15:00+00:00",
-      "excerpt": "SAP’s Social Responsibility, Inclusion, & Communities (SRI&C) investments in India focus on technology, entrepreneurship, and skills…",
-      "firstSeen": "2026-12-07T19:44:28.205639+00:00"
-    },
-    {
       "id": "d46886757902f8d6",
       "title": "Harness Adapters for All, Now!",
       "url": "https://huggingface.co/blog/harness-adapters-for-all",
@@ -224,50 +389,6 @@
       "evidence": "Community / technical",
       "published": "2026-12-07T00:00:00+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-07T19:44:28.205639+00:00"
-    },
-    {
-      "id": "467a837907e22bb4",
-      "title": "Mastering the high-stakes art of pharma production ramp-ups",
-      "url": "https://www.mckinsey.com/capabilities/operations/our-insights/mastering-the-high-stakes-art-of-pharma-production-ramp-ups",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-07T00:00:00+00:00",
-      "excerpt": "As a historic wave of investment brings new manufacturing facilities online, pharma companies can maximize the value…",
-      "firstSeen": "2026-12-07T19:44:28.205639+00:00"
-    },
-    {
-      "id": "de68d5fe0a0a9b76",
-      "title": "‘Guardrails before scale’ key to speed in agentic software development",
-      "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/guardrails-before-scale-key-to-speed-in-agentic-software-development",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-07T00:00:00+00:00",
-      "excerpt": "Sonatype CEO Bhagwat Swaroop makes a case for redesigning software development around continuous verification, developer-native…",
-      "firstSeen": "2026-12-07T19:44:28.205639+00:00"
-    },
-    {
-      "id": "a42b21597c83581d",
-      "title": "2026: The year in charts",
-      "url": "https://www.mckinsey.com/featured-insights/year-in-review/year-in-charts",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-07T00:00:00+00:00",
-      "excerpt": "Here’s a look back at some of our favorite data visualizations from the year.",
-      "firstSeen": "2026-12-08T18:36:32.447345+00:00"
-    },
-    {
-      "id": "60356a977e2d71dc",
-      "title": "How to succeed in a shifting cementitious, concrete, and aggregates market",
-      "url": "https://www.mckinsey.com/industries/engineering-construction-and-building-materials/our-insights/how-to-succeed-in-a-shifting-cementitious-concrete-and-aggregates-market",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-07T00:00:00+00:00",
-      "excerpt": "After years of growth, the cement, concrete, and aggregates industry faces a shift away…",
       "firstSeen": "2026-12-07T19:44:28.205639+00:00"
     },
     {
@@ -315,83 +436,6 @@
       "firstSeen": "2026-12-04T23:56:34.753175+00:00"
     },
     {
-      "id": "82944225c68a9f37",
-      "title": "RK Rose+Krieger Breaks the Product Lifecycle Mold with SAP Cloud ERP",
-      "url": "https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/",
-      "category": "consulting",
-      "source": "SAP News",
-      "evidence": "Company announcement",
-      "published": "2026-12-04T12:15:00+00:00",
-      "excerpt": "The German precision engineering specialist is working to connect engineering, production, and purchasing across…",
-      "firstSeen": "2026-12-04T23:56:34.753175+00:00"
-    },
-    {
-      "id": "5eca8860eaebf67e",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "url": "https://huggingface.co/blog/qwen4",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-12-04T00:00:00+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-12-04T09:10:58.521953+00:00"
-    },
-    {
-      "id": "d5586bff1aad9fb6",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-04T00:00:00+00:00",
-      "excerpt": "Sierra uses Codex to build and scale an internal AI platform that helps employees…",
-      "firstSeen": "2026-12-04T23:56:34.753175+00:00"
-    },
-    {
-      "id": "c86dc9c84cf7f490",
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-12-03T15:55:32+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-12-04T09:10:58.521953+00:00"
-    },
-    {
-      "id": "4cb875fa8c036c79",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-03T14:00:00+00:00",
-      "excerpt": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "firstSeen": "2026-12-04T09:10:58.521953+00:00"
-    },
-    {
-      "id": "24b49b32db1e8293",
-      "title": "COP31: After Antalya, the Economy Leads",
-      "url": "https://news.sap.com/2026/12/cop31-after-antalya-economy-leads/",
-      "category": "consulting",
-      "source": "SAP News",
-      "evidence": "Company announcement",
-      "published": "2026-12-03T12:15:00+00:00",
-      "excerpt": "Clean energy is advancing for resilience, competitiveness, and security—with or without a political deal.",
-      "firstSeen": "2026-12-04T09:10:58.521953+00:00"
-    },
-    {
-      "id": "945434b71ed25cba",
-      "title": "How we measure alignment",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-03T12:00:00+00:00",
-      "excerpt": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal…",
-      "firstSeen": "2026-12-04T09:10:58.521953+00:00"
-    },
-    {
       "id": "71a09d8be0856028",
       "title": "Modeling Radiation Damage in Nuclear Fusion Reactors",
       "url": "http://link.aps.org/doi/10.1103/Physics.19.s155",
@@ -401,28 +445,6 @@
       "published": "2026-12-03T10:00:00+00:00",
       "excerpt": "Author(s): Michael Schirber Researchers have created a fusion-reactor model that helps to identify the effects of neutron irradiation…",
       "firstSeen": "2026-12-04T09:10:58.521953+00:00"
-    },
-    {
-      "id": "cbe7fe7c43bf2c42",
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-12-03T05:01:31+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-12-03T07:33:01.298798+00:00"
-    },
-    {
-      "id": "8d911eb36001a8ea",
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-12-02T15:06:47+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-12-03T07:33:01.298798+00:00"
     },
     {
       "id": "31e8266506598d4f",
@@ -652,17 +674,6 @@
       "firstSeen": "2026-11-09T16:28:37.661629+00:00"
     },
     {
-      "id": "d4d36af74f2a2095",
-      "title": "Pinning down the structure of quark-gluon plasma, the universe’s first fluid",
-      "url": "https://news.mit.edu/2026/pinning-down-quark-gluon-plasma-structure-1105",
-      "category": "physics",
-      "source": "MIT Physics",
-      "evidence": "University reporting",
-      "published": "2026-11-05T16:20:00+00:00",
-      "excerpt": "A new method picks up where Einstein left off, to predict how particles move…",
-      "firstSeen": "2026-11-05T22:41:27.070232+00:00"
-    },
-    {
       "id": "d2819faa22a4a215",
       "title": "When Cultures Collide in Crisis",
       "url": "https://sloanreview.mit.edu/article/when-cultures-collide-in-crisis/",
@@ -672,17 +683,6 @@
       "published": "2026-11-04T12:00:49+00:00",
       "excerpt": "Sergio Ingravalle/Ikon Images High-stakes disruptions test businesses’ cultural agility as well as their operational resilience. As supply chains stretch across…",
       "firstSeen": "2026-11-04T14:37:53.420199+00:00"
-    },
-    {
-      "id": "19160e849b3790b1",
-      "title": "Watch the universe emerge from the dark ages, with Lumina",
-      "url": "https://news.mit.edu/2026/watch-universe-emerge-from-dark-ages-with-lumina-1026",
-      "category": "physics",
-      "source": "MIT Physics",
-      "evidence": "University reporting",
-      "published": "2026-10-26T04:00:00+00:00",
-      "excerpt": "The new simulation tracks dark matter, galaxies, stars, and cosmic structures over the universe’s first…",
-      "firstSeen": "2026-10-26T13:10:08.665792+00:00"
     }
   ]
 }

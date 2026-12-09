@@ -4,7 +4,151 @@
     <title>The Observatory</title>
     <link>https://sahirvhora.github.io/observatory/</link>
     <description>AI, physics and consulting. A small daily reading ritual.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 18:36:32 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:10:11 +0000</lastBuildDate>
+    <item>
+      <title>Angelini Technologies – Fameccanica Selects RISE with SAP to Drive Future Growth</title>
+      <link>https://news.sap.com/2026/12/angelini-technologies-fameccanica-selects-rise-with-sap-drive-future-growth/</link>
+      <guid>https://news.sap.com/2026/12/angelini-technologies-fameccanica-selects-rise-with-sap-drive-future-growth/</guid>
+      <pubDate>Wed, 09 Dec 2026 21:05:00 +0000</pubDate>
+      <description>WALLDORF — The company now has a scalable, data-driven system.</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)</title>
+      <link>https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</link>
+      <guid>https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</guid>
+      <pubDate>Wed, 09 Dec 2026 19:14:53 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm</title>
+      <link>https://openai.com/index/violence-interventions-in-chatgpt</link>
+      <guid>https://openai.com/index/violence-interventions-in-chatgpt</guid>
+      <pubDate>Wed, 09 Dec 2026 18:00:00 +0000</pubDate>
+      <description>Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings…</description>
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Agents That Wake Up: How CUGA Listens, Acts and Reports Back</title>
+      <link>https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</link>
+      <guid>https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</guid>
+      <pubDate>Wed, 09 Dec 2026 17:04:49 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>How Mazda and OpenAI are rethinking automotive design with Astra</title>
+      <link>https://openai.com/index/mazda-openai-automotive-design-astra</link>
+      <guid>https://openai.com/index/mazda-openai-automotive-design-astra</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
+      <description>Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components,…</description>
+      <category>ai</category>
+    </item>
+    <item>
+      <title>SAP Data Migration Acceleration by Palantir Now Generally Available in SAP Solution Extensions</title>
+      <link>https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/</link>
+      <guid>https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/</guid>
+      <pubDate>Wed, 09 Dec 2026 13:00:00 +0000</pubDate>
+      <description>Joint customers have a production-ready path to accelerate their migration programs.</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>Promocean Puts AI to Work on Procurement with SAP Business AI</title>
+      <link>https://news.sap.com/2026/12/promocean-puts-ai-to-work-on-procurement-with-sap-business-ai/</link>
+      <guid>https://news.sap.com/2026/12/promocean-puts-ai-to-work-on-procurement-with-sap-business-ai/</guid>
+      <pubDate>Wed, 09 Dec 2026 12:15:00 +0000</pubDate>
+      <description>Promocean was named a 2026 SAP Innovation Awards winner in the Technology Pathfinder category.</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>MIT to site a Google quantum computer at its new Quantum Systems Laboratory</title>
+      <link>https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209</link>
+      <guid>https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209</guid>
+      <pubDate>Wed, 09 Dec 2026 11:30:00 +0000</pubDate>
+      <description>The quantum computing system will enable researchers to work with on-premises hardware…</description>
+      <category>physics</category>
+    </item>
+    <item>
+      <title>Techem Leverages SAP to Build Next-Generation AI-Powered Building Energy Intelligence Solutions</title>
+      <link>https://news.sap.com/2026/12/techem-sap-next-generation-ai-powered-building-energy-intelligence-solutions/</link>
+      <guid>https://news.sap.com/2026/12/techem-sap-next-generation-ai-powered-building-energy-intelligence-solutions/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+      <description>WALLDORF — The European leader in building energy services will scale AI-driven innovation.</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>Innovation Creates the Opportunity and Adoption Creates the Value: What’s New in SAP Services and Support</title>
+      <link>https://news.sap.com/2026/12/whats-new-in-sap-services-and-support-ai/</link>
+      <guid>https://news.sap.com/2026/12/whats-new-in-sap-services-and-support-ai/</guid>
+      <pubDate>Wed, 09 Dec 2026 07:00:00 +0000</pubDate>
+      <description>The Autonomous Enterprise creates new opportunities across SAP solutions.…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>Can Your Agent's Memory Find the Answer? Introducing recall-eval</title>
+      <link>https://huggingface.co/blog/recall-eval</link>
+      <guid>https://huggingface.co/blog/recall-eval</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Why fair financing matters for economic mobility</title>
+      <link>https://www.mckinsey.com/institute-for-economic-mobility/overview/why-fair-financing-matters-for-economic-mobility</link>
+      <guid>https://www.mckinsey.com/institute-for-economic-mobility/overview/why-fair-financing-matters-for-economic-mobility</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Author Antony Bugg-Levine explains how expanding access to fair financing can help Americans turn hard work and opportunity…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>The next phase of AI infrastructure</title>
+      <link>https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/the-next-phase-of-ai-infrastructure</link>
+      <guid>https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/the-next-phase-of-ai-infrastructure</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Vertiv CEO Giordano Albertazzi on why integration, efficiency, scale, and speed will define the decade ahead for data centers.</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>Don’t sell to yesterday’s tourist: Ten new shifts in Chinese travel</title>
+      <link>https://www.mckinsey.com/industries/travel/our-insights/dont-sell-to-yesterdays-tourist-ten-new-shifts-in-chinese-travel</link>
+      <guid>https://www.mckinsey.com/industries/travel/our-insights/dont-sell-to-yesterdays-tourist-ten-new-shifts-in-chinese-travel</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Evolving spending choices, booking habits, and AI usage are defining the next wave of…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>M3 CEO Itaru Tanimura: A philosophy of continuous challenge</title>
+      <link>https://www.mckinsey.com/featured-insights/future-of-asia/m3-ceo-itaru-tanimura-a-philosophy-of-continuous-challenge</link>
+      <guid>https://www.mckinsey.com/featured-insights/future-of-asia/m3-ceo-itaru-tanimura-a-philosophy-of-continuous-challenge</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Itaru Tanimura, one of Japan’s leading executives, unpacks his journey to success with M3.</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics</title>
+      <link>https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208</link>
+      <guid>https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208</guid>
+      <pubDate>Tue, 08 Dec 2026 21:50:00 +0000</pubDate>
+      <description>The MIT Center for Theoretical Physics - A Leinweber…</description>
+      <category>physics</category>
+    </item>
+    <item>
+      <title>SPECTER3: Embeddings for scientific search and patent retrieval</title>
+      <link>https://huggingface.co/blog/allenai/specter3</link>
+      <guid>https://huggingface.co/blog/allenai/specter3</guid>
+      <pubDate>Tue, 08 Dec 2026 20:06:21 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Scaling a coordinated response to critical vulnerabilities</title>
+      <link>https://openai.com/index/vulnerability-response-with-ai</link>
+      <guid>https://openai.com/index/vulnerability-response-with-ai</guid>
+      <pubDate>Tue, 08 Dec 2026 18:00:00 +0000</pubDate>
+      <description>Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before…</description>
+      <category>ai</category>
+    </item>
     <item>
       <title>SAP Is Part of the First United Nations Youth Townhall to Prepare the Next Generation for an AI-Shaped Future</title>
       <link>https://news.sap.com/2026/12/first-un-youth-townhall-prepare-next-generation-ai-shaped-future/</link>
@@ -46,6 +190,14 @@
       <category>ai</category>
     </item>
     <item>
+      <title>Retail banking: Is remote advisory the key to keeping your customers?</title>
+      <link>https://www.mckinsey.com/industries/financial-services/our-insights/retail-banking-is-remote-advisory-the-key-to-keeping-your-customers</link>
+      <guid>https://www.mckinsey.com/industries/financial-services/our-insights/retail-banking-is-remote-advisory-the-key-to-keeping-your-customers</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Neobanks and AI agents are reshaping customer expectations. Remote advisory offers retail banks a…</description>
+      <category>consulting</category>
+    </item>
+    <item>
       <title>Where physical and digital AI meet: A talk with Trimble CEO Rob Painter</title>
       <link>https://www.mckinsey.com/industries/engineering-construction-and-building-materials/our-insights/where-physical-and-digital-ai-meet-a-talk-with-trimble-ceo-rob-painter</link>
       <guid>https://www.mckinsey.com/industries/engineering-construction-and-building-materials/our-insights/where-physical-and-digital-ai-meet-a-talk-with-trimble-ceo-rob-painter</guid>
@@ -59,22 +211,6 @@
       <guid>https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/more-than-machines-building-community-on-the-gym-floor</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <description>Informed customers aren’t always loyal ones. Life Fitness / Hammer Strength CEO Jim Pisani explains why…</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>Granularity of growth in a turbulent era</title>
-      <link>https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/granularity-of-growth-in-a-turbulent-era</link>
-      <guid>https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/granularity-of-growth-in-a-turbulent-era</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The growth engines of the past decade are faltering, but others are accelerating. New technologies can help leaders…</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>Keeping SAP’s Background Processes Running</title>
-      <link>https://news.sap.com/2026/12/redwood-keeps-sap-background-processes-running/</link>
-      <guid>https://news.sap.com/2026/12/redwood-keeps-sap-background-processes-running/</guid>
-      <pubDate>Mon, 07 Dec 2026 12:15:00 +0000</pubDate>
-      <description>Available on SAP Store, Redwood Software's RunMyJobs orchestrates the background processes that large, complex SAP environments depend on.</description>
       <category>consulting</category>
     </item>
     <item>
@@ -102,60 +238,12 @@
       <category>physics</category>
     </item>
     <item>
-      <title>SAP Expands Finance Leadership Roles of Sebastian Behrendt and Alexandra Steiger</title>
-      <link>https://news.sap.com/2026/12/sap-expands-finance-leadership-roles-of-sebastian-behrendt-and-alexandra-steiger/</link>
-      <guid>https://news.sap.com/2026/12/sap-expands-finance-leadership-roles-of-sebastian-behrendt-and-alexandra-steiger/</guid>
-      <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
-      <description>WALLDORF — Changes within Global Finance and Administration will be effective February 2027.</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>Helping Build India’s Future with Inclusive Social Impact Investments</title>
-      <link>https://news.sap.com/2026/12/build-india-future-inclusive-social-impact-investments/</link>
-      <guid>https://news.sap.com/2026/12/build-india-future-inclusive-social-impact-investments/</guid>
-      <pubDate>Mon, 07 Dec 2026 05:15:00 +0000</pubDate>
-      <description>SAP’s Social Responsibility, Inclusion, &amp; Communities (SRI&amp;C) investments in India focus on technology, entrepreneurship, and skills…</description>
-      <category>consulting</category>
-    </item>
-    <item>
       <title>Harness Adapters for All, Now!</title>
       <link>https://huggingface.co/blog/harness-adapters-for-all</link>
       <guid>https://huggingface.co/blog/harness-adapters-for-all</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <description />
       <category>ai</category>
-    </item>
-    <item>
-      <title>Mastering the high-stakes art of pharma production ramp-ups</title>
-      <link>https://www.mckinsey.com/capabilities/operations/our-insights/mastering-the-high-stakes-art-of-pharma-production-ramp-ups</link>
-      <guid>https://www.mckinsey.com/capabilities/operations/our-insights/mastering-the-high-stakes-art-of-pharma-production-ramp-ups</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>As a historic wave of investment brings new manufacturing facilities online, pharma companies can maximize the value…</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>‘Guardrails before scale’ key to speed in agentic software development</title>
-      <link>https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/guardrails-before-scale-key-to-speed-in-agentic-software-development</link>
-      <guid>https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/guardrails-before-scale-key-to-speed-in-agentic-software-development</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Sonatype CEO Bhagwat Swaroop makes a case for redesigning software development around continuous verification, developer-native…</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>2026: The year in charts</title>
-      <link>https://www.mckinsey.com/featured-insights/year-in-review/year-in-charts</link>
-      <guid>https://www.mckinsey.com/featured-insights/year-in-review/year-in-charts</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Here’s a look back at some of our favorite data visualizations from the year.</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>How to succeed in a shifting cementitious, concrete, and aggregates market</title>
-      <link>https://www.mckinsey.com/industries/engineering-construction-and-building-materials/our-insights/how-to-succeed-in-a-shifting-cementitious-concrete-and-aggregates-market</link>
-      <guid>https://www.mckinsey.com/industries/engineering-construction-and-building-materials/our-insights/how-to-succeed-in-a-shifting-cementitious-concrete-and-aggregates-market</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>After years of growth, the cement, concrete, and aggregates industry faces a shift away…</description>
-      <category>consulting</category>
     </item>
     <item>
       <title>Carmen Guerra-Garcia: Exploring the physics of electrified gases</title>
@@ -190,84 +278,12 @@
       <category>ai</category>
     </item>
     <item>
-      <title>RK Rose+Krieger Breaks the Product Lifecycle Mold with SAP Cloud ERP</title>
-      <link>https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/</link>
-      <guid>https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/</guid>
-      <pubDate>Fri, 04 Dec 2026 12:15:00 +0000</pubDate>
-      <description>The German precision engineering specialist is working to connect engineering, production, and purchasing across…</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>Welcome Qwen 4: Cutting-edge intelligence on-device</title>
-      <link>https://huggingface.co/blog/qwen4</link>
-      <guid>https://huggingface.co/blog/qwen4</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description />
-      <category>ai</category>
-    </item>
-    <item>
-      <title>Sierra completes 3 months of work in 2 days with Codex</title>
-      <link>https://openai.com/business/customer-stories/sierra-internal-ai-codex</link>
-      <guid>https://openai.com/business/customer-stories/sierra-internal-ai-codex</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Sierra uses Codex to build and scale an internal AI platform that helps employees…</description>
-      <category>ai</category>
-    </item>
-    <item>
-      <title>Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</title>
-      <link>https://huggingface.co/blog/allenai/molmo3</link>
-      <guid>https://huggingface.co/blog/allenai/molmo3</guid>
-      <pubDate>Thu, 03 Dec 2026 15:55:32 +0000</pubDate>
-      <description />
-      <category>ai</category>
-    </item>
-    <item>
-      <title>Intuit and OpenAI build NightFalcon to secure complex workflows</title>
-      <link>https://openai.com/business/customer-stories/intuit</link>
-      <guid>https://openai.com/business/customer-stories/intuit</guid>
-      <pubDate>Thu, 03 Dec 2026 14:00:00 +0000</pubDate>
-      <description>NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.</description>
-      <category>ai</category>
-    </item>
-    <item>
-      <title>COP31: After Antalya, the Economy Leads</title>
-      <link>https://news.sap.com/2026/12/cop31-after-antalya-economy-leads/</link>
-      <guid>https://news.sap.com/2026/12/cop31-after-antalya-economy-leads/</guid>
-      <pubDate>Thu, 03 Dec 2026 12:15:00 +0000</pubDate>
-      <description>Clean energy is advancing for resilience, competitiveness, and security—with or without a political deal.</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>How we measure alignment</title>
-      <link>https://openai.com/index/how-we-measure-alignment</link>
-      <guid>https://openai.com/index/how-we-measure-alignment</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
-      <description>We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal…</description>
-      <category>ai</category>
-    </item>
-    <item>
       <title>Modeling Radiation Damage in Nuclear Fusion Reactors</title>
       <link>http://link.aps.org/doi/10.1103/Physics.19.s155</link>
       <guid>http://link.aps.org/doi/10.1103/Physics.19.s155</guid>
       <pubDate>Thu, 03 Dec 2026 10:00:00 +0000</pubDate>
       <description>Author(s): Michael Schirber Researchers have created a fusion-reactor model that helps to identify the effects of neutron irradiation…</description>
       <category>physics</category>
-    </item>
-    <item>
-      <title>VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs</title>
-      <link>https://huggingface.co/blog/qvac/visionpsy2-blog</link>
-      <guid>https://huggingface.co/blog/qvac/visionpsy2-blog</guid>
-      <pubDate>Thu, 03 Dec 2026 05:01:31 +0000</pubDate>
-      <description />
-      <category>ai</category>
-    </item>
-    <item>
-      <title>EVA-Bench Goes Multilingual: What English Scores Don't Tell You</title>
-      <link>https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual</link>
-      <guid>https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual</guid>
-      <pubDate>Wed, 02 Dec 2026 15:06:47 +0000</pubDate>
-      <description />
-      <category>ai</category>
     </item>
     <item>
       <title>Keeping Time with Correlated Quantum Ticks</title>
@@ -430,28 +446,12 @@
       <category>consulting</category>
     </item>
     <item>
-      <title>Pinning down the structure of quark-gluon plasma, the universe’s first fluid</title>
-      <link>https://news.mit.edu/2026/pinning-down-quark-gluon-plasma-structure-1105</link>
-      <guid>https://news.mit.edu/2026/pinning-down-quark-gluon-plasma-structure-1105</guid>
-      <pubDate>Thu, 05 Nov 2026 16:20:00 +0000</pubDate>
-      <description>A new method picks up where Einstein left off, to predict how particles move…</description>
-      <category>physics</category>
-    </item>
-    <item>
       <title>When Cultures Collide in Crisis</title>
       <link>https://sloanreview.mit.edu/article/when-cultures-collide-in-crisis/</link>
       <guid>https://sloanreview.mit.edu/article/when-cultures-collide-in-crisis/</guid>
       <pubDate>Wed, 04 Nov 2026 12:00:49 +0000</pubDate>
       <description>Sergio Ingravalle/Ikon Images High-stakes disruptions test businesses’ cultural agility as well as their operational resilience. As supply chains stretch across…</description>
       <category>consulting</category>
-    </item>
-    <item>
-      <title>Watch the universe emerge from the dark ages, with Lumina</title>
-      <link>https://news.mit.edu/2026/watch-universe-emerge-from-dark-ages-with-lumina-1026</link>
-      <guid>https://news.mit.edu/2026/watch-universe-emerge-from-dark-ages-with-lumina-1026</guid>
-      <pubDate>Mon, 26 Oct 2026 04:00:00 +0000</pubDate>
-      <description>The new simulation tracks dark matter, galaxies, stars, and cosmic structures over the universe’s first…</description>
-      <category>physics</category>
     </item>
   </channel>
 </rss>
