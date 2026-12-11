@@ -4,7 +4,95 @@
     <title>The Observatory</title>
     <link>https://sahirvhora.github.io/observatory/</link>
     <description>AI, physics and consulting. A small daily reading ritual.</description>
-    <lastBuildDate>Thu, 10 Dec 2026 22:54:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 23:37:53 +0000</lastBuildDate>
+    <item>
+      <title>Introducing GPT‑6.3 Astra</title>
+      <link>https://openai.com/index/introducing-gpt-6-3-astra</link>
+      <guid>https://openai.com/index/introducing-gpt-6-3-astra</guid>
+      <pubDate>Fri, 11 Dec 2026 19:00:00 +0000</pubDate>
+      <description>We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.</description>
+      <category>ai</category>
+    </item>
+    <item>
+      <title>From Earth, a new view of the universe</title>
+      <link>https://news.mit.edu/2026/from-earth-new-view-of-universe-1211</link>
+      <guid>https://news.mit.edu/2026/from-earth-new-view-of-universe-1211</guid>
+      <pubDate>Fri, 11 Dec 2026 18:55:00 +0000</pubDate>
+      <description>With National Science Foundation support, MIT researchers are adapting fusion experiments to investigate stellar reactions and improve…</description>
+      <category>physics</category>
+    </item>
+    <item>
+      <title>SAP CX Wins TrustRadius Buyer’s Choice 2027: Unveiling the SAP Autonomous Enterprise</title>
+      <link>https://news.sap.com/2026/12/sap-cx-wins-trustradius-buyers-choice-2027-unveiling-the-sap-autonomous-enterprise/</link>
+      <guid>https://news.sap.com/2026/12/sap-cx-wins-trustradius-buyers-choice-2027-unveiling-the-sap-autonomous-enterprise/</guid>
+      <pubDate>Fri, 11 Dec 2026 11:15:00 +0000</pubDate>
+      <description>The award is earned through authentic, verified customer feedback.</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>How Mozilla used GPT-6 Cyber to find 146 Firefox bugs</title>
+      <link>https://openai.com/business/customer-stories/mozilla-firefox-security</link>
+      <guid>https://openai.com/business/customer-stories/mozilla-firefox-security</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber.…</description>
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?</title>
+      <link>https://huggingface.co/blog/training-swarms-part-2</link>
+      <guid>https://huggingface.co/blog/training-swarms-part-2</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets</title>
+      <link>https://huggingface.co/blog/hf-s3ream</link>
+      <guid>https://huggingface.co/blog/hf-s3ream</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>The more AI can do, the more purpose matters</title>
+      <link>https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-more-ai-can-do-the-more-purpose-matters</link>
+      <guid>https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-more-ai-can-do-the-more-purpose-matters</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>AI expands possibilities, but people determine which ones are worth pursuing. As human work becomes more…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>AI’s next power play: Perspectives on the future of AI infrastructure</title>
+      <link>https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/ais-next-power-play-perspectives-on-the-future-of-ai-infrastructure</link>
+      <guid>https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/ais-next-power-play-perspectives-on-the-future-of-ai-infrastructure</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Data centers in space, advanced cooling, nuclear energy: New technologies and innovations could dramatically…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>Scaling agentic AI across the healthcare revenue cycle</title>
+      <link>https://www.mckinsey.com/industries/healthcare/our-insights/scaling-agentic-ai-across-the-healthcare-revenue-cycle</link>
+      <guid>https://www.mckinsey.com/industries/healthcare/our-insights/scaling-agentic-ai-across-the-healthcare-revenue-cycle</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Most health systems now use AI in the revenue cycle, but few have seen tangible results. Success…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>Supply chain resilience in a semiconductor-powered world</title>
+      <link>https://www.mckinsey.com/industries/semiconductors/our-insights/supply-chain-resilience-in-a-semiconductor-powered-world</link>
+      <guid>https://www.mckinsey.com/industries/semiconductors/our-insights/supply-chain-resilience-in-a-semiconductor-powered-world</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Amid rising risks of obsolescence and geopolitical disruptions, manufacturers that treat chip choices as strategic decisions and establish…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>How AI Labs at Salesforce is putting AI to work across the enterprise</title>
+      <link>https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/how-ai-labs-at-salesforce-is-putting-ai-to-work-across-the-enterprise</link>
+      <guid>https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/how-ai-labs-at-salesforce-is-putting-ai-to-work-across-the-enterprise</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Kaylin Voss, chief revenue officer of Salesforce’s AI Labs, explains how the…</description>
+      <category>consulting</category>
+    </item>
     <item>
       <title>The Open Data Behind Nemotron Models</title>
       <link>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</link>
@@ -118,22 +206,6 @@
       <category>ai</category>
     </item>
     <item>
-      <title>Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations</title>
-      <link>https://huggingface.co/blog/evaleval-eu-ai-office</link>
-      <guid>https://huggingface.co/blog/evaleval-eu-ai-office</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description />
-      <category>ai</category>
-    </item>
-    <item>
-      <title>The future of marketing: Unlocking enterprise growth with AI</title>
-      <link>https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-marketing-unlocking-enterprise-growth-with-ai</link>
-      <guid>https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-marketing-unlocking-enterprise-growth-with-ai</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>CEOs expect measurable growth from marketing. CMOs can reinvent marketing using agentic AI as a true…</description>
-      <category>consulting</category>
-    </item>
-    <item>
       <title>Business value and disruption from AI</title>
       <link>https://www.mckinsey.com/mgi/our-research/business-value-and-disruption-from-ai</link>
       <guid>https://www.mckinsey.com/mgi/our-research/business-value-and-disruption-from-ai</guid>
@@ -142,19 +214,11 @@
       <category>consulting</category>
     </item>
     <item>
-      <title>Why OpenAI’s chief economist is bullish on humans</title>
-      <link>https://www.mckinsey.com/capabilities/quantumblack/our-insights/why-openais-chief-economist-is-bullish-on-humans</link>
-      <guid>https://www.mckinsey.com/capabilities/quantumblack/our-insights/why-openais-chief-economist-is-bullish-on-humans</guid>
+      <title>The future of marketing: Unlocking enterprise growth with AI</title>
+      <link>https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-marketing-unlocking-enterprise-growth-with-ai</link>
+      <guid>https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-marketing-unlocking-enterprise-growth-with-ai</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Ronnie Chatterji explains why some AI projects succeed and others fail—and why human judgment is vital to…</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>Muffet McGraw on winning: Let the team own the goal</title>
-      <link>https://www.mckinsey.com/featured-insights/muffet-mcgraw-on-winning-let-the-team-own-the-goal</link>
-      <guid>https://www.mckinsey.com/featured-insights/muffet-mcgraw-on-winning-let-the-team-own-the-goal</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The Hall of Fame basketball coach on why winning is about the process, learning from…</description>
+      <description>CEOs expect measurable growth from marketing. CMOs can reinvent marketing using agentic AI as a true…</description>
       <category>consulting</category>
     </item>
     <item>
@@ -166,27 +230,11 @@
       <category>consulting</category>
     </item>
     <item>
-      <title>What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)</title>
-      <link>https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</link>
-      <guid>https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</guid>
-      <pubDate>Wed, 09 Dec 2026 19:14:53 +0000</pubDate>
-      <description />
-      <category>ai</category>
-    </item>
-    <item>
       <title>OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm</title>
       <link>https://openai.com/index/violence-interventions-in-chatgpt</link>
       <guid>https://openai.com/index/violence-interventions-in-chatgpt</guid>
       <pubDate>Wed, 09 Dec 2026 18:00:00 +0000</pubDate>
       <description>Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings…</description>
-      <category>ai</category>
-    </item>
-    <item>
-      <title>How Mazda and OpenAI are rethinking automotive design with Astra</title>
-      <link>https://openai.com/index/mazda-openai-automotive-design-astra</link>
-      <guid>https://openai.com/index/mazda-openai-automotive-design-astra</guid>
-      <pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
-      <description>Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components,…</description>
       <category>ai</category>
     </item>
     <item>
@@ -214,14 +262,6 @@
       <category>physics</category>
     </item>
     <item>
-      <title>How much water and electricity does AI use?</title>
-      <link>https://openai.com/index/how-much-water-and-electricity-does-ai-use</link>
-      <guid>https://openai.com/index/how-much-water-and-electricity-does-ai-use</guid>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
-      <description>New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the…</description>
-      <category>ai</category>
-    </item>
-    <item>
       <title>Techem Leverages SAP to Build Next-Generation AI-Powered Building Energy Intelligence Solutions</title>
       <link>https://news.sap.com/2026/12/techem-sap-next-generation-ai-powered-building-energy-intelligence-solutions/</link>
       <guid>https://news.sap.com/2026/12/techem-sap-next-generation-ai-powered-building-energy-intelligence-solutions/</guid>
@@ -235,30 +275,6 @@
       <guid>https://news.sap.com/2026/12/whats-new-in-sap-services-and-support-ai/</guid>
       <pubDate>Wed, 09 Dec 2026 07:00:00 +0000</pubDate>
       <description>The Autonomous Enterprise creates new opportunities across SAP solutions.…</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>Why fair financing matters for economic mobility</title>
-      <link>https://www.mckinsey.com/institute-for-economic-mobility/overview/why-fair-financing-matters-for-economic-mobility</link>
-      <guid>https://www.mckinsey.com/institute-for-economic-mobility/overview/why-fair-financing-matters-for-economic-mobility</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Author Antony Bugg-Levine explains how expanding access to fair financing can help Americans turn hard work and opportunity…</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>The next phase of AI infrastructure</title>
-      <link>https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/the-next-phase-of-ai-infrastructure</link>
-      <guid>https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/the-next-phase-of-ai-infrastructure</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Vertiv CEO Giordano Albertazzi on why integration, efficiency, scale, and speed will define the decade ahead for data centers.</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>Don’t sell to yesterday’s tourist: Ten new shifts in Chinese travel</title>
-      <link>https://www.mckinsey.com/industries/travel/our-insights/dont-sell-to-yesterdays-tourist-ten-new-shifts-in-chinese-travel</link>
-      <guid>https://www.mckinsey.com/industries/travel/our-insights/dont-sell-to-yesterdays-tourist-ten-new-shifts-in-chinese-travel</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Evolving spending choices, booking habits, and AI usage are defining the next wave of…</description>
       <category>consulting</category>
     </item>
     <item>
@@ -278,22 +294,6 @@
       <category>ai</category>
     </item>
     <item>
-      <title>SAP Is Part of the First United Nations Youth Townhall to Prepare the Next Generation for an AI-Shaped Future</title>
-      <link>https://news.sap.com/2026/12/first-un-youth-townhall-prepare-next-generation-ai-shaped-future/</link>
-      <guid>https://news.sap.com/2026/12/first-un-youth-townhall-prepare-next-generation-ai-shaped-future/</guid>
-      <pubDate>Tue, 08 Dec 2026 11:15:00 +0000</pubDate>
-      <description>The UN Youth Office is hosting…</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>Physicists “squeeze” the largest object yet, approaching a quantum state</title>
-      <link>https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207</link>
-      <guid>https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207</guid>
-      <pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
-      <description>Their new technique could help scientists explore gravity’s effects at the quantum scale.</description>
-      <category>physics</category>
-    </item>
-    <item>
       <title>Magnetars in Milliseconds</title>
       <link>http://link.aps.org/doi/10.1103/Physics.19.167</link>
       <guid>http://link.aps.org/doi/10.1103/Physics.19.167</guid>
@@ -307,6 +307,14 @@
       <guid>http://link.aps.org/doi/10.1103/Physics.19.169</guid>
       <pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
       <description>Jorge Cham, creator of PHD Comics, illustrates how the quantum weirdness of the microscopic world can sneak…</description>
+      <category>physics</category>
+    </item>
+    <item>
+      <title>Physicists “squeeze” the largest object yet, approaching a quantum state</title>
+      <link>https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207</link>
+      <guid>https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207</guid>
+      <pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
+      <description>Their new technique could help scientists explore gravity’s effects at the quantum scale.</description>
       <category>physics</category>
     </item>
     <item>
@@ -428,14 +436,6 @@
       <pubDate>Thu, 12 Nov 2026 12:00:12 +0000</pubDate>
       <description>Aron Vellekoop León/Ikon Images Transparency can be a powerful lever, yet it is also combustible. When businesses raise visibility faster…</description>
       <category>consulting</category>
-    </item>
-    <item>
-      <title>Professor Emeritus Jeffrey Goldstone, highly influential theoretical physicist, dies at 93</title>
-      <link>https://news.mit.edu/2026/physicist-jeffrey-goldstone-dies-1110</link>
-      <guid>https://news.mit.edu/2026/physicist-jeffrey-goldstone-dies-1110</guid>
-      <pubDate>Tue, 10 Nov 2026 16:10:00 +0000</pubDate>
-      <description>An MIT faculty member for nearly half a century, Goldstone was a “theoretical physicist…</description>
-      <category>physics</category>
     </item>
     <item>
       <title>Do More With Sustainability Data</title>
