@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T22:18:07.100923+00:00",
+  "updatedAt": "2026-12-13T21:45:02.112015+00:00",
   "sources": [
     {
       "name": "APS Physics",
@@ -95,17 +95,6 @@
       "firstSeen": "2026-12-11T23:37:53.274974+00:00"
     },
     {
-      "id": "e81222d1930030d5",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-11T00:00:00+00:00",
-      "excerpt": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber.…",
-      "firstSeen": "2026-12-11T23:37:53.274974+00:00"
-    },
-    {
       "id": "3b891474f1ec041d",
       "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
       "url": "https://huggingface.co/blog/training-swarms-part-2",
@@ -125,6 +114,17 @@
       "evidence": "Community / technical",
       "published": "2026-12-11T00:00:00+00:00",
       "excerpt": "",
+      "firstSeen": "2026-12-11T23:37:53.274974+00:00"
+    },
+    {
+      "id": "e81222d1930030d5",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-11T00:00:00+00:00",
+      "excerpt": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber.…",
       "firstSeen": "2026-12-11T23:37:53.274974+00:00"
     },
     {
@@ -461,6 +461,17 @@
       "retained": true
     },
     {
+      "id": "b9a2bc0e5e87ae14",
+      "title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
+      "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
+      "category": "physics",
+      "source": "MIT Physics",
+      "evidence": "University reporting",
+      "published": "2026-12-07T10:00:00+00:00",
+      "excerpt": "Their new technique could help scientists explore gravity’s effects at the quantum scale.",
+      "firstSeen": "2026-12-07T19:44:28.205639+00:00"
+    },
+    {
       "id": "6e193feae228d37e",
       "title": "Magnetars in Milliseconds",
       "url": "http://link.aps.org/doi/10.1103/Physics.19.167",
@@ -481,17 +492,6 @@
       "published": "2026-12-07T10:00:00+00:00",
       "excerpt": "Jorge Cham, creator of PHD Comics, illustrates how the quantum weirdness of the microscopic world can sneak…",
       "firstSeen": "2026-12-08T18:36:32.447345+00:00"
-    },
-    {
-      "id": "b9a2bc0e5e87ae14",
-      "title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
-      "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
-      "category": "physics",
-      "source": "MIT Physics",
-      "evidence": "University reporting",
-      "published": "2026-12-07T10:00:00+00:00",
-      "excerpt": "Their new technique could help scientists explore gravity’s effects at the quantum scale.",
-      "firstSeen": "2026-12-07T19:44:28.205639+00:00"
     },
     {
       "id": "61d9ed248f2d8c4a",

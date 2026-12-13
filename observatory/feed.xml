@@ -4,7 +4,7 @@
     <title>The Observatory</title>
     <link>https://sahirvhora.github.io/observatory/</link>
     <description>AI, physics and consulting. A small daily reading ritual.</description>
-    <lastBuildDate>Sat, 12 Dec 2026 22:18:07 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 21:45:02 +0000</lastBuildDate>
     <item>
       <title>Introducing GPT‑6.3 Astra</title>
       <link>https://openai.com/index/introducing-gpt-6-3-astra</link>
@@ -30,14 +30,6 @@
       <category>consulting</category>
     </item>
     <item>
-      <title>How Mozilla used GPT-6 Cyber to find 146 Firefox bugs</title>
-      <link>https://openai.com/business/customer-stories/mozilla-firefox-security</link>
-      <guid>https://openai.com/business/customer-stories/mozilla-firefox-security</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber.…</description>
-      <category>ai</category>
-    </item>
-    <item>
       <title>Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?</title>
       <link>https://huggingface.co/blog/training-swarms-part-2</link>
       <guid>https://huggingface.co/blog/training-swarms-part-2</guid>
@@ -51,6 +43,14 @@
       <guid>https://huggingface.co/blog/hf-s3ream</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>How Mozilla used GPT-6 Cyber to find 146 Firefox bugs</title>
+      <link>https://openai.com/business/customer-stories/mozilla-firefox-security</link>
+      <guid>https://openai.com/business/customer-stories/mozilla-firefox-security</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber.…</description>
       <category>ai</category>
     </item>
     <item>
@@ -294,6 +294,14 @@
       <category>ai</category>
     </item>
     <item>
+      <title>Physicists “squeeze” the largest object yet, approaching a quantum state</title>
+      <link>https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207</link>
+      <guid>https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207</guid>
+      <pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
+      <description>Their new technique could help scientists explore gravity’s effects at the quantum scale.</description>
+      <category>physics</category>
+    </item>
+    <item>
       <title>Magnetars in Milliseconds</title>
       <link>http://link.aps.org/doi/10.1103/Physics.19.167</link>
       <guid>http://link.aps.org/doi/10.1103/Physics.19.167</guid>
@@ -307,14 +315,6 @@
       <guid>http://link.aps.org/doi/10.1103/Physics.19.169</guid>
       <pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
       <description>Jorge Cham, creator of PHD Comics, illustrates how the quantum weirdness of the microscopic world can sneak…</description>
-      <category>physics</category>
-    </item>
-    <item>
-      <title>Physicists “squeeze” the largest object yet, approaching a quantum state</title>
-      <link>https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207</link>
-      <guid>https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207</guid>
-      <pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
-      <description>Their new technique could help scientists explore gravity’s effects at the quantum scale.</description>
       <category>physics</category>
     </item>
     <item>
