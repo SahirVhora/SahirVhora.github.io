@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T21:45:02.112015+00:00",
+  "updatedAt": "2026-12-15T01:55:50.674105+00:00",
   "sources": [
     {
       "name": "APS Physics",
@@ -13,9 +13,8 @@
       "name": "Google DeepMind",
       "category": "ai",
       "url": "https://deepmind.google/blog/rss.xml",
-      "ok": false,
-      "count": 7,
-      "error": "ParseError"
+      "ok": true,
+      "count": 7
     },
     {
       "name": "Hugging Face",
@@ -62,15 +61,180 @@
   ],
   "stories": [
     {
-      "id": "c530ccf1893932c2",
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "id": "2ead041e8ed15e54",
+      "title": "AI in the Australian for-purpose sector: How to pilot safely",
+      "url": "https://www.mckinsey.com/au/our-insights/ai-in-the-australian-for-purpose-sector-how-to-pilot-safely",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-15T00:00:00+00:00",
+      "excerpt": "Choose a meaningful workflow—not another AI tool—to test value, manage risk, and build confidence across…",
+      "firstSeen": "2026-12-15T01:55:50.674105+00:00"
+    },
+    {
+      "id": "227cc7531f91ba32",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-12-14T21:49:44+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-15T01:55:50.674105+00:00"
+    },
+    {
+      "id": "974ad9b2839a5e5f",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
       "category": "ai",
       "source": "OpenAI",
       "evidence": "Company announcement",
-      "published": "2026-12-11T19:00:00+00:00",
-      "excerpt": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "firstSeen": "2026-12-11T23:37:53.274974+00:00"
+      "published": "2026-12-14T20:00:00+00:00",
+      "excerpt": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up…",
+      "firstSeen": "2026-12-15T01:55:50.674105+00:00"
+    },
+    {
+      "id": "db0dc8bb8f489155",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-14T18:00:00+00:00",
+      "excerpt": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "firstSeen": "2026-12-15T01:55:50.674105+00:00"
+    },
+    {
+      "id": "07658956d3a44794",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-14T18:00:00+00:00",
+      "excerpt": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside…",
+      "firstSeen": "2026-12-15T01:55:50.674105+00:00"
+    },
+    {
+      "id": "062ab09e0119b326",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-14T12:00:00+00:00",
+      "excerpt": "OpenAI outlines how it plans to keep AI research under human direction and why it will not…",
+      "firstSeen": "2026-12-15T01:55:50.674105+00:00"
+    },
+    {
+      "id": "6786d1ed96559f91",
+      "title": "CEEC Moves to SAP Cloud ERP and Becomes Brazil’s First SAP GROW Fast Customer",
+      "url": "https://news.sap.com/2026/12/ceec-moves-to-sap-cloud-erp-sap-grow-fast/",
+      "category": "consulting",
+      "source": "SAP News",
+      "evidence": "Company announcement",
+      "published": "2026-12-14T11:15:00+00:00",
+      "excerpt": "CEEC joined forces with SAP AppHaus Network partner Exed Consulting for…",
+      "firstSeen": "2026-12-15T01:55:50.674105+00:00"
+    },
+    {
+      "id": "cb814cf41d29dd35",
+      "title": "The Dawn of Nuclear Timekeeping",
+      "url": "http://link.aps.org/doi/10.1103/Physics.19.172",
+      "category": "physics",
+      "source": "APS Physics",
+      "evidence": "Research commentary",
+      "published": "2026-12-14T10:00:00+00:00",
+      "excerpt": "Author(s): Sandro Kraemer This year, three teams have demonstrated the first working nuclear clocks, establishing a new platform for precision…",
+      "firstSeen": "2026-12-15T01:55:50.674105+00:00"
+    },
+    {
+      "id": "be7dd943d5814661",
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-14T00:00:00+00:00",
+      "excerpt": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never…",
+      "firstSeen": "2026-12-15T01:55:50.674105+00:00"
+    },
+    {
+      "id": "5410625b4f9dcddc",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-14T00:00:00+00:00",
+      "excerpt": "From her first pull request to an animation that customers love, Isabella Wang uses Codex…",
+      "firstSeen": "2026-12-15T01:55:50.674105+00:00"
+    },
+    {
+      "id": "cf43bdf1328935a6",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-14T00:00:00+00:00",
+      "excerpt": "Ollive AI is building an insurance layer for AI liability using the Decisions…",
+      "firstSeen": "2026-12-15T01:55:50.674105+00:00"
+    },
+    {
+      "id": "64264c73fba1c0aa",
+      "title": "State of Customer Care 2027: Leaders pull ahead in race to agentic value",
+      "url": "https://www.mckinsey.com/capabilities/operations/our-insights/state-of-customer-care-2027-leaders-pull-ahead-in-race-to-agentic-value",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-14T00:00:00+00:00",
+      "excerpt": "McKinsey’s sixth State of Customer Care survey finds frontrunner companies are turning…",
+      "firstSeen": "2026-12-15T01:55:50.674105+00:00"
+    },
+    {
+      "id": "39e0d30870483d5a",
+      "title": "A new way to forecast and shape the future",
+      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/a-new-way-to-forecast-and-shape-the-future",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-14T00:00:00+00:00",
+      "excerpt": "Grounding forecasts in business decisions and using AI to reveal underlying assumptions can improve outcomes.",
+      "firstSeen": "2026-12-15T01:55:50.674105+00:00"
+    },
+    {
+      "id": "9fd6ff55b0b49378",
+      "title": "How Visma is building a software business for the AI era",
+      "url": "https://www.mckinsey.com/capabilities/m-and-a/our-insights/how-visma-is-building-a-software-business-for-the-ai-era",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-14T00:00:00+00:00",
+      "excerpt": "What does it take to scale a software business in the AI age? Visma’s…",
+      "firstSeen": "2026-12-15T01:55:50.674105+00:00"
+    },
+    {
+      "id": "493aee4e882c08c5",
+      "title": "High five: Scrolling through 2026",
+      "url": "https://www.mckinsey.com/quarterly/the-five-fifty/five-fifty-high-five-scrolling-through-2026",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-14T00:00:00+00:00",
+      "excerpt": "What captured our readers’ attention this year? From rising AI costs to the power of brain capital to quantum computing’s…",
+      "firstSeen": "2026-12-15T01:55:50.674105+00:00"
+    },
+    {
+      "id": "7a20a67ddcdb78bf",
+      "title": "Brian G. Donley, MD, on inspiring purpose and embracing innovation",
+      "url": "https://www.mckinsey.com/industries/healthcare/our-insights/brian-g-donley-md-on-inspiring-purpose-and-embracing-innovation",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-14T00:00:00+00:00",
+      "excerpt": "Brian G. Donley, MD, president and CEO of NewYork-Presbyterian, discusses how building a culture of…",
+      "firstSeen": "2026-12-15T01:55:50.674105+00:00"
     },
     {
       "id": "26f8c6c2e68f7f37",
@@ -82,6 +246,17 @@
       "published": "2026-12-11T18:55:00+00:00",
       "excerpt": "With National Science Foundation support, MIT researchers are adapting fusion experiments to investigate stellar reactions and improve…",
       "firstSeen": "2026-12-11T23:37:53.274974+00:00"
+    },
+    {
+      "id": "34c9d7b5e73b0d86",
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "category": "ai",
+      "source": "Google DeepMind",
+      "evidence": "Company research",
+      "published": "2026-12-11T14:59:34+00:00",
+      "excerpt": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "firstSeen": "2026-12-15T01:55:50.674105+00:00"
     },
     {
       "id": "29010a2ff61a4ede",
@@ -117,17 +292,6 @@
       "firstSeen": "2026-12-11T23:37:53.274974+00:00"
     },
     {
-      "id": "e81222d1930030d5",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-11T00:00:00+00:00",
-      "excerpt": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber.…",
-      "firstSeen": "2026-12-11T23:37:53.274974+00:00"
-    },
-    {
       "id": "a7d8fa5a715c0bbc",
       "title": "The more AI can do, the more purpose matters",
       "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-more-ai-can-do-the-more-purpose-matters",
@@ -136,50 +300,6 @@
       "evidence": "Consulting perspective",
       "published": "2026-12-11T00:00:00+00:00",
       "excerpt": "AI expands possibilities, but people determine which ones are worth pursuing. As human work becomes more…",
-      "firstSeen": "2026-12-11T23:37:53.274974+00:00"
-    },
-    {
-      "id": "aacaf666f52db298",
-      "title": "AI’s next power play: Perspectives on the future of AI infrastructure",
-      "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/ais-next-power-play-perspectives-on-the-future-of-ai-infrastructure",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-11T00:00:00+00:00",
-      "excerpt": "Data centers in space, advanced cooling, nuclear energy: New technologies and innovations could dramatically…",
-      "firstSeen": "2026-12-11T23:37:53.274974+00:00"
-    },
-    {
-      "id": "06a3e74c9c12354a",
-      "title": "Scaling agentic AI across the healthcare revenue cycle",
-      "url": "https://www.mckinsey.com/industries/healthcare/our-insights/scaling-agentic-ai-across-the-healthcare-revenue-cycle",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-11T00:00:00+00:00",
-      "excerpt": "Most health systems now use AI in the revenue cycle, but few have seen tangible results. Success…",
-      "firstSeen": "2026-12-11T23:37:53.274974+00:00"
-    },
-    {
-      "id": "ff80294b17a2f9f3",
-      "title": "Supply chain resilience in a semiconductor-powered world",
-      "url": "https://www.mckinsey.com/industries/semiconductors/our-insights/supply-chain-resilience-in-a-semiconductor-powered-world",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-11T00:00:00+00:00",
-      "excerpt": "Amid rising risks of obsolescence and geopolitical disruptions, manufacturers that treat chip choices as strategic decisions and establish…",
-      "firstSeen": "2026-12-11T23:37:53.274974+00:00"
-    },
-    {
-      "id": "d27922c61bc38013",
-      "title": "How AI Labs at Salesforce is putting AI to work across the enterprise",
-      "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/how-ai-labs-at-salesforce-is-putting-ai-to-work-across-the-enterprise",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-11T00:00:00+00:00",
-      "excerpt": "Kaylin Voss, chief revenue officer of Salesforce’s AI Labs, explains how the…",
       "firstSeen": "2026-12-11T23:37:53.274974+00:00"
     },
     {
@@ -202,8 +322,7 @@
       "evidence": "Company research",
       "published": "2026-12-10T17:06:40+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-10T22:54:08.908769+00:00",
-      "retained": true
+      "firstSeen": "2026-12-10T22:54:08.908769+00:00"
     },
     {
       "id": "33270ab39ee3c0db",
@@ -217,28 +336,6 @@
       "firstSeen": "2026-12-10T22:54:08.908769+00:00"
     },
     {
-      "id": "41662e5aecd5b067",
-      "title": "Investing in San Francisco",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-10T15:00:00+00:00",
-      "excerpt": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing…",
-      "firstSeen": "2026-12-10T22:54:08.908769+00:00"
-    },
-    {
-      "id": "cf030aa2cfc26279",
-      "title": "Honoring human rights defenders",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-10T14:00:00+00:00",
-      "excerpt": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage…",
-      "firstSeen": "2026-12-10T22:54:08.908769+00:00"
-    },
-    {
       "id": "454c1a6080b4d980",
       "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
       "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
@@ -247,18 +344,6 @@
       "evidence": "Company research",
       "published": "2026-12-10T13:59:25+00:00",
       "excerpt": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "firstSeen": "2026-12-10T22:54:08.908769+00:00",
-      "retained": true
-    },
-    {
-      "id": "262bf506e3e1dae9",
-      "title": "Additional privacy information for Australian users",
-      "url": "https://openai.com/policies/au-privacy-information",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-10T12:00:00+00:00",
-      "excerpt": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
       "firstSeen": "2026-12-10T22:54:08.908769+00:00"
     },
     {
@@ -306,17 +391,6 @@
       "firstSeen": "2026-12-10T22:54:08.908769+00:00"
     },
     {
-      "id": "4009cd96dd729370",
-      "title": "Reconstructing molecular structures with AI",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-10T08:00:00+00:00",
-      "excerpt": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some…",
-      "firstSeen": "2026-12-10T22:54:08.908769+00:00"
-    },
-    {
       "id": "cfa192dac0f252fe",
       "title": "Phonon TTS now speaks 15 languages",
       "url": "https://huggingface.co/blog/phonon-15-languages",
@@ -328,39 +402,6 @@
       "firstSeen": "2026-12-10T22:54:08.908769+00:00"
     },
     {
-      "id": "e139230d88f71be2",
-      "title": "Accelerating Color’s beta development with open models",
-      "url": "https://huggingface.co/blog/color-speech",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-12-10T00:00:00+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-12-10T22:54:08.908769+00:00"
-    },
-    {
-      "id": "8e60e8639eebd28f",
-      "title": "Business value and disruption from AI",
-      "url": "https://www.mckinsey.com/mgi/our-research/business-value-and-disruption-from-ai",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-10T00:00:00+00:00",
-      "excerpt": "AI will expand value while disrupting who holds it. With up to $12 trillion at stake by 2035, businesses…",
-      "firstSeen": "2026-12-10T22:54:08.908769+00:00"
-    },
-    {
-      "id": "231d236d66e2fe0d",
-      "title": "The future of marketing: Unlocking enterprise growth with AI",
-      "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-marketing-unlocking-enterprise-growth-with-ai",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-10T00:00:00+00:00",
-      "excerpt": "CEOs expect measurable growth from marketing. CMOs can reinvent marketing using agentic AI as a true…",
-      "firstSeen": "2026-12-10T22:54:08.908769+00:00"
-    },
-    {
       "id": "783e3cd05a882b46",
       "title": "Angelini Technologies – Fameccanica Selects RISE with SAP to Drive Future Growth",
       "url": "https://news.sap.com/2026/12/angelini-technologies-fameccanica-selects-rise-with-sap-drive-future-growth/",
@@ -369,17 +410,6 @@
       "evidence": "Company announcement",
       "published": "2026-12-09T21:05:00+00:00",
       "excerpt": "WALLDORF — The company now has a scalable, data-driven system.",
-      "firstSeen": "2026-12-09T21:10:11.965246+00:00"
-    },
-    {
-      "id": "9aaa3714ce73d712",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-09T18:00:00+00:00",
-      "excerpt": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings…",
       "firstSeen": "2026-12-09T21:10:11.965246+00:00"
     },
     {
@@ -427,17 +457,6 @@
       "firstSeen": "2026-12-09T21:10:11.965246+00:00"
     },
     {
-      "id": "49ff7b0793d338f0",
-      "title": "Innovation Creates the Opportunity and Adoption Creates the Value: What’s New in SAP Services and Support",
-      "url": "https://news.sap.com/2026/12/whats-new-in-sap-services-and-support-ai/",
-      "category": "consulting",
-      "source": "SAP News",
-      "evidence": "Company announcement",
-      "published": "2026-12-09T07:00:00+00:00",
-      "excerpt": "The Autonomous Enterprise creates new opportunities across SAP solutions.…",
-      "firstSeen": "2026-12-09T21:10:11.965246+00:00"
-    },
-    {
       "id": "c2958e2e2ca572e7",
       "title": "MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics",
       "url": "https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208",
@@ -457,8 +476,7 @@
       "evidence": "Company research",
       "published": "2026-12-08T14:20:38+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-10T22:54:08.908769+00:00",
-      "retained": true
+      "firstSeen": "2026-12-10T22:54:08.908769+00:00"
     },
     {
       "id": "b9a2bc0e5e87ae14",
@@ -535,8 +553,7 @@
       "evidence": "Company research",
       "published": "2026-12-01T17:01:46+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-02T02:44:52.185700+00:00",
-      "retained": true
+      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
     },
     {
       "id": "8865f1872d6a4d13",
@@ -547,19 +564,7 @@
       "evidence": "Company research",
       "published": "2026-12-01T16:58:29+00:00",
       "excerpt": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "firstSeen": "2026-12-02T02:44:52.185700+00:00",
-      "retained": true
-    },
-    {
-      "id": "f2b3efc43e719a95",
-      "title": "Creating Nature’s Magnetic Explosions in the Lab",
-      "url": "http://link.aps.org/doi/10.1103/Physics.19.158",
-      "category": "physics",
-      "source": "APS Physics",
-      "evidence": "Research commentary",
-      "published": "2026-11-25T10:00:00+00:00",
-      "excerpt": "Author(s): Haihong Che A new experiment decodes the small-scale physical processes responsible for large-scale, cosmic manifestations of magnetic…",
-      "firstSeen": "2026-11-26T16:58:24.257507+00:00"
+      "firstSeen": "2026-12-02T02:44:52.185700+00:00"
     },
     {
       "id": "10ef75306f1db512",
@@ -570,8 +575,7 @@
       "evidence": "Company research",
       "published": "2026-11-24T13:07:53+00:00",
       "excerpt": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass…",
-      "firstSeen": "2026-11-26T16:58:24.257507+00:00",
-      "retained": true
+      "firstSeen": "2026-11-26T16:58:24.257507+00:00"
     },
     {
       "id": "26d1b790ead3c134",
@@ -583,18 +587,6 @@
       "published": "2026-11-24T12:00:48+00:00",
       "excerpt": "Sidsel Sorensen / Ikon Images The new technology thundered onto the scene, generating fear and elation. Financial markets gyrated. An…",
       "firstSeen": "2026-11-24T17:51:03.676842+00:00"
-    },
-    {
-      "id": "3ffa5c39e01e3431",
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "category": "ai",
-      "source": "Google DeepMind",
-      "evidence": "Company research",
-      "published": "2026-11-23T16:59:40+00:00",
-      "excerpt": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-      "firstSeen": "2026-11-23T18:17:33.838309+00:00",
-      "retained": true
     },
     {
       "id": "291bedbe6039488b",
