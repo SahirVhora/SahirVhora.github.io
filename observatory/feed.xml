@@ -4,7 +4,119 @@
     <title>The Observatory</title>
     <link>https://sahirvhora.github.io/observatory/</link>
     <description>AI, physics and consulting. A small daily reading ritual.</description>
-    <lastBuildDate>Tue, 15 Dec 2026 01:55:50 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 02:24:23 +0000</lastBuildDate>
+    <item>
+      <title>Lyria 4: Evolving music generation into co-production</title>
+      <link>https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/</link>
+      <guid>https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/</guid>
+      <pubDate>Tue, 15 Dec 2026 18:01:30 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</title>
+      <link>https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</link>
+      <guid>https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</guid>
+      <pubDate>Tue, 15 Dec 2026 18:00:53 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>The judgement bubble</title>
+      <link>https://openai.com/index/the-judgement-bubble</link>
+      <guid>https://openai.com/index/the-judgement-bubble</guid>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
+      <description>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</description>
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Dynamic Weird Machine Programming</title>
+      <link>https://openai.com/index/dynamic-weird-machine-programming</link>
+      <guid>https://openai.com/index/dynamic-weird-machine-programming</guid>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
+      <description>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably…</description>
+      <category>ai</category>
+    </item>
+    <item>
+      <title>How Gemini 4 is helping scientists accelerate their research</title>
+      <link>https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/</link>
+      <guid>https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/</guid>
+      <pubDate>Tue, 15 Dec 2026 17:53:30 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation</title>
+      <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</link>
+      <guid>https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</guid>
+      <pubDate>Tue, 15 Dec 2026 15:47:52 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Building Robust and Domain-Adapted Tabular Foundation Models</title>
+      <link>https://huggingface.co/blog/ibm-research/rad-tfm</link>
+      <guid>https://huggingface.co/blog/ibm-research/rad-tfm</guid>
+      <pubDate>Tue, 15 Dec 2026 15:13:08 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>The Most Expensive Holiday Gift Is the One Nobody Wants</title>
+      <link>https://news.sap.com/2026/12/most-expensive-holiday-gift-one-nobody-wants/</link>
+      <guid>https://news.sap.com/2026/12/most-expensive-holiday-gift-one-nobody-wants/</guid>
+      <pubDate>Tue, 15 Dec 2026 13:00:00 +0000</pubDate>
+      <description>No matter how intelligent technology gets, customers will always find ways to surprise us.</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>Meyer Turku Sets Course for SAP Cloud ERP</title>
+      <link>https://news.sap.com/2026/12/meyer-turku-sets-course-for-sap-cloud-erp/</link>
+      <guid>https://news.sap.com/2026/12/meyer-turku-sets-course-for-sap-cloud-erp/</guid>
+      <pubDate>Tue, 15 Dec 2026 11:15:00 +0000</pubDate>
+      <description>The move enables new growth opportunities and provides the ship builder with stronger capabilities to develop its…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>Gemini Decision 2: A frontier decision model</title>
+      <link>https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/</link>
+      <guid>https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/</guid>
+      <pubDate>Tue, 15 Dec 2026 09:55:26 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>How Meesho lets AI clear low-risk pull requests</title>
+      <link>https://openai.com/business/customer-stories/meesho-code-review-codex</link>
+      <guid>https://openai.com/business/customer-stories/meesho-code-review-codex</guid>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+      <description>Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and…</description>
+      <category>ai</category>
+    </item>
+    <item>
+      <title>AI use is accelerating. So is the gap between companies.</title>
+      <link>https://openai.com/index/enterprise-ai-in-2027</link>
+      <guid>https://openai.com/index/enterprise-ai-in-2027</guid>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
+      <description>Enterprise AI use more than doubled in 2026, and agents spread across industries. See how…</description>
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Introducing Diffusers.js: local image, video and music generation in your browser</title>
+      <link>https://huggingface.co/blog/diffusersjs</link>
+      <guid>https://huggingface.co/blog/diffusersjs</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB</title>
+      <link>https://huggingface.co/blog/phonon-small</link>
+      <guid>https://huggingface.co/blog/phonon-small</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
     <item>
       <title>AI in the Australian for-purpose sector: How to pilot safely</title>
       <link>https://www.mckinsey.com/au/our-insights/ai-in-the-australian-for-purpose-sector-how-to-pilot-safely</link>
@@ -14,12 +126,36 @@
       <category>consulting</category>
     </item>
     <item>
-      <title>Programmatic Inference: Compiling Requests into Self-Verifying Programs</title>
-      <link>https://huggingface.co/blog/ibm-research/programmatic-inference</link>
-      <guid>https://huggingface.co/blog/ibm-research/programmatic-inference</guid>
-      <pubDate>Mon, 14 Dec 2026 21:49:44 +0000</pubDate>
-      <description />
-      <category>ai</category>
+      <title>Europe on the move: A conversation with EQT’s Christian Sinding</title>
+      <link>https://www.mckinsey.com/featured-insights/insights-on-europe/podcasts-and-videos/europe-on-the-move-a-conversation-with-eqts-christian-sinding</link>
+      <guid>https://www.mckinsey.com/featured-insights/insights-on-europe/podcasts-and-videos/europe-on-the-move-a-conversation-with-eqts-christian-sinding</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The Scaleup Europe Fund, a blend of public and private capital, and managed by EQT…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>McKinsey Global Institute: 2026 in charts</title>
+      <link>https://www.mckinsey.com/mgi/our-research/mckinsey-global-institute-2026-in-charts</link>
+      <guid>https://www.mckinsey.com/mgi/our-research/mckinsey-global-institute-2026-in-charts</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Here are some of the McKinsey Global Institute’s favorite data visualizations from 2026.</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>The trust imperative: Getting AI-era financial metrics right</title>
+      <link>https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-trust-imperative-getting-ai-era-financial-metrics-right</link>
+      <guid>https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-trust-imperative-getting-ai-era-financial-metrics-right</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Our study revealed flaws in how popular LLMs retrieve figures and calculate metrics. Here’s what investors, analysts,…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>Rethinking work for the AI era: A conversation with UKG’s Prakash Kota</title>
+      <link>https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/rethinking-work-for-the-ai-era-a-conversation-with-ukgs-prakash-kota</link>
+      <guid>https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/rethinking-work-for-the-ai-era-a-conversation-with-ukgs-prakash-kota</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>UKG’s chief transformation officer explains why companies should redesign work around AI and…</description>
+      <category>consulting</category>
     </item>
     <item>
       <title>OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</title>
@@ -46,14 +182,6 @@
       <category>ai</category>
     </item>
     <item>
-      <title>Preserving human understanding in the age of superintelligence</title>
-      <link>https://openai.com/index/preserving-human-understanding</link>
-      <guid>https://openai.com/index/preserving-human-understanding</guid>
-      <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
-      <description>OpenAI outlines how it plans to keep AI research under human direction and why it will not…</description>
-      <category>ai</category>
-    </item>
-    <item>
       <title>CEEC Moves to SAP Cloud ERP and Becomes Brazil’s First SAP GROW Fast Customer</title>
       <link>https://news.sap.com/2026/12/ceec-moves-to-sap-cloud-erp-sap-grow-fast/</link>
       <guid>https://news.sap.com/2026/12/ceec-moves-to-sap-cloud-erp-sap-grow-fast/</guid>
@@ -70,30 +198,6 @@
       <category>physics</category>
     </item>
     <item>
-      <title>How teams across MIXI build software with Codex</title>
-      <link>https://openai.com/business/customer-stories/mixi-codex</link>
-      <guid>https://openai.com/business/customer-stories/mixi-codex</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <description>MIXI uses Codex to test mobile games and build tools across teams. One employee who had never…</description>
-      <category>ai</category>
-    </item>
-    <item>
-      <title>At CodeRabbit, a designer turns ideas into software with Codex</title>
-      <link>https://openai.com/business/customer-stories/coderabbit-design-production-codex</link>
-      <guid>https://openai.com/business/customer-stories/coderabbit-design-production-codex</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <description>From her first pull request to an animation that customers love, Isabella Wang uses Codex…</description>
-      <category>ai</category>
-    </item>
-    <item>
-      <title>Ollive AI keeps agents in check with the Decisions API and Codex</title>
-      <link>https://openai.com/business/customer-stories/ollive-ai-decisions-api</link>
-      <guid>https://openai.com/business/customer-stories/ollive-ai-decisions-api</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Ollive AI is building an insurance layer for AI liability using the Decisions…</description>
-      <category>ai</category>
-    </item>
-    <item>
       <title>State of Customer Care 2027: Leaders pull ahead in race to agentic value</title>
       <link>https://www.mckinsey.com/capabilities/operations/our-insights/state-of-customer-care-2027-leaders-pull-ahead-in-race-to-agentic-value</link>
       <guid>https://www.mckinsey.com/capabilities/operations/our-insights/state-of-customer-care-2027-leaders-pull-ahead-in-race-to-agentic-value</guid>
@@ -107,30 +211,6 @@
       <guid>https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/a-new-way-to-forecast-and-shape-the-future</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <description>Grounding forecasts in business decisions and using AI to reveal underlying assumptions can improve outcomes.</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>How Visma is building a software business for the AI era</title>
-      <link>https://www.mckinsey.com/capabilities/m-and-a/our-insights/how-visma-is-building-a-software-business-for-the-ai-era</link>
-      <guid>https://www.mckinsey.com/capabilities/m-and-a/our-insights/how-visma-is-building-a-software-business-for-the-ai-era</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <description>What does it take to scale a software business in the AI age? Visma’s…</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>High five: Scrolling through 2026</title>
-      <link>https://www.mckinsey.com/quarterly/the-five-fifty/five-fifty-high-five-scrolling-through-2026</link>
-      <guid>https://www.mckinsey.com/quarterly/the-five-fifty/five-fifty-high-five-scrolling-through-2026</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <description>What captured our readers’ attention this year? From rising AI costs to the power of brain capital to quantum computing’s…</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>Brian G. Donley, MD, on inspiring purpose and embracing innovation</title>
-      <link>https://www.mckinsey.com/industries/healthcare/our-insights/brian-g-donley-md-on-inspiring-purpose-and-embracing-innovation</link>
-      <guid>https://www.mckinsey.com/industries/healthcare/our-insights/brian-g-donley-md-on-inspiring-purpose-and-embracing-innovation</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Brian G. Donley, MD, president and CEO of NewYork-Presbyterian, discusses how building a culture of…</description>
       <category>consulting</category>
     </item>
     <item>
@@ -174,34 +254,10 @@
       <category>ai</category>
     </item>
     <item>
-      <title>The more AI can do, the more purpose matters</title>
-      <link>https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-more-ai-can-do-the-more-purpose-matters</link>
-      <guid>https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-more-ai-can-do-the-more-purpose-matters</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>AI expands possibilities, but people determine which ones are worth pursuing. As human work becomes more…</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>The Open Data Behind Nemotron Models</title>
-      <link>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</link>
-      <guid>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</guid>
-      <pubDate>Thu, 10 Dec 2026 19:15:09 +0000</pubDate>
-      <description />
-      <category>ai</category>
-    </item>
-    <item>
       <title>Accurate, robust transcription for real-world audio</title>
       <link>https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/</link>
       <guid>https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/</guid>
       <pubDate>Thu, 10 Dec 2026 17:06:40 +0000</pubDate>
-      <description />
-      <category>ai</category>
-    </item>
-    <item>
-      <title>Training the next Olmo with Google Cloud TPUs</title>
-      <link>https://huggingface.co/blog/allenai/google-cloud-neurips</link>
-      <guid>https://huggingface.co/blog/allenai/google-cloud-neurips</guid>
-      <pubDate>Thu, 10 Dec 2026 15:05:52 +0000</pubDate>
       <description />
       <category>ai</category>
     </item>
@@ -238,22 +294,6 @@
       <category>physics</category>
     </item>
     <item>
-      <title>QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU</title>
-      <link>https://huggingface.co/blog/qvac/transcribepsy2</link>
-      <guid>https://huggingface.co/blog/qvac/transcribepsy2</guid>
-      <pubDate>Thu, 10 Dec 2026 09:18:08 +0000</pubDate>
-      <description />
-      <category>ai</category>
-    </item>
-    <item>
-      <title>Phonon TTS now speaks 15 languages</title>
-      <link>https://huggingface.co/blog/phonon-15-languages</link>
-      <guid>https://huggingface.co/blog/phonon-15-languages</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description />
-      <category>ai</category>
-    </item>
-    <item>
       <title>Angelini Technologies – Fameccanica Selects RISE with SAP to Drive Future Growth</title>
       <link>https://news.sap.com/2026/12/angelini-technologies-fameccanica-selects-rise-with-sap-drive-future-growth/</link>
       <guid>https://news.sap.com/2026/12/angelini-technologies-fameccanica-selects-rise-with-sap-drive-future-growth/</guid>
@@ -270,28 +310,12 @@
       <category>consulting</category>
     </item>
     <item>
-      <title>Promocean Puts AI to Work on Procurement with SAP Business AI</title>
-      <link>https://news.sap.com/2026/12/promocean-puts-ai-to-work-on-procurement-with-sap-business-ai/</link>
-      <guid>https://news.sap.com/2026/12/promocean-puts-ai-to-work-on-procurement-with-sap-business-ai/</guid>
-      <pubDate>Wed, 09 Dec 2026 12:15:00 +0000</pubDate>
-      <description>Promocean was named a 2026 SAP Innovation Awards winner in the Technology Pathfinder category.</description>
-      <category>consulting</category>
-    </item>
-    <item>
       <title>MIT to site a Google quantum computer at its new Quantum Systems Laboratory</title>
       <link>https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209</link>
       <guid>https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209</guid>
       <pubDate>Wed, 09 Dec 2026 11:30:00 +0000</pubDate>
       <description>The quantum computing system will enable researchers to work with on-premises hardware…</description>
       <category>physics</category>
-    </item>
-    <item>
-      <title>Techem Leverages SAP to Build Next-Generation AI-Powered Building Energy Intelligence Solutions</title>
-      <link>https://news.sap.com/2026/12/techem-sap-next-generation-ai-powered-building-energy-intelligence-solutions/</link>
-      <guid>https://news.sap.com/2026/12/techem-sap-next-generation-ai-powered-building-energy-intelligence-solutions/</guid>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
-      <description>WALLDORF — The European leader in building energy services will scale AI-driven innovation.</description>
-      <category>consulting</category>
     </item>
     <item>
       <title>MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics</title>
@@ -310,14 +334,6 @@
       <category>ai</category>
     </item>
     <item>
-      <title>Physicists “squeeze” the largest object yet, approaching a quantum state</title>
-      <link>https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207</link>
-      <guid>https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207</guid>
-      <pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
-      <description>Their new technique could help scientists explore gravity’s effects at the quantum scale.</description>
-      <category>physics</category>
-    </item>
-    <item>
       <title>Magnetars in Milliseconds</title>
       <link>http://link.aps.org/doi/10.1103/Physics.19.167</link>
       <guid>http://link.aps.org/doi/10.1103/Physics.19.167</guid>
@@ -331,6 +347,14 @@
       <guid>http://link.aps.org/doi/10.1103/Physics.19.169</guid>
       <pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
       <description>Jorge Cham, creator of PHD Comics, illustrates how the quantum weirdness of the microscopic world can sneak…</description>
+      <category>physics</category>
+    </item>
+    <item>
+      <title>Physicists “squeeze” the largest object yet, approaching a quantum state</title>
+      <link>https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207</link>
+      <guid>https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207</guid>
+      <pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
+      <description>Their new technique could help scientists explore gravity’s effects at the quantum scale.</description>
       <category>physics</category>
     </item>
     <item>
@@ -356,30 +380,6 @@
       <pubDate>Wed, 02 Dec 2026 10:00:00 +0000</pubDate>
       <description>Author(s): Mischa Woods Calculations show that quantum correlations between a clock’s ticks can suppress the accumulation of timing errors,…</description>
       <category>physics</category>
-    </item>
-    <item>
-      <title>CellGemma: Predicting cell responses to help accelerate cancer research</title>
-      <link>https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</link>
-      <guid>https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</guid>
-      <pubDate>Tue, 01 Dec 2026 17:01:46 +0000</pubDate>
-      <description />
-      <category>ai</category>
-    </item>
-    <item>
-      <title>Accurate scientific data curation and citation verification with Google Antigravity</title>
-      <link>https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/</link>
-      <guid>https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/</guid>
-      <pubDate>Tue, 01 Dec 2026 16:58:29 +0000</pubDate>
-      <description>New Scientific Literature customizations to turn papers into datasets and verified manuscripts.</description>
-      <category>ai</category>
-    </item>
-    <item>
-      <title>From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity</title>
-      <link>https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/</link>
-      <guid>https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/</guid>
-      <pubDate>Tue, 24 Nov 2026 13:07:53 +0000</pubDate>
-      <description>Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass…</description>
-      <category>ai</category>
     </item>
     <item>
       <title>Four Habits of Tech-Savvy Leaders</title>
