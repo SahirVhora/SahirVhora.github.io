@@ -4,7 +4,63 @@
     <title>The Observatory</title>
     <link>https://sahirvhora.github.io/observatory/</link>
     <description>AI, physics and consulting. A small daily reading ritual.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 02:24:23 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:19:03 +0000</lastBuildDate>
+    <item>
+      <title>Advancing frontier cyber defense with Gemini Titanium</title>
+      <link>https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/</link>
+      <guid>https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:35 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Hugging Face Memo Series</title>
+      <link>https://huggingface.co/blog/huggingface/hugging-face-memo-series-security</link>
+      <guid>https://huggingface.co/blog/huggingface/hugging-face-memo-series-security</guid>
+      <pubDate>Wed, 16 Dec 2026 12:20:44 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Cracking the Code on HR Service Delivery: Enercon’s Enterprise Service Management Journey</title>
+      <link>https://news.sap.com/2026/12/hr-service-delivery-enercon-enterprise-service-management-journey/</link>
+      <guid>https://news.sap.com/2026/12/hr-service-delivery-enercon-enterprise-service-management-journey/</guid>
+      <pubDate>Wed, 16 Dec 2026 11:15:00 +0000</pubDate>
+      <description>At the wind energy pioneer, behind every turbine installation is an HR function.</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>How Deutsche Telekom turns conversation into connection</title>
+      <link>https://openai.com/business/customer-stories/deutsche-telekom-iaw</link>
+      <guid>https://openai.com/business/customer-stories/deutsche-telekom-iaw</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking…</description>
+      <category>ai</category>
+    </item>
+    <item>
+      <title>How Brex is testing Daybreak to speed up security reviews</title>
+      <link>https://openai.com/business/customer-stories/brex-daybreak-security-reviews</link>
+      <guid>https://openai.com/business/customer-stories/brex-daybreak-security-reviews</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned…</description>
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Agents need master data management, and it needs them</title>
+      <link>https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them</link>
+      <guid>https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>AI agents are both dependents and orchestrators of master data. They need organized data to operate…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>tokenizers v1.0.0: Faster. Correct. Everywhere.</title>
+      <link>https://huggingface.co/blog/tokenizers-v1-release</link>
+      <guid>https://huggingface.co/blog/tokenizers-v1-release</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
     <item>
       <title>Lyria 4: Evolving music generation into co-production</title>
       <link>https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/</link>
@@ -22,19 +78,19 @@
       <category>ai</category>
     </item>
     <item>
-      <title>The judgement bubble</title>
-      <link>https://openai.com/index/the-judgement-bubble</link>
-      <guid>https://openai.com/index/the-judgement-bubble</guid>
-      <pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
-      <description>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</description>
-      <category>ai</category>
-    </item>
-    <item>
       <title>Dynamic Weird Machine Programming</title>
       <link>https://openai.com/index/dynamic-weird-machine-programming</link>
       <guid>https://openai.com/index/dynamic-weird-machine-programming</guid>
       <pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
       <description>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably…</description>
+      <category>ai</category>
+    </item>
+    <item>
+      <title>The judgement bubble</title>
+      <link>https://openai.com/index/the-judgement-bubble</link>
+      <guid>https://openai.com/index/the-judgement-bubble</guid>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
+      <description>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</description>
       <category>ai</category>
     </item>
     <item>
@@ -102,22 +158,6 @@
       <category>ai</category>
     </item>
     <item>
-      <title>Introducing Diffusers.js: local image, video and music generation in your browser</title>
-      <link>https://huggingface.co/blog/diffusersjs</link>
-      <guid>https://huggingface.co/blog/diffusersjs</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description />
-      <category>ai</category>
-    </item>
-    <item>
-      <title>Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB</title>
-      <link>https://huggingface.co/blog/phonon-small</link>
-      <guid>https://huggingface.co/blog/phonon-small</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description />
-      <category>ai</category>
-    </item>
-    <item>
       <title>AI in the Australian for-purpose sector: How to pilot safely</title>
       <link>https://www.mckinsey.com/au/our-insights/ai-in-the-australian-for-purpose-sector-how-to-pilot-safely</link>
       <guid>https://www.mckinsey.com/au/our-insights/ai-in-the-australian-for-purpose-sector-how-to-pilot-safely</guid>
@@ -158,27 +198,27 @@
       <category>consulting</category>
     </item>
     <item>
+      <title>Introducing Diffusers.js: local image, video and music generation in your browser</title>
+      <link>https://huggingface.co/blog/diffusersjs</link>
+      <guid>https://huggingface.co/blog/diffusersjs</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB</title>
+      <link>https://huggingface.co/blog/phonon-small</link>
+      <guid>https://huggingface.co/blog/phonon-small</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
       <title>OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</title>
       <link>https://openai.com/index/norad-tracks-santa-2026</link>
       <guid>https://openai.com/index/norad-tracks-santa-2026</guid>
       <pubDate>Mon, 14 Dec 2026 20:00:00 +0000</pubDate>
       <description>Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up…</description>
-      <category>ai</category>
-    </item>
-    <item>
-      <title>Meet Skydive</title>
-      <link>https://openai.com/index/meet-skydive</link>
-      <guid>https://openai.com/index/meet-skydive</guid>
-      <pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
-      <description>Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.</description>
-      <category>ai</category>
-    </item>
-    <item>
-      <title>Is insurance the answer?</title>
-      <link>https://openai.com/index/is-insurance-the-answer</link>
-      <guid>https://openai.com/index/is-insurance-the-answer</guid>
-      <pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
-      <description>Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside…</description>
       <category>ai</category>
     </item>
     <item>
@@ -198,19 +238,11 @@
       <category>physics</category>
     </item>
     <item>
-      <title>State of Customer Care 2027: Leaders pull ahead in race to agentic value</title>
-      <link>https://www.mckinsey.com/capabilities/operations/our-insights/state-of-customer-care-2027-leaders-pull-ahead-in-race-to-agentic-value</link>
-      <guid>https://www.mckinsey.com/capabilities/operations/our-insights/state-of-customer-care-2027-leaders-pull-ahead-in-race-to-agentic-value</guid>
+      <title>How Visma is building a software business for the AI era</title>
+      <link>https://www.mckinsey.com/capabilities/m-and-a/our-insights/how-visma-is-building-a-software-business-for-the-ai-era</link>
+      <guid>https://www.mckinsey.com/capabilities/m-and-a/our-insights/how-visma-is-building-a-software-business-for-the-ai-era</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <description>McKinsey’s sixth State of Customer Care survey finds frontrunner companies are turning…</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>A new way to forecast and shape the future</title>
-      <link>https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/a-new-way-to-forecast-and-shape-the-future</link>
-      <guid>https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/a-new-way-to-forecast-and-shape-the-future</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Grounding forecasts in business decisions and using AI to reveal underlying assumptions can improve outcomes.</description>
+      <description>What does it take to scale a software business in the AI age? Visma’s…</description>
       <category>consulting</category>
     </item>
     <item>
@@ -236,22 +268,6 @@
       <pubDate>Fri, 11 Dec 2026 11:15:00 +0000</pubDate>
       <description>The award is earned through authentic, verified customer feedback.</description>
       <category>consulting</category>
-    </item>
-    <item>
-      <title>Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?</title>
-      <link>https://huggingface.co/blog/training-swarms-part-2</link>
-      <guid>https://huggingface.co/blog/training-swarms-part-2</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description />
-      <category>ai</category>
-    </item>
-    <item>
-      <title>Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets</title>
-      <link>https://huggingface.co/blog/hf-s3ream</link>
-      <guid>https://huggingface.co/blog/hf-s3ream</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description />
-      <category>ai</category>
     </item>
     <item>
       <title>Accurate, robust transcription for real-world audio</title>
@@ -302,14 +318,6 @@
       <category>consulting</category>
     </item>
     <item>
-      <title>SAP Data Migration Acceleration by Palantir Now Generally Available in SAP Solution Extensions</title>
-      <link>https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/</link>
-      <guid>https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/</guid>
-      <pubDate>Wed, 09 Dec 2026 13:00:00 +0000</pubDate>
-      <description>Joint customers have a production-ready path to accelerate their migration programs.</description>
-      <category>consulting</category>
-    </item>
-    <item>
       <title>MIT to site a Google quantum computer at its new Quantum Systems Laboratory</title>
       <link>https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209</link>
       <guid>https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209</guid>
@@ -326,12 +334,12 @@
       <category>physics</category>
     </item>
     <item>
-      <title>Nano Banana 3 brings precise creative control to your images</title>
-      <link>https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/</link>
-      <guid>https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/</guid>
-      <pubDate>Tue, 08 Dec 2026 14:20:38 +0000</pubDate>
-      <description />
-      <category>ai</category>
+      <title>Physicists “squeeze” the largest object yet, approaching a quantum state</title>
+      <link>https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207</link>
+      <guid>https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207</guid>
+      <pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
+      <description>Their new technique could help scientists explore gravity’s effects at the quantum scale.</description>
+      <category>physics</category>
     </item>
     <item>
       <title>Magnetars in Milliseconds</title>
@@ -347,14 +355,6 @@
       <guid>http://link.aps.org/doi/10.1103/Physics.19.169</guid>
       <pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
       <description>Jorge Cham, creator of PHD Comics, illustrates how the quantum weirdness of the microscopic world can sneak…</description>
-      <category>physics</category>
-    </item>
-    <item>
-      <title>Physicists “squeeze” the largest object yet, approaching a quantum state</title>
-      <link>https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207</link>
-      <guid>https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207</guid>
-      <pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
-      <description>Their new technique could help scientists explore gravity’s effects at the quantum scale.</description>
       <category>physics</category>
     </item>
     <item>

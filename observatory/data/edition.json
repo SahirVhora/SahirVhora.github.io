@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T02:24:23.245933+00:00",
+  "updatedAt": "2026-12-16T17:19:03.556793+00:00",
   "sources": [
     {
       "name": "APS Physics",
@@ -61,6 +61,83 @@
   ],
   "stories": [
     {
+      "id": "ec20092f3711ddfa",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "category": "ai",
+      "source": "Google DeepMind",
+      "evidence": "Company research",
+      "published": "2026-12-16T16:00:35+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-16T17:19:03.556793+00:00"
+    },
+    {
+      "id": "b274f631b75044d1",
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-12-16T12:20:44+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-16T17:19:03.556793+00:00"
+    },
+    {
+      "id": "2c34d1bbda87b221",
+      "title": "Cracking the Code on HR Service Delivery: Enercon’s Enterprise Service Management Journey",
+      "url": "https://news.sap.com/2026/12/hr-service-delivery-enercon-enterprise-service-management-journey/",
+      "category": "consulting",
+      "source": "SAP News",
+      "evidence": "Company announcement",
+      "published": "2026-12-16T11:15:00+00:00",
+      "excerpt": "At the wind energy pioneer, behind every turbine installation is an HR function.",
+      "firstSeen": "2026-12-16T17:19:03.556793+00:00"
+    },
+    {
+      "id": "b9e09e746230010f",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-16T00:00:00+00:00",
+      "excerpt": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking…",
+      "firstSeen": "2026-12-16T17:19:03.556793+00:00"
+    },
+    {
+      "id": "620dd4cd8a62a45f",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-16T00:00:00+00:00",
+      "excerpt": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned…",
+      "firstSeen": "2026-12-16T17:19:03.556793+00:00"
+    },
+    {
+      "id": "d2581f007d5435c6",
+      "title": "Agents need master data management, and it needs them",
+      "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-16T00:00:00+00:00",
+      "excerpt": "AI agents are both dependents and orchestrators of master data. They need organized data to operate…",
+      "firstSeen": "2026-12-16T17:19:03.556793+00:00"
+    },
+    {
+      "id": "21f8014500f758da",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-12-16T00:00:00+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-16T17:19:03.556793+00:00"
+    },
+    {
       "id": "6b2e7b3a5c370fec",
       "title": "Lyria 4: Evolving music generation into co-production",
       "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
@@ -83,17 +160,6 @@
       "firstSeen": "2026-12-16T02:24:23.245933+00:00"
     },
     {
-      "id": "4e15380ee7ce05b5",
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-15T18:00:00+00:00",
-      "excerpt": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
-    },
-    {
       "id": "e86aae62215a24bc",
       "title": "Dynamic Weird Machine Programming",
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
@@ -102,6 +168,17 @@
       "evidence": "Company announcement",
       "published": "2026-12-15T18:00:00+00:00",
       "excerpt": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably…",
+      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
+    },
+    {
+      "id": "4e15380ee7ce05b5",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-15T18:00:00+00:00",
+      "excerpt": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "firstSeen": "2026-12-16T02:24:23.245933+00:00"
     },
     {
@@ -193,28 +270,6 @@
       "firstSeen": "2026-12-16T02:24:23.245933+00:00"
     },
     {
-      "id": "1e8315f87ebad291",
-      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-      "url": "https://huggingface.co/blog/diffusersjs",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-12-15T00:00:00+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
-    },
-    {
-      "id": "b8d15c129b8995d5",
-      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-      "url": "https://huggingface.co/blog/phonon-small",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-12-15T00:00:00+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
-    },
-    {
       "id": "2ead041e8ed15e54",
       "title": "AI in the Australian for-purpose sector: How to pilot safely",
       "url": "https://www.mckinsey.com/au/our-insights/ai-in-the-australian-for-purpose-sector-how-to-pilot-safely",
@@ -270,6 +325,28 @@
       "firstSeen": "2026-12-16T02:24:23.245933+00:00"
     },
     {
+      "id": "1e8315f87ebad291",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-12-15T00:00:00+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
+    },
+    {
+      "id": "b8d15c129b8995d5",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-12-15T00:00:00+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
+    },
+    {
       "id": "974ad9b2839a5e5f",
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "url": "https://openai.com/index/norad-tracks-santa-2026",
@@ -278,28 +355,6 @@
       "evidence": "Company announcement",
       "published": "2026-12-14T20:00:00+00:00",
       "excerpt": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up…",
-      "firstSeen": "2026-12-15T01:55:50.674105+00:00"
-    },
-    {
-      "id": "db0dc8bb8f489155",
-      "title": "Meet Skydive",
-      "url": "https://openai.com/index/meet-skydive",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-14T18:00:00+00:00",
-      "excerpt": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "firstSeen": "2026-12-15T01:55:50.674105+00:00"
-    },
-    {
-      "id": "07658956d3a44794",
-      "title": "Is insurance the answer?",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-14T18:00:00+00:00",
-      "excerpt": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside…",
       "firstSeen": "2026-12-15T01:55:50.674105+00:00"
     },
     {
@@ -325,26 +380,15 @@
       "firstSeen": "2026-12-15T01:55:50.674105+00:00"
     },
     {
-      "id": "64264c73fba1c0aa",
-      "title": "State of Customer Care 2027: Leaders pull ahead in race to agentic value",
-      "url": "https://www.mckinsey.com/capabilities/operations/our-insights/state-of-customer-care-2027-leaders-pull-ahead-in-race-to-agentic-value",
+      "id": "9fd6ff55b0b49378",
+      "title": "How Visma is building a software business for the AI era",
+      "url": "https://www.mckinsey.com/capabilities/m-and-a/our-insights/how-visma-is-building-a-software-business-for-the-ai-era",
       "category": "consulting",
       "source": "McKinsey",
       "evidence": "Consulting perspective",
       "published": "2026-12-14T00:00:00+00:00",
-      "excerpt": "McKinsey’s sixth State of Customer Care survey finds frontrunner companies are turning…",
-      "firstSeen": "2026-12-15T01:55:50.674105+00:00"
-    },
-    {
-      "id": "39e0d30870483d5a",
-      "title": "A new way to forecast and shape the future",
-      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/a-new-way-to-forecast-and-shape-the-future",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-14T00:00:00+00:00",
-      "excerpt": "Grounding forecasts in business decisions and using AI to reveal underlying assumptions can improve outcomes.",
-      "firstSeen": "2026-12-15T01:55:50.674105+00:00"
+      "excerpt": "What does it take to scale a software business in the AI age? Visma’s…",
+      "firstSeen": "2026-12-16T17:19:03.556793+00:00"
     },
     {
       "id": "26f8c6c2e68f7f37",
@@ -377,28 +421,6 @@
       "evidence": "Company announcement",
       "published": "2026-12-11T11:15:00+00:00",
       "excerpt": "The award is earned through authentic, verified customer feedback.",
-      "firstSeen": "2026-12-11T23:37:53.274974+00:00"
-    },
-    {
-      "id": "3b891474f1ec041d",
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "url": "https://huggingface.co/blog/training-swarms-part-2",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-12-11T00:00:00+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-12-11T23:37:53.274974+00:00"
-    },
-    {
-      "id": "5232e4b68b587092",
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "url": "https://huggingface.co/blog/hf-s3ream",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-12-11T00:00:00+00:00",
-      "excerpt": "",
       "firstSeen": "2026-12-11T23:37:53.274974+00:00"
     },
     {
@@ -468,17 +490,6 @@
       "firstSeen": "2026-12-09T21:10:11.965246+00:00"
     },
     {
-      "id": "2109e8738ecf6403",
-      "title": "SAP Data Migration Acceleration by Palantir Now Generally Available in SAP Solution Extensions",
-      "url": "https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/",
-      "category": "consulting",
-      "source": "SAP News",
-      "evidence": "Company announcement",
-      "published": "2026-12-09T13:00:00+00:00",
-      "excerpt": "Joint customers have a production-ready path to accelerate their migration programs.",
-      "firstSeen": "2026-12-09T21:10:11.965246+00:00"
-    },
-    {
       "id": "eb622fad40b9b978",
       "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
       "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
@@ -501,15 +512,15 @@
       "firstSeen": "2026-12-09T21:10:11.965246+00:00"
     },
     {
-      "id": "bc6025967d0f52e6",
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "category": "ai",
-      "source": "Google DeepMind",
-      "evidence": "Company research",
-      "published": "2026-12-08T14:20:38+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-12-10T22:54:08.908769+00:00"
+      "id": "b9a2bc0e5e87ae14",
+      "title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
+      "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
+      "category": "physics",
+      "source": "MIT Physics",
+      "evidence": "University reporting",
+      "published": "2026-12-07T10:00:00+00:00",
+      "excerpt": "Their new technique could help scientists explore gravity’s effects at the quantum scale.",
+      "firstSeen": "2026-12-07T19:44:28.205639+00:00"
     },
     {
       "id": "6e193feae228d37e",
@@ -532,17 +543,6 @@
       "published": "2026-12-07T10:00:00+00:00",
       "excerpt": "Jorge Cham, creator of PHD Comics, illustrates how the quantum weirdness of the microscopic world can sneak…",
       "firstSeen": "2026-12-08T18:36:32.447345+00:00"
-    },
-    {
-      "id": "b9a2bc0e5e87ae14",
-      "title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
-      "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
-      "category": "physics",
-      "source": "MIT Physics",
-      "evidence": "University reporting",
-      "published": "2026-12-07T10:00:00+00:00",
-      "excerpt": "Their new technique could help scientists explore gravity’s effects at the quantum scale.",
-      "firstSeen": "2026-12-07T19:44:28.205639+00:00"
     },
     {
       "id": "61d9ed248f2d8c4a",
