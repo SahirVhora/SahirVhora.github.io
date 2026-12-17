@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T17:19:03.556793+00:00",
+  "updatedAt": "2026-12-17T13:14:37.037123+00:00",
   "sources": [
     {
       "name": "APS Physics",
@@ -13,8 +13,9 @@
       "name": "Google DeepMind",
       "category": "ai",
       "url": "https://deepmind.google/blog/rss.xml",
-      "ok": true,
-      "count": 7
+      "ok": false,
+      "count": 7,
+      "error": "ParseError"
     },
     {
       "name": "Hugging Face",
@@ -61,6 +62,28 @@
   ],
   "stories": [
     {
+      "id": "f24e8a485c088825",
+      "title": "From AI Adoption to Autonomous Operations: SAP Expands Its Success Plan AI Portfolio",
+      "url": "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/",
+      "category": "consulting",
+      "source": "SAP News",
+      "evidence": "Company announcement",
+      "published": "2026-12-17T11:15:00+00:00",
+      "excerpt": "Advanced Success Plan customers now have access to 17 AI services spanning…",
+      "firstSeen": "2026-12-17T13:14:37.037123+00:00"
+    },
+    {
+      "id": "a9e79e8ade0e8634",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-17T00:00:00+00:00",
+      "excerpt": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team…",
+      "firstSeen": "2026-12-17T13:14:37.037123+00:00"
+    },
+    {
       "id": "ec20092f3711ddfa",
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
@@ -69,7 +92,8 @@
       "evidence": "Company research",
       "published": "2026-12-16T16:00:35+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-16T17:19:03.556793+00:00"
+      "firstSeen": "2026-12-16T17:19:03.556793+00:00",
+      "retained": true
     },
     {
       "id": "b274f631b75044d1",
@@ -94,6 +118,17 @@
       "firstSeen": "2026-12-16T17:19:03.556793+00:00"
     },
     {
+      "id": "caab262d9817c6bb",
+      "title": "Antineutrinos Uncover Gaps in Interaction Models",
+      "url": "http://link.aps.org/doi/10.1103/Physics.19.s158",
+      "category": "physics",
+      "source": "APS Physics",
+      "evidence": "Research commentary",
+      "published": "2026-12-16T10:00:00+00:00",
+      "excerpt": "Author(s): Ryan Wilkinson Antineutrinos scatter from heavy nuclei less often than expected, with implications for upcoming neutrino experiments. [Physics…",
+      "firstSeen": "2026-12-17T13:14:37.037123+00:00"
+    },
+    {
       "id": "b9e09e746230010f",
       "title": "How Deutsche Telekom turns conversation into connection",
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
@@ -116,17 +151,6 @@
       "firstSeen": "2026-12-16T17:19:03.556793+00:00"
     },
     {
-      "id": "d2581f007d5435c6",
-      "title": "Agents need master data management, and it needs them",
-      "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-16T00:00:00+00:00",
-      "excerpt": "AI agents are both dependents and orchestrators of master data. They need organized data to operate…",
-      "firstSeen": "2026-12-16T17:19:03.556793+00:00"
-    },
-    {
       "id": "21f8014500f758da",
       "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
       "url": "https://huggingface.co/blog/tokenizers-v1-release",
@@ -138,6 +162,39 @@
       "firstSeen": "2026-12-16T17:19:03.556793+00:00"
     },
     {
+      "id": "d2581f007d5435c6",
+      "title": "Agents need master data management, and it needs them",
+      "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-16T00:00:00+00:00",
+      "excerpt": "AI agents are both dependents and orchestrators of master data. They need organized data to operate…",
+      "firstSeen": "2026-12-16T17:19:03.556793+00:00"
+    },
+    {
+      "id": "41f92785c7b13751",
+      "title": "The future of US consumer credit cards: Competing beyond the rewards race",
+      "url": "https://www.mckinsey.com/industries/financial-services/our-insights/the-future-of-us-consumer-cards-competing-beyond-the-rewards-race",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-16T00:00:00+00:00",
+      "excerpt": "As the rewards-based model reaches saturation, issuers need to evolve the ways in…",
+      "firstSeen": "2026-12-17T13:14:37.037123+00:00"
+    },
+    {
+      "id": "f06a71b2a392735f",
+      "title": "Competing in an escalation era: Six strategies for tech, media, and telecom",
+      "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/competing-in-an-escalation-era-six-strategies-for-tech-media-and-telecom",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-16T00:00:00+00:00",
+      "excerpt": "Tech, media, and telecom companies have helped build today’s AI-driven economy. Yet to…",
+      "firstSeen": "2026-12-17T13:14:37.037123+00:00"
+    },
+    {
       "id": "6b2e7b3a5c370fec",
       "title": "Lyria 4: Evolving music generation into co-production",
       "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
@@ -146,7 +203,8 @@
       "evidence": "Company research",
       "published": "2026-12-15T18:01:30+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
+      "firstSeen": "2026-12-16T02:24:23.245933+00:00",
+      "retained": true
     },
     {
       "id": "470c3da240f30e89",
@@ -157,17 +215,6 @@
       "evidence": "Community / technical",
       "published": "2026-12-15T18:00:53+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
-    },
-    {
-      "id": "e86aae62215a24bc",
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-15T18:00:00+00:00",
-      "excerpt": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably…",
       "firstSeen": "2026-12-16T02:24:23.245933+00:00"
     },
     {
@@ -182,6 +229,17 @@
       "firstSeen": "2026-12-16T02:24:23.245933+00:00"
     },
     {
+      "id": "e86aae62215a24bc",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-15T18:00:00+00:00",
+      "excerpt": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably…",
+      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
+    },
+    {
       "id": "eae2e5f8a61966bb",
       "title": "How Gemini 4 is helping scientists accelerate their research",
       "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
@@ -190,7 +248,8 @@
       "evidence": "Company research",
       "published": "2026-12-15T17:53:30+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
+      "firstSeen": "2026-12-16T02:24:23.245933+00:00",
+      "retained": true
     },
     {
       "id": "b0322f4778df8572",
@@ -245,7 +304,8 @@
       "evidence": "Company research",
       "published": "2026-12-15T09:55:26+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
+      "firstSeen": "2026-12-16T02:24:23.245933+00:00",
+      "retained": true
     },
     {
       "id": "4e8d7ac29fe69b03",
@@ -267,6 +327,28 @@
       "evidence": "Company announcement",
       "published": "2026-12-15T06:00:00+00:00",
       "excerpt": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how…",
+      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
+    },
+    {
+      "id": "1e8315f87ebad291",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-12-15T00:00:00+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
+    },
+    {
+      "id": "b8d15c129b8995d5",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-12-15T00:00:00+00:00",
+      "excerpt": "",
       "firstSeen": "2026-12-16T02:24:23.245933+00:00"
     },
     {
@@ -314,50 +396,6 @@
       "firstSeen": "2026-12-16T02:24:23.245933+00:00"
     },
     {
-      "id": "6e67b350e1718556",
-      "title": "Rethinking work for the AI era: A conversation with UKG’s Prakash Kota",
-      "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/rethinking-work-for-the-ai-era-a-conversation-with-ukgs-prakash-kota",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-15T00:00:00+00:00",
-      "excerpt": "UKG’s chief transformation officer explains why companies should redesign work around AI and…",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
-    },
-    {
-      "id": "1e8315f87ebad291",
-      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-      "url": "https://huggingface.co/blog/diffusersjs",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-12-15T00:00:00+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
-    },
-    {
-      "id": "b8d15c129b8995d5",
-      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-      "url": "https://huggingface.co/blog/phonon-small",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-12-15T00:00:00+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
-    },
-    {
-      "id": "974ad9b2839a5e5f",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-14T20:00:00+00:00",
-      "excerpt": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up…",
-      "firstSeen": "2026-12-15T01:55:50.674105+00:00"
-    },
-    {
       "id": "6786d1ed96559f91",
       "title": "CEEC Moves to SAP Cloud ERP and Becomes Brazil’s First SAP GROW Fast Customer",
       "url": "https://news.sap.com/2026/12/ceec-moves-to-sap-cloud-erp-sap-grow-fast/",
@@ -380,17 +418,6 @@
       "firstSeen": "2026-12-15T01:55:50.674105+00:00"
     },
     {
-      "id": "9fd6ff55b0b49378",
-      "title": "How Visma is building a software business for the AI era",
-      "url": "https://www.mckinsey.com/capabilities/m-and-a/our-insights/how-visma-is-building-a-software-business-for-the-ai-era",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-14T00:00:00+00:00",
-      "excerpt": "What does it take to scale a software business in the AI age? Visma’s…",
-      "firstSeen": "2026-12-16T17:19:03.556793+00:00"
-    },
-    {
       "id": "26f8c6c2e68f7f37",
       "title": "From Earth, a new view of the universe",
       "url": "https://news.mit.edu/2026/from-earth-new-view-of-universe-1211",
@@ -410,7 +437,8 @@
       "evidence": "Company research",
       "published": "2026-12-11T14:59:34+00:00",
       "excerpt": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "firstSeen": "2026-12-15T01:55:50.674105+00:00"
+      "firstSeen": "2026-12-15T01:55:50.674105+00:00",
+      "retained": true
     },
     {
       "id": "29010a2ff61a4ede",
@@ -432,7 +460,8 @@
       "evidence": "Company research",
       "published": "2026-12-10T17:06:40+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-10T22:54:08.908769+00:00"
+      "firstSeen": "2026-12-10T22:54:08.908769+00:00",
+      "retained": true
     },
     {
       "id": "454c1a6080b4d980",
@@ -443,7 +472,8 @@
       "evidence": "Company research",
       "published": "2026-12-10T13:59:25+00:00",
       "excerpt": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "firstSeen": "2026-12-10T22:54:08.908769+00:00"
+      "firstSeen": "2026-12-10T22:54:08.908769+00:00",
+      "retained": true
     },
     {
       "id": "51fd60115baadd61",
@@ -477,17 +507,6 @@
       "published": "2026-12-10T10:00:00+00:00",
       "excerpt": "Author(s): Ryan Wilkinson A new device accelerates electrons to high energies while limiting power demands and reducing operating costs. [Physics…",
       "firstSeen": "2026-12-10T22:54:08.908769+00:00"
-    },
-    {
-      "id": "783e3cd05a882b46",
-      "title": "Angelini Technologies – Fameccanica Selects RISE with SAP to Drive Future Growth",
-      "url": "https://news.sap.com/2026/12/angelini-technologies-fameccanica-selects-rise-with-sap-drive-future-growth/",
-      "category": "consulting",
-      "source": "SAP News",
-      "evidence": "Company announcement",
-      "published": "2026-12-09T21:05:00+00:00",
-      "excerpt": "WALLDORF — The company now has a scalable, data-driven system.",
-      "firstSeen": "2026-12-09T21:10:11.965246+00:00"
     },
     {
       "id": "eb622fad40b9b978",
@@ -565,17 +584,6 @@
       "published": "2026-12-03T10:00:00+00:00",
       "excerpt": "Author(s): Michael Schirber Researchers have created a fusion-reactor model that helps to identify the effects of neutron irradiation…",
       "firstSeen": "2026-12-04T09:10:58.521953+00:00"
-    },
-    {
-      "id": "31e8266506598d4f",
-      "title": "Keeping Time with Correlated Quantum Ticks",
-      "url": "http://link.aps.org/doi/10.1103/Physics.19.164",
-      "category": "physics",
-      "source": "APS Physics",
-      "evidence": "Research commentary",
-      "published": "2026-12-02T10:00:00+00:00",
-      "excerpt": "Author(s): Mischa Woods Calculations show that quantum correlations between a clock’s ticks can suppress the accumulation of timing errors,…",
-      "firstSeen": "2026-12-03T07:33:01.298798+00:00"
     },
     {
       "id": "26d1b790ead3c134",

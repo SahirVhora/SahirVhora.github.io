@@ -4,7 +4,23 @@
     <title>The Observatory</title>
     <link>https://sahirvhora.github.io/observatory/</link>
     <description>AI, physics and consulting. A small daily reading ritual.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 17:19:03 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:14:37 +0000</lastBuildDate>
+    <item>
+      <title>From AI Adoption to Autonomous Operations: SAP Expands Its Success Plan AI Portfolio</title>
+      <link>https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/</link>
+      <guid>https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/</guid>
+      <pubDate>Thu, 17 Dec 2026 11:15:00 +0000</pubDate>
+      <description>Advanced Success Plan customers now have access to 17 AI services spanning…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>PerfectTed is making AI everyone’s advantage</title>
+      <link>https://openai.com/business/customer-stories/perfectted</link>
+      <guid>https://openai.com/business/customer-stories/perfectted</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team…</description>
+      <category>ai</category>
+    </item>
     <item>
       <title>Advancing frontier cyber defense with Gemini Titanium</title>
       <link>https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/</link>
@@ -30,6 +46,14 @@
       <category>consulting</category>
     </item>
     <item>
+      <title>Antineutrinos Uncover Gaps in Interaction Models</title>
+      <link>http://link.aps.org/doi/10.1103/Physics.19.s158</link>
+      <guid>http://link.aps.org/doi/10.1103/Physics.19.s158</guid>
+      <pubDate>Wed, 16 Dec 2026 10:00:00 +0000</pubDate>
+      <description>Author(s): Ryan Wilkinson Antineutrinos scatter from heavy nuclei less often than expected, with implications for upcoming neutrino experiments. [Physics…</description>
+      <category>physics</category>
+    </item>
+    <item>
       <title>How Deutsche Telekom turns conversation into connection</title>
       <link>https://openai.com/business/customer-stories/deutsche-telekom-iaw</link>
       <guid>https://openai.com/business/customer-stories/deutsche-telekom-iaw</guid>
@@ -46,6 +70,14 @@
       <category>ai</category>
     </item>
     <item>
+      <title>tokenizers v1.0.0: Faster. Correct. Everywhere.</title>
+      <link>https://huggingface.co/blog/tokenizers-v1-release</link>
+      <guid>https://huggingface.co/blog/tokenizers-v1-release</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
       <title>Agents need master data management, and it needs them</title>
       <link>https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them</link>
       <guid>https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them</guid>
@@ -54,12 +86,20 @@
       <category>consulting</category>
     </item>
     <item>
-      <title>tokenizers v1.0.0: Faster. Correct. Everywhere.</title>
-      <link>https://huggingface.co/blog/tokenizers-v1-release</link>
-      <guid>https://huggingface.co/blog/tokenizers-v1-release</guid>
+      <title>The future of US consumer credit cards: Competing beyond the rewards race</title>
+      <link>https://www.mckinsey.com/industries/financial-services/our-insights/the-future-of-us-consumer-cards-competing-beyond-the-rewards-race</link>
+      <guid>https://www.mckinsey.com/industries/financial-services/our-insights/the-future-of-us-consumer-cards-competing-beyond-the-rewards-race</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description />
-      <category>ai</category>
+      <description>As the rewards-based model reaches saturation, issuers need to evolve the ways in…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>Competing in an escalation era: Six strategies for tech, media, and telecom</title>
+      <link>https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/competing-in-an-escalation-era-six-strategies-for-tech-media-and-telecom</link>
+      <guid>https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/competing-in-an-escalation-era-six-strategies-for-tech-media-and-telecom</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Tech, media, and telecom companies have helped build today’s AI-driven economy. Yet to…</description>
+      <category>consulting</category>
     </item>
     <item>
       <title>Lyria 4: Evolving music generation into co-production</title>
@@ -78,19 +118,19 @@
       <category>ai</category>
     </item>
     <item>
-      <title>Dynamic Weird Machine Programming</title>
-      <link>https://openai.com/index/dynamic-weird-machine-programming</link>
-      <guid>https://openai.com/index/dynamic-weird-machine-programming</guid>
-      <pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
-      <description>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably…</description>
-      <category>ai</category>
-    </item>
-    <item>
       <title>The judgement bubble</title>
       <link>https://openai.com/index/the-judgement-bubble</link>
       <guid>https://openai.com/index/the-judgement-bubble</guid>
       <pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
       <description>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</description>
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Dynamic Weird Machine Programming</title>
+      <link>https://openai.com/index/dynamic-weird-machine-programming</link>
+      <guid>https://openai.com/index/dynamic-weird-machine-programming</guid>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
+      <description>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably…</description>
       <category>ai</category>
     </item>
     <item>
@@ -158,6 +198,22 @@
       <category>ai</category>
     </item>
     <item>
+      <title>Introducing Diffusers.js: local image, video and music generation in your browser</title>
+      <link>https://huggingface.co/blog/diffusersjs</link>
+      <guid>https://huggingface.co/blog/diffusersjs</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB</title>
+      <link>https://huggingface.co/blog/phonon-small</link>
+      <guid>https://huggingface.co/blog/phonon-small</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
       <title>AI in the Australian for-purpose sector: How to pilot safely</title>
       <link>https://www.mckinsey.com/au/our-insights/ai-in-the-australian-for-purpose-sector-how-to-pilot-safely</link>
       <guid>https://www.mckinsey.com/au/our-insights/ai-in-the-australian-for-purpose-sector-how-to-pilot-safely</guid>
@@ -190,38 +246,6 @@
       <category>consulting</category>
     </item>
     <item>
-      <title>Rethinking work for the AI era: A conversation with UKG’s Prakash Kota</title>
-      <link>https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/rethinking-work-for-the-ai-era-a-conversation-with-ukgs-prakash-kota</link>
-      <guid>https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/rethinking-work-for-the-ai-era-a-conversation-with-ukgs-prakash-kota</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>UKG’s chief transformation officer explains why companies should redesign work around AI and…</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>Introducing Diffusers.js: local image, video and music generation in your browser</title>
-      <link>https://huggingface.co/blog/diffusersjs</link>
-      <guid>https://huggingface.co/blog/diffusersjs</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description />
-      <category>ai</category>
-    </item>
-    <item>
-      <title>Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB</title>
-      <link>https://huggingface.co/blog/phonon-small</link>
-      <guid>https://huggingface.co/blog/phonon-small</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description />
-      <category>ai</category>
-    </item>
-    <item>
-      <title>OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</title>
-      <link>https://openai.com/index/norad-tracks-santa-2026</link>
-      <guid>https://openai.com/index/norad-tracks-santa-2026</guid>
-      <pubDate>Mon, 14 Dec 2026 20:00:00 +0000</pubDate>
-      <description>Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up…</description>
-      <category>ai</category>
-    </item>
-    <item>
       <title>CEEC Moves to SAP Cloud ERP and Becomes Brazil’s First SAP GROW Fast Customer</title>
       <link>https://news.sap.com/2026/12/ceec-moves-to-sap-cloud-erp-sap-grow-fast/</link>
       <guid>https://news.sap.com/2026/12/ceec-moves-to-sap-cloud-erp-sap-grow-fast/</guid>
@@ -236,14 +260,6 @@
       <pubDate>Mon, 14 Dec 2026 10:00:00 +0000</pubDate>
       <description>Author(s): Sandro Kraemer This year, three teams have demonstrated the first working nuclear clocks, establishing a new platform for precision…</description>
       <category>physics</category>
-    </item>
-    <item>
-      <title>How Visma is building a software business for the AI era</title>
-      <link>https://www.mckinsey.com/capabilities/m-and-a/our-insights/how-visma-is-building-a-software-business-for-the-ai-era</link>
-      <guid>https://www.mckinsey.com/capabilities/m-and-a/our-insights/how-visma-is-building-a-software-business-for-the-ai-era</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <description>What does it take to scale a software business in the AI age? Visma’s…</description>
-      <category>consulting</category>
     </item>
     <item>
       <title>From Earth, a new view of the universe</title>
@@ -310,14 +326,6 @@
       <category>physics</category>
     </item>
     <item>
-      <title>Angelini Technologies – Fameccanica Selects RISE with SAP to Drive Future Growth</title>
-      <link>https://news.sap.com/2026/12/angelini-technologies-fameccanica-selects-rise-with-sap-drive-future-growth/</link>
-      <guid>https://news.sap.com/2026/12/angelini-technologies-fameccanica-selects-rise-with-sap-drive-future-growth/</guid>
-      <pubDate>Wed, 09 Dec 2026 21:05:00 +0000</pubDate>
-      <description>WALLDORF — The company now has a scalable, data-driven system.</description>
-      <category>consulting</category>
-    </item>
-    <item>
       <title>MIT to site a Google quantum computer at its new Quantum Systems Laboratory</title>
       <link>https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209</link>
       <guid>https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209</guid>
@@ -371,14 +379,6 @@
       <guid>http://link.aps.org/doi/10.1103/Physics.19.s155</guid>
       <pubDate>Thu, 03 Dec 2026 10:00:00 +0000</pubDate>
       <description>Author(s): Michael Schirber Researchers have created a fusion-reactor model that helps to identify the effects of neutron irradiation…</description>
-      <category>physics</category>
-    </item>
-    <item>
-      <title>Keeping Time with Correlated Quantum Ticks</title>
-      <link>http://link.aps.org/doi/10.1103/Physics.19.164</link>
-      <guid>http://link.aps.org/doi/10.1103/Physics.19.164</guid>
-      <pubDate>Wed, 02 Dec 2026 10:00:00 +0000</pubDate>
-      <description>Author(s): Mischa Woods Calculations show that quantum correlations between a clock’s ticks can suppress the accumulation of timing errors,…</description>
       <category>physics</category>
     </item>
     <item>
