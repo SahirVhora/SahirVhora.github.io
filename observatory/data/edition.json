@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T13:14:37.037123+00:00",
+  "updatedAt": "2026-12-17T21:16:39.327275+00:00",
   "sources": [
     {
       "name": "APS Physics",
@@ -62,6 +62,39 @@
   ],
   "stories": [
     {
+      "id": "26040c66e29ca444",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-12-17T19:24:18+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-17T21:16:39.327275+00:00"
+    },
+    {
+      "id": "ee706ac258555a12",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-12-17T17:52:43+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-17T21:16:39.327275+00:00"
+    },
+    {
+      "id": "87588e29dd0215bb",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-17T17:00:00+00:00",
+      "excerpt": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election…",
+      "firstSeen": "2026-12-17T21:16:39.327275+00:00"
+    },
+    {
       "id": "f24e8a485c088825",
       "title": "From AI Adoption to Autonomous Operations: SAP Expands Its Success Plan AI Portfolio",
       "url": "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/",
@@ -73,6 +106,28 @@
       "firstSeen": "2026-12-17T13:14:37.037123+00:00"
     },
     {
+      "id": "995fb32450b59999",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-12-17T00:00:00+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-17T21:16:39.327275+00:00"
+    },
+    {
+      "id": "41ca1e71c1d1023b",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-12-17T00:00:00+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-17T21:16:39.327275+00:00"
+    },
+    {
       "id": "a9e79e8ade0e8634",
       "title": "PerfectTed is making AI everyone’s advantage",
       "url": "https://openai.com/business/customer-stories/perfectted",
@@ -82,6 +137,61 @@
       "published": "2026-12-17T00:00:00+00:00",
       "excerpt": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team…",
       "firstSeen": "2026-12-17T13:14:37.037123+00:00"
+    },
+    {
+      "id": "06a43b8d6e043d5f",
+      "title": "Beyond the balance sheet: Technology is reshaping commercial deposits",
+      "url": "https://www.mckinsey.com/industries/financial-services/our-insights/beyond-the-balance-sheet-technology-is-reshaping-commercial-deposits",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-17T00:00:00+00:00",
+      "excerpt": "As technology transforms corporate liquidity, banks will need to move beyond deposit-centric strategies and compete for…",
+      "firstSeen": "2026-12-17T21:16:39.327275+00:00"
+    },
+    {
+      "id": "d8c47aa202e2c23b",
+      "title": "How agentic modernization can break the tech-debt spiral to enable AI at scale",
+      "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/how-agentic-modernization-can-break-the-tech-debt-spiral-to-enable-ai-at-scale",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-17T00:00:00+00:00",
+      "excerpt": "AI won’t automatically make legacy modernization easy. But it can help companies…",
+      "firstSeen": "2026-12-17T21:16:39.327275+00:00"
+    },
+    {
+      "id": "6d33514005816696",
+      "title": "Out-invent, don’t out-execute: Noubar Afeyan on turning ideas into companies",
+      "url": "https://www.mckinsey.com/industries/life-sciences/our-insights/out-invent-dont-out-execute-noubar-afeyan-on-turning-ideas-into-companies",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-17T00:00:00+00:00",
+      "excerpt": "The founder and CEO of Flagship Pioneering and cofounder and chairman of Moderna explains how…",
+      "firstSeen": "2026-12-17T21:16:39.327275+00:00"
+    },
+    {
+      "id": "d18778dbb07e4d67",
+      "title": "Beyond backup: The new economics of battery storage at AI data centers",
+      "url": "https://www.mckinsey.com/industries/industrials/our-insights/beyond-backup-the-new-economics-of-battery-storage-at-ai-data-centers",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-17T00:00:00+00:00",
+      "excerpt": "The race to build AI data centers is becoming a race for electricity.…",
+      "firstSeen": "2026-12-17T21:16:39.327275+00:00"
+    },
+    {
+      "id": "f88361433356c112",
+      "title": "From muscle to momentum: The velocity premium in synergy realization",
+      "url": "https://www.mckinsey.com/capabilities/m-and-a/our-insights/from-muscle-to-momentum-the-velocity-premium-in-synergy-realization",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-17T00:00:00+00:00",
+      "excerpt": "Ambition sets the ceiling on synergy value, but speed determines how much of it is…",
+      "firstSeen": "2026-12-17T21:16:39.327275+00:00"
     },
     {
       "id": "ec20092f3711ddfa",
@@ -129,6 +239,17 @@
       "firstSeen": "2026-12-17T13:14:37.037123+00:00"
     },
     {
+      "id": "21f8014500f758da",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-12-16T00:00:00+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-16T17:19:03.556793+00:00"
+    },
+    {
       "id": "b9e09e746230010f",
       "title": "How Deutsche Telekom turns conversation into connection",
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
@@ -151,17 +272,6 @@
       "firstSeen": "2026-12-16T17:19:03.556793+00:00"
     },
     {
-      "id": "21f8014500f758da",
-      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "url": "https://huggingface.co/blog/tokenizers-v1-release",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-12-16T00:00:00+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-12-16T17:19:03.556793+00:00"
-    },
-    {
       "id": "d2581f007d5435c6",
       "title": "Agents need master data management, and it needs them",
       "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them",
@@ -181,17 +291,6 @@
       "evidence": "Consulting perspective",
       "published": "2026-12-16T00:00:00+00:00",
       "excerpt": "As the rewards-based model reaches saturation, issuers need to evolve the ways in…",
-      "firstSeen": "2026-12-17T13:14:37.037123+00:00"
-    },
-    {
-      "id": "f06a71b2a392735f",
-      "title": "Competing in an escalation era: Six strategies for tech, media, and telecom",
-      "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/competing-in-an-escalation-era-six-strategies-for-tech-media-and-telecom",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-16T00:00:00+00:00",
-      "excerpt": "Tech, media, and telecom companies have helped build today’s AI-driven economy. Yet to…",
       "firstSeen": "2026-12-17T13:14:37.037123+00:00"
     },
     {
@@ -252,28 +351,6 @@
       "retained": true
     },
     {
-      "id": "b0322f4778df8572",
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-12-15T15:47:52+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
-    },
-    {
-      "id": "a83e276b86e03943",
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-12-15T15:13:08+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
-    },
-    {
       "id": "bb36d927ddee9cc4",
       "title": "The Most Expensive Holiday Gift Is the One Nobody Wants",
       "url": "https://news.sap.com/2026/12/most-expensive-holiday-gift-one-nobody-wants/",
@@ -316,83 +393,6 @@
       "evidence": "Company announcement",
       "published": "2026-12-15T08:00:00+00:00",
       "excerpt": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and…",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
-    },
-    {
-      "id": "297804c941d40c1c",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-15T06:00:00+00:00",
-      "excerpt": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how…",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
-    },
-    {
-      "id": "1e8315f87ebad291",
-      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-      "url": "https://huggingface.co/blog/diffusersjs",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-12-15T00:00:00+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
-    },
-    {
-      "id": "b8d15c129b8995d5",
-      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-      "url": "https://huggingface.co/blog/phonon-small",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-12-15T00:00:00+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
-    },
-    {
-      "id": "2ead041e8ed15e54",
-      "title": "AI in the Australian for-purpose sector: How to pilot safely",
-      "url": "https://www.mckinsey.com/au/our-insights/ai-in-the-australian-for-purpose-sector-how-to-pilot-safely",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-15T00:00:00+00:00",
-      "excerpt": "Choose a meaningful workflow—not another AI tool—to test value, manage risk, and build confidence across…",
-      "firstSeen": "2026-12-15T01:55:50.674105+00:00"
-    },
-    {
-      "id": "1ca87349b4a21c7d",
-      "title": "Europe on the move: A conversation with EQT’s Christian Sinding",
-      "url": "https://www.mckinsey.com/featured-insights/insights-on-europe/podcasts-and-videos/europe-on-the-move-a-conversation-with-eqts-christian-sinding",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-15T00:00:00+00:00",
-      "excerpt": "The Scaleup Europe Fund, a blend of public and private capital, and managed by EQT…",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
-    },
-    {
-      "id": "98315eecc6020a5a",
-      "title": "McKinsey Global Institute: 2026 in charts",
-      "url": "https://www.mckinsey.com/mgi/our-research/mckinsey-global-institute-2026-in-charts",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-15T00:00:00+00:00",
-      "excerpt": "Here are some of the McKinsey Global Institute’s favorite data visualizations from 2026.",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
-    },
-    {
-      "id": "1328c1b95b78bd35",
-      "title": "The trust imperative: Getting AI-era financial metrics right",
-      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-trust-imperative-getting-ai-era-financial-metrics-right",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-15T00:00:00+00:00",
-      "excerpt": "Our study revealed flaws in how popular LLMs retrieve figures and calculate metrics. Here’s what investors, analysts,…",
       "firstSeen": "2026-12-16T02:24:23.245933+00:00"
     },
     {

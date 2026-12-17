@@ -4,7 +4,31 @@
     <title>The Observatory</title>
     <link>https://sahirvhora.github.io/observatory/</link>
     <description>AI, physics and consulting. A small daily reading ritual.</description>
-    <lastBuildDate>Thu, 17 Dec 2026 13:14:37 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:16:39 +0000</lastBuildDate>
+    <item>
+      <title>Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
+      <link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
+      <guid>https://huggingface.co/blog/allenai/molmo3-vllm</guid>
+      <pubDate>Thu, 17 Dec 2026 19:24:18 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
+      <link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
+      <guid>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</guid>
+      <pubDate>Thu, 17 Dec 2026 17:52:43 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Global post-election report</title>
+      <link>https://openai.com/index/global-post-election-report</link>
+      <guid>https://openai.com/index/global-post-election-report</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
+      <description>OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election…</description>
+      <category>ai</category>
+    </item>
     <item>
       <title>From AI Adoption to Autonomous Operations: SAP Expands Its Success Plan AI Portfolio</title>
       <link>https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/</link>
@@ -14,12 +38,68 @@
       <category>consulting</category>
     </item>
     <item>
+      <title>Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness</title>
+      <link>https://huggingface.co/blog/mapping-evaluation-ecosystem</link>
+      <guid>https://huggingface.co/blog/mapping-evaluation-ecosystem</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>SmolSwarm: learning to collaborate through self-distillation</title>
+      <link>https://huggingface.co/blog/smolswarm</link>
+      <guid>https://huggingface.co/blog/smolswarm</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
       <title>PerfectTed is making AI everyone’s advantage</title>
       <link>https://openai.com/business/customer-stories/perfectted</link>
       <guid>https://openai.com/business/customer-stories/perfectted</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <description>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team…</description>
       <category>ai</category>
+    </item>
+    <item>
+      <title>Beyond the balance sheet: Technology is reshaping commercial deposits</title>
+      <link>https://www.mckinsey.com/industries/financial-services/our-insights/beyond-the-balance-sheet-technology-is-reshaping-commercial-deposits</link>
+      <guid>https://www.mckinsey.com/industries/financial-services/our-insights/beyond-the-balance-sheet-technology-is-reshaping-commercial-deposits</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>As technology transforms corporate liquidity, banks will need to move beyond deposit-centric strategies and compete for…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>How agentic modernization can break the tech-debt spiral to enable AI at scale</title>
+      <link>https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/how-agentic-modernization-can-break-the-tech-debt-spiral-to-enable-ai-at-scale</link>
+      <guid>https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/how-agentic-modernization-can-break-the-tech-debt-spiral-to-enable-ai-at-scale</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>AI won’t automatically make legacy modernization easy. But it can help companies…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>Out-invent, don’t out-execute: Noubar Afeyan on turning ideas into companies</title>
+      <link>https://www.mckinsey.com/industries/life-sciences/our-insights/out-invent-dont-out-execute-noubar-afeyan-on-turning-ideas-into-companies</link>
+      <guid>https://www.mckinsey.com/industries/life-sciences/our-insights/out-invent-dont-out-execute-noubar-afeyan-on-turning-ideas-into-companies</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The founder and CEO of Flagship Pioneering and cofounder and chairman of Moderna explains how…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>Beyond backup: The new economics of battery storage at AI data centers</title>
+      <link>https://www.mckinsey.com/industries/industrials/our-insights/beyond-backup-the-new-economics-of-battery-storage-at-ai-data-centers</link>
+      <guid>https://www.mckinsey.com/industries/industrials/our-insights/beyond-backup-the-new-economics-of-battery-storage-at-ai-data-centers</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The race to build AI data centers is becoming a race for electricity.…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>From muscle to momentum: The velocity premium in synergy realization</title>
+      <link>https://www.mckinsey.com/capabilities/m-and-a/our-insights/from-muscle-to-momentum-the-velocity-premium-in-synergy-realization</link>
+      <guid>https://www.mckinsey.com/capabilities/m-and-a/our-insights/from-muscle-to-momentum-the-velocity-premium-in-synergy-realization</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Ambition sets the ceiling on synergy value, but speed determines how much of it is…</description>
+      <category>consulting</category>
     </item>
     <item>
       <title>Advancing frontier cyber defense with Gemini Titanium</title>
@@ -54,6 +134,14 @@
       <category>physics</category>
     </item>
     <item>
+      <title>tokenizers v1.0.0: Faster. Correct. Everywhere.</title>
+      <link>https://huggingface.co/blog/tokenizers-v1-release</link>
+      <guid>https://huggingface.co/blog/tokenizers-v1-release</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
       <title>How Deutsche Telekom turns conversation into connection</title>
       <link>https://openai.com/business/customer-stories/deutsche-telekom-iaw</link>
       <guid>https://openai.com/business/customer-stories/deutsche-telekom-iaw</guid>
@@ -70,14 +158,6 @@
       <category>ai</category>
     </item>
     <item>
-      <title>tokenizers v1.0.0: Faster. Correct. Everywhere.</title>
-      <link>https://huggingface.co/blog/tokenizers-v1-release</link>
-      <guid>https://huggingface.co/blog/tokenizers-v1-release</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description />
-      <category>ai</category>
-    </item>
-    <item>
       <title>Agents need master data management, and it needs them</title>
       <link>https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them</link>
       <guid>https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them</guid>
@@ -91,14 +171,6 @@
       <guid>https://www.mckinsey.com/industries/financial-services/our-insights/the-future-of-us-consumer-cards-competing-beyond-the-rewards-race</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <description>As the rewards-based model reaches saturation, issuers need to evolve the ways in…</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>Competing in an escalation era: Six strategies for tech, media, and telecom</title>
-      <link>https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/competing-in-an-escalation-era-six-strategies-for-tech-media-and-telecom</link>
-      <guid>https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/competing-in-an-escalation-era-six-strategies-for-tech-media-and-telecom</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Tech, media, and telecom companies have helped build today’s AI-driven economy. Yet to…</description>
       <category>consulting</category>
     </item>
     <item>
@@ -142,22 +214,6 @@
       <category>ai</category>
     </item>
     <item>
-      <title>Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation</title>
-      <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</link>
-      <guid>https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</guid>
-      <pubDate>Tue, 15 Dec 2026 15:47:52 +0000</pubDate>
-      <description />
-      <category>ai</category>
-    </item>
-    <item>
-      <title>Building Robust and Domain-Adapted Tabular Foundation Models</title>
-      <link>https://huggingface.co/blog/ibm-research/rad-tfm</link>
-      <guid>https://huggingface.co/blog/ibm-research/rad-tfm</guid>
-      <pubDate>Tue, 15 Dec 2026 15:13:08 +0000</pubDate>
-      <description />
-      <category>ai</category>
-    </item>
-    <item>
       <title>The Most Expensive Holiday Gift Is the One Nobody Wants</title>
       <link>https://news.sap.com/2026/12/most-expensive-holiday-gift-one-nobody-wants/</link>
       <guid>https://news.sap.com/2026/12/most-expensive-holiday-gift-one-nobody-wants/</guid>
@@ -188,62 +244,6 @@
       <pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
       <description>Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and…</description>
       <category>ai</category>
-    </item>
-    <item>
-      <title>AI use is accelerating. So is the gap between companies.</title>
-      <link>https://openai.com/index/enterprise-ai-in-2027</link>
-      <guid>https://openai.com/index/enterprise-ai-in-2027</guid>
-      <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-      <description>Enterprise AI use more than doubled in 2026, and agents spread across industries. See how…</description>
-      <category>ai</category>
-    </item>
-    <item>
-      <title>Introducing Diffusers.js: local image, video and music generation in your browser</title>
-      <link>https://huggingface.co/blog/diffusersjs</link>
-      <guid>https://huggingface.co/blog/diffusersjs</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description />
-      <category>ai</category>
-    </item>
-    <item>
-      <title>Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB</title>
-      <link>https://huggingface.co/blog/phonon-small</link>
-      <guid>https://huggingface.co/blog/phonon-small</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description />
-      <category>ai</category>
-    </item>
-    <item>
-      <title>AI in the Australian for-purpose sector: How to pilot safely</title>
-      <link>https://www.mckinsey.com/au/our-insights/ai-in-the-australian-for-purpose-sector-how-to-pilot-safely</link>
-      <guid>https://www.mckinsey.com/au/our-insights/ai-in-the-australian-for-purpose-sector-how-to-pilot-safely</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Choose a meaningful workflow—not another AI tool—to test value, manage risk, and build confidence across…</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>Europe on the move: A conversation with EQT’s Christian Sinding</title>
-      <link>https://www.mckinsey.com/featured-insights/insights-on-europe/podcasts-and-videos/europe-on-the-move-a-conversation-with-eqts-christian-sinding</link>
-      <guid>https://www.mckinsey.com/featured-insights/insights-on-europe/podcasts-and-videos/europe-on-the-move-a-conversation-with-eqts-christian-sinding</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The Scaleup Europe Fund, a blend of public and private capital, and managed by EQT…</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>McKinsey Global Institute: 2026 in charts</title>
-      <link>https://www.mckinsey.com/mgi/our-research/mckinsey-global-institute-2026-in-charts</link>
-      <guid>https://www.mckinsey.com/mgi/our-research/mckinsey-global-institute-2026-in-charts</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Here are some of the McKinsey Global Institute’s favorite data visualizations from 2026.</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>The trust imperative: Getting AI-era financial metrics right</title>
-      <link>https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-trust-imperative-getting-ai-era-financial-metrics-right</link>
-      <guid>https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-trust-imperative-getting-ai-era-financial-metrics-right</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Our study revealed flaws in how popular LLMs retrieve figures and calculate metrics. Here’s what investors, analysts,…</description>
-      <category>consulting</category>
     </item>
     <item>
       <title>CEEC Moves to SAP Cloud ERP and Becomes Brazil’s First SAP GROW Fast Customer</title>
