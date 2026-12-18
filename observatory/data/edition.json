@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T21:16:39.327275+00:00",
+  "updatedAt": "2026-12-18T12:53:17.996468+00:00",
   "sources": [
     {
       "name": "APS Physics",
@@ -61,6 +61,39 @@
     }
   ],
   "stories": [
+    {
+      "id": "643084c6a9174e2f",
+      "title": "The AI-Powered Future of Sales Performance Management",
+      "url": "https://news.sap.com/2026/12/ai-powered-future-of-sales-performance-management/",
+      "category": "consulting",
+      "source": "SAP News",
+      "evidence": "Company announcement",
+      "published": "2026-12-18T12:15:00+00:00",
+      "excerpt": "SAP is helping organizations move toward a more intelligent and adaptive model for revenue operations.",
+      "firstSeen": "2026-12-18T12:53:17.996468+00:00"
+    },
+    {
+      "id": "bfb1dfb3f52ab1a9",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-12-18T05:00:13+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-18T12:53:17.996468+00:00"
+    },
+    {
+      "id": "9f8a5688fd69747f",
+      "title": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
+      "url": "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-18T00:00:00+00:00",
+      "excerpt": "For decades, international fashion companies have viewed China primarily as a major consumer market and…",
+      "firstSeen": "2026-12-18T12:53:17.996468+00:00"
+    },
     {
       "id": "26040c66e29ca444",
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
@@ -137,6 +170,17 @@
       "published": "2026-12-17T00:00:00+00:00",
       "excerpt": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team…",
       "firstSeen": "2026-12-17T13:14:37.037123+00:00"
+    },
+    {
+      "id": "37ffba304df40b59",
+      "title": "Pricing to win in corporate and commercial banking",
+      "url": "https://www.mckinsey.com/industries/financial-services/our-insights/pricing-to-win-in-corporate-and-commercial-banking",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-17T00:00:00+00:00",
+      "excerpt": "When pricing is done well, it can deepen relationships, improve profitability, and help support a bank’s growth…",
+      "firstSeen": "2026-12-18T12:53:17.996468+00:00"
     },
     {
       "id": "06a43b8d6e043d5f",
@@ -272,28 +316,6 @@
       "firstSeen": "2026-12-16T17:19:03.556793+00:00"
     },
     {
-      "id": "d2581f007d5435c6",
-      "title": "Agents need master data management, and it needs them",
-      "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-16T00:00:00+00:00",
-      "excerpt": "AI agents are both dependents and orchestrators of master data. They need organized data to operate…",
-      "firstSeen": "2026-12-16T17:19:03.556793+00:00"
-    },
-    {
-      "id": "41f92785c7b13751",
-      "title": "The future of US consumer credit cards: Competing beyond the rewards race",
-      "url": "https://www.mckinsey.com/industries/financial-services/our-insights/the-future-of-us-consumer-cards-competing-beyond-the-rewards-race",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-16T00:00:00+00:00",
-      "excerpt": "As the rewards-based model reaches saturation, issuers need to evolve the ways in…",
-      "firstSeen": "2026-12-17T13:14:37.037123+00:00"
-    },
-    {
       "id": "6b2e7b3a5c370fec",
       "title": "Lyria 4: Evolving music generation into co-production",
       "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
@@ -304,17 +326,6 @@
       "excerpt": "",
       "firstSeen": "2026-12-16T02:24:23.245933+00:00",
       "retained": true
-    },
-    {
-      "id": "470c3da240f30e89",
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-12-15T18:00:53+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
     },
     {
       "id": "4e15380ee7ce05b5",
@@ -476,17 +487,6 @@
       "retained": true
     },
     {
-      "id": "51fd60115baadd61",
-      "title": "Enabling Enterprise AI at Scale: SAP’s Research at NeurIPS 2026",
-      "url": "https://news.sap.com/2026/12/enabling-enterprise-ai-at-scale-saps-research-at-neurips-2026/",
-      "category": "consulting",
-      "source": "SAP News",
-      "evidence": "Company announcement",
-      "published": "2026-12-10T11:15:00+00:00",
-      "excerpt": "SAP and Prior Labs will present new AI research at NeurIPS 2026. Hear how our…",
-      "firstSeen": "2026-12-10T22:54:08.908769+00:00"
-    },
-    {
       "id": "62b6784c18cc174c",
       "title": "Electrolyte Flow Gives Particles a Lift",
       "url": "http://link.aps.org/doi/10.1103/Physics.19.s154",
@@ -531,17 +531,6 @@
       "firstSeen": "2026-12-09T21:10:11.965246+00:00"
     },
     {
-      "id": "b9a2bc0e5e87ae14",
-      "title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
-      "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
-      "category": "physics",
-      "source": "MIT Physics",
-      "evidence": "University reporting",
-      "published": "2026-12-07T10:00:00+00:00",
-      "excerpt": "Their new technique could help scientists explore gravity’s effects at the quantum scale.",
-      "firstSeen": "2026-12-07T19:44:28.205639+00:00"
-    },
-    {
       "id": "6e193feae228d37e",
       "title": "Magnetars in Milliseconds",
       "url": "http://link.aps.org/doi/10.1103/Physics.19.167",
@@ -562,6 +551,17 @@
       "published": "2026-12-07T10:00:00+00:00",
       "excerpt": "Jorge Cham, creator of PHD Comics, illustrates how the quantum weirdness of the microscopic world can sneak…",
       "firstSeen": "2026-12-08T18:36:32.447345+00:00"
+    },
+    {
+      "id": "b9a2bc0e5e87ae14",
+      "title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
+      "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
+      "category": "physics",
+      "source": "MIT Physics",
+      "evidence": "University reporting",
+      "published": "2026-12-07T10:00:00+00:00",
+      "excerpt": "Their new technique could help scientists explore gravity’s effects at the quantum scale.",
+      "firstSeen": "2026-12-07T19:44:28.205639+00:00"
     },
     {
       "id": "61d9ed248f2d8c4a",

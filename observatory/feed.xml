@@ -4,7 +4,31 @@
     <title>The Observatory</title>
     <link>https://sahirvhora.github.io/observatory/</link>
     <description>AI, physics and consulting. A small daily reading ritual.</description>
-    <lastBuildDate>Thu, 17 Dec 2026 21:16:39 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:53:17 +0000</lastBuildDate>
+    <item>
+      <title>The AI-Powered Future of Sales Performance Management</title>
+      <link>https://news.sap.com/2026/12/ai-powered-future-of-sales-performance-management/</link>
+      <guid>https://news.sap.com/2026/12/ai-powered-future-of-sales-performance-management/</guid>
+      <pubDate>Fri, 18 Dec 2026 12:15:00 +0000</pubDate>
+      <description>SAP is helping organizations move toward a more intelligent and adaptive model for revenue operations.</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
+      <link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
+      <guid>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</guid>
+      <pubDate>Fri, 18 Dec 2026 05:00:13 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>China’s Rising Fashion Stars: From Domestic Champions to Global Challengers</title>
+      <link>https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers</link>
+      <guid>https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>For decades, international fashion companies have viewed China primarily as a major consumer market and…</description>
+      <category>consulting</category>
+    </item>
     <item>
       <title>Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
       <link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
@@ -60,6 +84,14 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <description>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team…</description>
       <category>ai</category>
+    </item>
+    <item>
+      <title>Pricing to win in corporate and commercial banking</title>
+      <link>https://www.mckinsey.com/industries/financial-services/our-insights/pricing-to-win-in-corporate-and-commercial-banking</link>
+      <guid>https://www.mckinsey.com/industries/financial-services/our-insights/pricing-to-win-in-corporate-and-commercial-banking</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>When pricing is done well, it can deepen relationships, improve profitability, and help support a bank’s growth…</description>
+      <category>consulting</category>
     </item>
     <item>
       <title>Beyond the balance sheet: Technology is reshaping commercial deposits</title>
@@ -158,34 +190,10 @@
       <category>ai</category>
     </item>
     <item>
-      <title>Agents need master data management, and it needs them</title>
-      <link>https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them</link>
-      <guid>https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>AI agents are both dependents and orchestrators of master data. They need organized data to operate…</description>
-      <category>consulting</category>
-    </item>
-    <item>
-      <title>The future of US consumer credit cards: Competing beyond the rewards race</title>
-      <link>https://www.mckinsey.com/industries/financial-services/our-insights/the-future-of-us-consumer-cards-competing-beyond-the-rewards-race</link>
-      <guid>https://www.mckinsey.com/industries/financial-services/our-insights/the-future-of-us-consumer-cards-competing-beyond-the-rewards-race</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>As the rewards-based model reaches saturation, issuers need to evolve the ways in…</description>
-      <category>consulting</category>
-    </item>
-    <item>
       <title>Lyria 4: Evolving music generation into co-production</title>
       <link>https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/</link>
       <guid>https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/</guid>
       <pubDate>Tue, 15 Dec 2026 18:01:30 +0000</pubDate>
-      <description />
-      <category>ai</category>
-    </item>
-    <item>
-      <title>NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</title>
-      <link>https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</link>
-      <guid>https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</guid>
-      <pubDate>Tue, 15 Dec 2026 18:00:53 +0000</pubDate>
       <description />
       <category>ai</category>
     </item>
@@ -302,14 +310,6 @@
       <category>ai</category>
     </item>
     <item>
-      <title>Enabling Enterprise AI at Scale: SAP’s Research at NeurIPS 2026</title>
-      <link>https://news.sap.com/2026/12/enabling-enterprise-ai-at-scale-saps-research-at-neurips-2026/</link>
-      <guid>https://news.sap.com/2026/12/enabling-enterprise-ai-at-scale-saps-research-at-neurips-2026/</guid>
-      <pubDate>Thu, 10 Dec 2026 11:15:00 +0000</pubDate>
-      <description>SAP and Prior Labs will present new AI research at NeurIPS 2026. Hear how our…</description>
-      <category>consulting</category>
-    </item>
-    <item>
       <title>Electrolyte Flow Gives Particles a Lift</title>
       <link>http://link.aps.org/doi/10.1103/Physics.19.s154</link>
       <guid>http://link.aps.org/doi/10.1103/Physics.19.s154</guid>
@@ -342,14 +342,6 @@
       <category>physics</category>
     </item>
     <item>
-      <title>Physicists “squeeze” the largest object yet, approaching a quantum state</title>
-      <link>https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207</link>
-      <guid>https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207</guid>
-      <pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
-      <description>Their new technique could help scientists explore gravity’s effects at the quantum scale.</description>
-      <category>physics</category>
-    </item>
-    <item>
       <title>Magnetars in Milliseconds</title>
       <link>http://link.aps.org/doi/10.1103/Physics.19.167</link>
       <guid>http://link.aps.org/doi/10.1103/Physics.19.167</guid>
@@ -363,6 +355,14 @@
       <guid>http://link.aps.org/doi/10.1103/Physics.19.169</guid>
       <pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
       <description>Jorge Cham, creator of PHD Comics, illustrates how the quantum weirdness of the microscopic world can sneak…</description>
+      <category>physics</category>
+    </item>
+    <item>
+      <title>Physicists “squeeze” the largest object yet, approaching a quantum state</title>
+      <link>https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207</link>
+      <guid>https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207</guid>
+      <pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
+      <description>Their new technique could help scientists explore gravity’s effects at the quantum scale.</description>
       <category>physics</category>
     </item>
     <item>
