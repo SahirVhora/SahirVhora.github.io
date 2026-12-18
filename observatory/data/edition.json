@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T12:53:17.996468+00:00",
+  "updatedAt": "2026-12-18T21:10:33.294210+00:00",
   "sources": [
     {
       "name": "APS Physics",
@@ -13,9 +13,8 @@
       "name": "Google DeepMind",
       "category": "ai",
       "url": "https://deepmind.google/blog/rss.xml",
-      "ok": false,
-      "count": 7,
-      "error": "ParseError"
+      "ok": true,
+      "count": 7
     },
     {
       "name": "Hugging Face",
@@ -73,6 +72,39 @@
       "firstSeen": "2026-12-18T12:53:17.996468+00:00"
     },
     {
+      "id": "88f5bfc0a828ea1a",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-18T11:30:00+00:00",
+      "excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing…",
+      "firstSeen": "2026-12-18T21:10:33.294210+00:00"
+    },
+    {
+      "id": "88243b2551bd3a7b",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-18T08:00:00+00:00",
+      "excerpt": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and…",
+      "firstSeen": "2026-12-18T21:10:33.294210+00:00"
+    },
+    {
+      "id": "59a3bc9939b05d6b",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-18T08:00:00+00:00",
+      "excerpt": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding…",
+      "firstSeen": "2026-12-18T21:10:33.294210+00:00"
+    },
+    {
       "id": "bfb1dfb3f52ab1a9",
       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
       "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
@@ -84,6 +116,39 @@
       "firstSeen": "2026-12-18T12:53:17.996468+00:00"
     },
     {
+      "id": "d83a856607b58afd",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-18T00:00:00+00:00",
+      "excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "firstSeen": "2026-12-18T21:10:33.294210+00:00"
+    },
+    {
+      "id": "69748ed582278ac1",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-12-18T00:00:00+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-18T21:10:33.294210+00:00"
+    },
+    {
+      "id": "5dea83fd90db4d29",
+      "title": "Leading change at a legacy institution: Lessons from the World Bank",
+      "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-18T00:00:00+00:00",
+      "excerpt": "The World Bank’s goals have profound real-world impact, from wider access to electricity to…",
+      "firstSeen": "2026-12-18T21:10:33.294210+00:00"
+    },
+    {
       "id": "9f8a5688fd69747f",
       "title": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
       "url": "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
@@ -93,6 +158,17 @@
       "published": "2026-12-18T00:00:00+00:00",
       "excerpt": "For decades, international fashion companies have viewed China primarily as a major consumer market and…",
       "firstSeen": "2026-12-18T12:53:17.996468+00:00"
+    },
+    {
+      "id": "7104ffd43febe372",
+      "title": "Economic conditions outlook, 2026",
+      "url": "https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-18T00:00:00+00:00",
+      "excerpt": "Our latest survey on economic sentiment finds that technological change is increasingly top of mind for respondents—for both its potential risks…",
+      "firstSeen": "2026-12-18T21:10:33.294210+00:00"
     },
     {
       "id": "26040c66e29ca444",
@@ -139,6 +215,17 @@
       "firstSeen": "2026-12-17T13:14:37.037123+00:00"
     },
     {
+      "id": "a9e79e8ade0e8634",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-17T00:00:00+00:00",
+      "excerpt": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team…",
+      "firstSeen": "2026-12-17T13:14:37.037123+00:00"
+    },
+    {
       "id": "995fb32450b59999",
       "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
       "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
@@ -159,17 +246,6 @@
       "published": "2026-12-17T00:00:00+00:00",
       "excerpt": "",
       "firstSeen": "2026-12-17T21:16:39.327275+00:00"
-    },
-    {
-      "id": "a9e79e8ade0e8634",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-17T00:00:00+00:00",
-      "excerpt": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team…",
-      "firstSeen": "2026-12-17T13:14:37.037123+00:00"
     },
     {
       "id": "37ffba304df40b59",
@@ -216,26 +292,15 @@
       "firstSeen": "2026-12-17T21:16:39.327275+00:00"
     },
     {
-      "id": "d18778dbb07e4d67",
-      "title": "Beyond backup: The new economics of battery storage at AI data centers",
-      "url": "https://www.mckinsey.com/industries/industrials/our-insights/beyond-backup-the-new-economics-of-battery-storage-at-ai-data-centers",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-17T00:00:00+00:00",
-      "excerpt": "The race to build AI data centers is becoming a race for electricity.…",
-      "firstSeen": "2026-12-17T21:16:39.327275+00:00"
-    },
-    {
-      "id": "f88361433356c112",
-      "title": "From muscle to momentum: The velocity premium in synergy realization",
-      "url": "https://www.mckinsey.com/capabilities/m-and-a/our-insights/from-muscle-to-momentum-the-velocity-premium-in-synergy-realization",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-17T00:00:00+00:00",
-      "excerpt": "Ambition sets the ceiling on synergy value, but speed determines how much of it is…",
-      "firstSeen": "2026-12-17T21:16:39.327275+00:00"
+      "id": "f2fa605e58ec3ccf",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "category": "ai",
+      "source": "Google DeepMind",
+      "evidence": "Company research",
+      "published": "2026-12-16T20:03:38+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-18T21:10:33.294210+00:00"
     },
     {
       "id": "ec20092f3711ddfa",
@@ -246,8 +311,7 @@
       "evidence": "Company research",
       "published": "2026-12-16T16:00:35+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-16T17:19:03.556793+00:00",
-      "retained": true
+      "firstSeen": "2026-12-16T17:19:03.556793+00:00"
     },
     {
       "id": "b274f631b75044d1",
@@ -283,17 +347,6 @@
       "firstSeen": "2026-12-17T13:14:37.037123+00:00"
     },
     {
-      "id": "21f8014500f758da",
-      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "url": "https://huggingface.co/blog/tokenizers-v1-release",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-12-16T00:00:00+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-12-16T17:19:03.556793+00:00"
-    },
-    {
       "id": "b9e09e746230010f",
       "title": "How Deutsche Telekom turns conversation into connection",
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
@@ -305,17 +358,6 @@
       "firstSeen": "2026-12-16T17:19:03.556793+00:00"
     },
     {
-      "id": "620dd4cd8a62a45f",
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-16T00:00:00+00:00",
-      "excerpt": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned…",
-      "firstSeen": "2026-12-16T17:19:03.556793+00:00"
-    },
-    {
       "id": "6b2e7b3a5c370fec",
       "title": "Lyria 4: Evolving music generation into co-production",
       "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
@@ -324,29 +366,6 @@
       "evidence": "Company research",
       "published": "2026-12-15T18:01:30+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00",
-      "retained": true
-    },
-    {
-      "id": "4e15380ee7ce05b5",
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-15T18:00:00+00:00",
-      "excerpt": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
-    },
-    {
-      "id": "e86aae62215a24bc",
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-15T18:00:00+00:00",
-      "excerpt": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably…",
       "firstSeen": "2026-12-16T02:24:23.245933+00:00"
     },
     {
@@ -358,8 +377,7 @@
       "evidence": "Company research",
       "published": "2026-12-15T17:53:30+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00",
-      "retained": true
+      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
     },
     {
       "id": "bb36d927ddee9cc4",
@@ -392,18 +410,6 @@
       "evidence": "Company research",
       "published": "2026-12-15T09:55:26+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00",
-      "retained": true
-    },
-    {
-      "id": "4e8d7ac29fe69b03",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-15T08:00:00+00:00",
-      "excerpt": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and…",
       "firstSeen": "2026-12-16T02:24:23.245933+00:00"
     },
     {
@@ -448,8 +454,7 @@
       "evidence": "Company research",
       "published": "2026-12-11T14:59:34+00:00",
       "excerpt": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "firstSeen": "2026-12-15T01:55:50.674105+00:00",
-      "retained": true
+      "firstSeen": "2026-12-15T01:55:50.674105+00:00"
     },
     {
       "id": "29010a2ff61a4ede",
@@ -471,20 +476,7 @@
       "evidence": "Company research",
       "published": "2026-12-10T17:06:40+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-10T22:54:08.908769+00:00",
-      "retained": true
-    },
-    {
-      "id": "454c1a6080b4d980",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "category": "ai",
-      "source": "Google DeepMind",
-      "evidence": "Company research",
-      "published": "2026-12-10T13:59:25+00:00",
-      "excerpt": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "firstSeen": "2026-12-10T22:54:08.908769+00:00",
-      "retained": true
+      "firstSeen": "2026-12-10T22:54:08.908769+00:00"
     },
     {
       "id": "62b6784c18cc174c",
