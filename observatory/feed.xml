@@ -4,7 +4,7 @@
     <title>The Observatory</title>
     <link>https://sahirvhora.github.io/observatory/</link>
     <description>AI, physics and consulting. A small daily reading ritual.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 21:10:33 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:19:14 +0000</lastBuildDate>
     <item>
       <title>The AI-Powered Future of Sales Performance Management</title>
       <link>https://news.sap.com/2026/12/ai-powered-future-of-sales-performance-management/</link>
@@ -20,6 +20,22 @@
       <pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
       <description>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing…</description>
       <category>ai</category>
+    </item>
+    <item>
+      <title>New Measurement of Nuclear Size</title>
+      <link>http://link.aps.org/doi/10.1103/Physics.19.179</link>
+      <guid>http://link.aps.org/doi/10.1103/Physics.19.179</guid>
+      <pubDate>Fri, 18 Dec 2026 10:00:00 +0000</pubDate>
+      <description>Author(s): Philip Ball Researchers have made the most precise measurement to date of the size of a nucleus in a…</description>
+      <category>physics</category>
+    </item>
+    <item>
+      <title>A Break in the Ice: Superconductivity Near Zero Degrees Celsius</title>
+      <link>http://link.aps.org/doi/10.1103/Physics.19.182</link>
+      <guid>http://link.aps.org/doi/10.1103/Physics.19.182</guid>
+      <pubDate>Fri, 18 Dec 2026 10:00:00 +0000</pubDate>
+      <description>Author(s): Michael Schirber A pressurized hydrogen-rich material exhibits a record-high superconducting transition at water-freezing temperatures,…</description>
+      <category>physics</category>
     </item>
     <item>
       <title>How we built Intelligent UI in ChatGPT</title>
@@ -46,6 +62,30 @@
       <category>ai</category>
     </item>
     <item>
+      <title>The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</title>
+      <link>https://huggingface.co/blog/qwen4-harness-adapters</link>
+      <guid>https://huggingface.co/blog/qwen4-harness-adapters</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>How a small wealth firm puts ChatGPT, Codex, and dots to work</title>
+      <link>https://openai.com/business/customer-stories/abundance-wealth-counselors</link>
+      <guid>https://openai.com/business/customer-stories/abundance-wealth-counselors</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch…</description>
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Qodo reviews code 1.5x as fast with 50% fewer tokens</title>
+      <link>https://openai.com/business/customer-stories/qodo</link>
+      <guid>https://openai.com/business/customer-stories/qodo</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the…</description>
+      <category>ai</category>
+    </item>
+    <item>
       <title>Market beyond your means</title>
       <link>https://openai.com/index/market-beyond-your-means</link>
       <guid>https://openai.com/index/market-beyond-your-means</guid>
@@ -54,11 +94,11 @@
       <category>ai</category>
     </item>
     <item>
-      <title>The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</title>
-      <link>https://huggingface.co/blog/qwen4-harness-adapters</link>
-      <guid>https://huggingface.co/blog/qwen4-harness-adapters</guid>
+      <title>From better models to faster inference with Etched</title>
+      <link>https://openai.com/index/faster-inference-with-etched</link>
+      <guid>https://openai.com/index/faster-inference-with-etched</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description />
+      <description>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3…</description>
       <category>ai</category>
     </item>
     <item>
@@ -102,28 +142,12 @@
       <category>ai</category>
     </item>
     <item>
-      <title>Global post-election report</title>
-      <link>https://openai.com/index/global-post-election-report</link>
-      <guid>https://openai.com/index/global-post-election-report</guid>
-      <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
-      <description>OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election…</description>
-      <category>ai</category>
-    </item>
-    <item>
       <title>From AI Adoption to Autonomous Operations: SAP Expands Its Success Plan AI Portfolio</title>
       <link>https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/</link>
       <guid>https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/</guid>
       <pubDate>Thu, 17 Dec 2026 11:15:00 +0000</pubDate>
       <description>Advanced Success Plan customers now have access to 17 AI services spanning…</description>
       <category>consulting</category>
-    </item>
-    <item>
-      <title>PerfectTed is making AI everyone’s advantage</title>
-      <link>https://openai.com/business/customer-stories/perfectted</link>
-      <guid>https://openai.com/business/customer-stories/perfectted</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team…</description>
-      <category>ai</category>
     </item>
     <item>
       <title>Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness</title>
@@ -212,14 +236,6 @@
       <pubDate>Wed, 16 Dec 2026 10:00:00 +0000</pubDate>
       <description>Author(s): Ryan Wilkinson Antineutrinos scatter from heavy nuclei less often than expected, with implications for upcoming neutrino experiments. [Physics…</description>
       <category>physics</category>
-    </item>
-    <item>
-      <title>How Deutsche Telekom turns conversation into connection</title>
-      <link>https://openai.com/business/customer-stories/deutsche-telekom-iaw</link>
-      <guid>https://openai.com/business/customer-stories/deutsche-telekom-iaw</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking…</description>
-      <category>ai</category>
     </item>
     <item>
       <title>Lyria 4: Evolving music generation into co-production</title>
@@ -350,14 +366,6 @@
       <category>physics</category>
     </item>
     <item>
-      <title>Making the Quantum World Accessible: Quantum Tunneling Explained</title>
-      <link>http://link.aps.org/doi/10.1103/Physics.19.169</link>
-      <guid>http://link.aps.org/doi/10.1103/Physics.19.169</guid>
-      <pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
-      <description>Jorge Cham, creator of PHD Comics, illustrates how the quantum weirdness of the microscopic world can sneak…</description>
-      <category>physics</category>
-    </item>
-    <item>
       <title>Physicists “squeeze” the largest object yet, approaching a quantum state</title>
       <link>https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207</link>
       <guid>https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207</guid>
@@ -371,14 +379,6 @@
       <guid>https://news.mit.edu/2026/carmen-guerra-garcia-exploring-physics-electrified-gases-1206</guid>
       <pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
       <description>The associate professor’s research could advance lightning protection for planes, fuel combustion on land, and atmospheric conversion…</description>
-      <category>physics</category>
-    </item>
-    <item>
-      <title>Modeling Radiation Damage in Nuclear Fusion Reactors</title>
-      <link>http://link.aps.org/doi/10.1103/Physics.19.s155</link>
-      <guid>http://link.aps.org/doi/10.1103/Physics.19.s155</guid>
-      <pubDate>Thu, 03 Dec 2026 10:00:00 +0000</pubDate>
-      <description>Author(s): Michael Schirber Researchers have created a fusion-reactor model that helps to identify the effects of neutron irradiation…</description>
       <category>physics</category>
     </item>
     <item>

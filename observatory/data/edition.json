@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T21:10:33.294210+00:00",
+  "updatedAt": "2026-12-19T12:19:14.251265+00:00",
   "sources": [
     {
       "name": "APS Physics",
@@ -83,6 +83,28 @@
       "firstSeen": "2026-12-18T21:10:33.294210+00:00"
     },
     {
+      "id": "88915ff27a41ed29",
+      "title": "New Measurement of Nuclear Size",
+      "url": "http://link.aps.org/doi/10.1103/Physics.19.179",
+      "category": "physics",
+      "source": "APS Physics",
+      "evidence": "Research commentary",
+      "published": "2026-12-18T10:00:00+00:00",
+      "excerpt": "Author(s): Philip Ball Researchers have made the most precise measurement to date of the size of a nucleus in a…",
+      "firstSeen": "2026-12-19T12:19:14.251265+00:00"
+    },
+    {
+      "id": "b18b15aace55f726",
+      "title": "A Break in the Ice: Superconductivity Near Zero Degrees Celsius",
+      "url": "http://link.aps.org/doi/10.1103/Physics.19.182",
+      "category": "physics",
+      "source": "APS Physics",
+      "evidence": "Research commentary",
+      "published": "2026-12-18T10:00:00+00:00",
+      "excerpt": "Author(s): Michael Schirber A pressurized hydrogen-rich material exhibits a record-high superconducting transition at water-freezing temperatures,…",
+      "firstSeen": "2026-12-19T12:19:14.251265+00:00"
+    },
+    {
       "id": "88243b2551bd3a7b",
       "title": "How we built Intelligent UI in ChatGPT",
       "url": "https://openai.com/index/how-we-built-intelligent-ui",
@@ -116,6 +138,39 @@
       "firstSeen": "2026-12-18T12:53:17.996468+00:00"
     },
     {
+      "id": "69748ed582278ac1",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-12-18T00:00:00+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-18T21:10:33.294210+00:00"
+    },
+    {
+      "id": "5bd559d3620895a8",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-18T00:00:00+00:00",
+      "excerpt": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch…",
+      "firstSeen": "2026-12-19T12:19:14.251265+00:00"
+    },
+    {
+      "id": "cafa28babd98a68f",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-18T00:00:00+00:00",
+      "excerpt": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the…",
+      "firstSeen": "2026-12-19T12:19:14.251265+00:00"
+    },
+    {
       "id": "d83a856607b58afd",
       "title": "Market beyond your means",
       "url": "https://openai.com/index/market-beyond-your-means",
@@ -127,15 +182,15 @@
       "firstSeen": "2026-12-18T21:10:33.294210+00:00"
     },
     {
-      "id": "69748ed582278ac1",
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "id": "30bc467cf00aa228",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
       "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
       "published": "2026-12-18T00:00:00+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-12-18T21:10:33.294210+00:00"
+      "excerpt": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3…",
+      "firstSeen": "2026-12-19T12:19:14.251265+00:00"
     },
     {
       "id": "5dea83fd90db4d29",
@@ -193,17 +248,6 @@
       "firstSeen": "2026-12-17T21:16:39.327275+00:00"
     },
     {
-      "id": "87588e29dd0215bb",
-      "title": "Global post-election report",
-      "url": "https://openai.com/index/global-post-election-report",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-17T17:00:00+00:00",
-      "excerpt": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election…",
-      "firstSeen": "2026-12-17T21:16:39.327275+00:00"
-    },
-    {
       "id": "f24e8a485c088825",
       "title": "From AI Adoption to Autonomous Operations: SAP Expands Its Success Plan AI Portfolio",
       "url": "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/",
@@ -212,17 +256,6 @@
       "evidence": "Company announcement",
       "published": "2026-12-17T11:15:00+00:00",
       "excerpt": "Advanced Success Plan customers now have access to 17 AI services spanning…",
-      "firstSeen": "2026-12-17T13:14:37.037123+00:00"
-    },
-    {
-      "id": "a9e79e8ade0e8634",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-17T00:00:00+00:00",
-      "excerpt": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team…",
       "firstSeen": "2026-12-17T13:14:37.037123+00:00"
     },
     {
@@ -345,17 +378,6 @@
       "published": "2026-12-16T10:00:00+00:00",
       "excerpt": "Author(s): Ryan Wilkinson Antineutrinos scatter from heavy nuclei less often than expected, with implications for upcoming neutrino experiments. [Physics…",
       "firstSeen": "2026-12-17T13:14:37.037123+00:00"
-    },
-    {
-      "id": "b9e09e746230010f",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-16T00:00:00+00:00",
-      "excerpt": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking…",
-      "firstSeen": "2026-12-16T17:19:03.556793+00:00"
     },
     {
       "id": "6b2e7b3a5c370fec",
@@ -534,17 +556,6 @@
       "firstSeen": "2026-12-08T18:36:32.447345+00:00"
     },
     {
-      "id": "b2aa33ee4ca206f0",
-      "title": "Making the Quantum World Accessible: Quantum Tunneling Explained",
-      "url": "http://link.aps.org/doi/10.1103/Physics.19.169",
-      "category": "physics",
-      "source": "APS Physics",
-      "evidence": "Research commentary",
-      "published": "2026-12-07T10:00:00+00:00",
-      "excerpt": "Jorge Cham, creator of PHD Comics, illustrates how the quantum weirdness of the microscopic world can sneak…",
-      "firstSeen": "2026-12-08T18:36:32.447345+00:00"
-    },
-    {
       "id": "b9a2bc0e5e87ae14",
       "title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
       "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
@@ -565,17 +576,6 @@
       "published": "2026-12-06T05:00:00+00:00",
       "excerpt": "The associate professor’s research could advance lightning protection for planes, fuel combustion on land, and atmospheric conversion…",
       "firstSeen": "2026-12-06T15:43:47.914035+00:00"
-    },
-    {
-      "id": "71a09d8be0856028",
-      "title": "Modeling Radiation Damage in Nuclear Fusion Reactors",
-      "url": "http://link.aps.org/doi/10.1103/Physics.19.s155",
-      "category": "physics",
-      "source": "APS Physics",
-      "evidence": "Research commentary",
-      "published": "2026-12-03T10:00:00+00:00",
-      "excerpt": "Author(s): Michael Schirber Researchers have created a fusion-reactor model that helps to identify the effects of neutron irradiation…",
-      "firstSeen": "2026-12-04T09:10:58.521953+00:00"
     },
     {
       "id": "26d1b790ead3c134",
