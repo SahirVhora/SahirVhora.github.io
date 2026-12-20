@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T12:26:38.607647+00:00",
+  "updatedAt": "2026-12-20T20:35:17.815404+00:00",
   "sources": [
     {
       "name": "APS Physics",
@@ -13,8 +13,9 @@
       "name": "Google DeepMind",
       "category": "ai",
       "url": "https://deepmind.google/blog/rss.xml",
-      "ok": true,
-      "count": 7
+      "ok": false,
+      "count": 7,
+      "error": "ParseError"
     },
     {
       "name": "Hugging Face",
@@ -193,17 +194,6 @@
       "firstSeen": "2026-12-19T12:19:14.251265+00:00"
     },
     {
-      "id": "9f8a5688fd69747f",
-      "title": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
-      "url": "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-18T00:00:00+00:00",
-      "excerpt": "For decades, international fashion companies have viewed China primarily as a major consumer market and…",
-      "firstSeen": "2026-12-18T12:53:17.996468+00:00"
-    },
-    {
       "id": "5dea83fd90db4d29",
       "title": "Leading change at a legacy institution: Lessons from the World Bank",
       "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank",
@@ -224,6 +214,17 @@
       "published": "2026-12-18T00:00:00+00:00",
       "excerpt": "Our latest survey on economic sentiment finds that technological change is increasingly top of mind for respondents—for both its potential risks…",
       "firstSeen": "2026-12-18T21:10:33.294210+00:00"
+    },
+    {
+      "id": "9f8a5688fd69747f",
+      "title": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
+      "url": "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-18T00:00:00+00:00",
+      "excerpt": "For decades, international fashion companies have viewed China primarily as a major consumer market and…",
+      "firstSeen": "2026-12-18T12:53:17.996468+00:00"
     },
     {
       "id": "26040c66e29ca444",
@@ -333,7 +334,8 @@
       "evidence": "Company research",
       "published": "2026-12-16T20:03:38+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-18T21:10:33.294210+00:00"
+      "firstSeen": "2026-12-18T21:10:33.294210+00:00",
+      "retained": true
     },
     {
       "id": "ec20092f3711ddfa",
@@ -344,7 +346,8 @@
       "evidence": "Company research",
       "published": "2026-12-16T16:00:35+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-16T17:19:03.556793+00:00"
+      "firstSeen": "2026-12-16T17:19:03.556793+00:00",
+      "retained": true
     },
     {
       "id": "b274f631b75044d1",
@@ -388,7 +391,8 @@
       "evidence": "Company research",
       "published": "2026-12-15T18:01:30+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
+      "firstSeen": "2026-12-16T02:24:23.245933+00:00",
+      "retained": true
     },
     {
       "id": "eae2e5f8a61966bb",
@@ -399,7 +403,8 @@
       "evidence": "Company research",
       "published": "2026-12-15T17:53:30+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
+      "firstSeen": "2026-12-16T02:24:23.245933+00:00",
+      "retained": true
     },
     {
       "id": "bb36d927ddee9cc4",
@@ -432,7 +437,8 @@
       "evidence": "Company research",
       "published": "2026-12-15T09:55:26+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
+      "firstSeen": "2026-12-16T02:24:23.245933+00:00",
+      "retained": true
     },
     {
       "id": "6786d1ed96559f91",
@@ -476,7 +482,8 @@
       "evidence": "Company research",
       "published": "2026-12-11T14:59:34+00:00",
       "excerpt": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "firstSeen": "2026-12-15T01:55:50.674105+00:00"
+      "firstSeen": "2026-12-15T01:55:50.674105+00:00",
+      "retained": true
     },
     {
       "id": "29010a2ff61a4ede",
@@ -498,7 +505,8 @@
       "evidence": "Company research",
       "published": "2026-12-10T17:06:40+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-10T22:54:08.908769+00:00"
+      "firstSeen": "2026-12-10T22:54:08.908769+00:00",
+      "retained": true
     },
     {
       "id": "62b6784c18cc174c",
@@ -545,17 +553,6 @@
       "firstSeen": "2026-12-09T21:10:11.965246+00:00"
     },
     {
-      "id": "b9a2bc0e5e87ae14",
-      "title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
-      "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
-      "category": "physics",
-      "source": "MIT Physics",
-      "evidence": "University reporting",
-      "published": "2026-12-07T10:00:00+00:00",
-      "excerpt": "Their new technique could help scientists explore gravity’s effects at the quantum scale.",
-      "firstSeen": "2026-12-07T19:44:28.205639+00:00"
-    },
-    {
       "id": "6e193feae228d37e",
       "title": "Magnetars in Milliseconds",
       "url": "http://link.aps.org/doi/10.1103/Physics.19.167",
@@ -565,6 +562,17 @@
       "published": "2026-12-07T10:00:00+00:00",
       "excerpt": "Author(s): Ricard Aguilera Miret High-resolution simulations of merging neutron stars show that these collisions can generate incredibly strong magnetic fields almost immediately.…",
       "firstSeen": "2026-12-08T18:36:32.447345+00:00"
+    },
+    {
+      "id": "b9a2bc0e5e87ae14",
+      "title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
+      "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
+      "category": "physics",
+      "source": "MIT Physics",
+      "evidence": "University reporting",
+      "published": "2026-12-07T10:00:00+00:00",
+      "excerpt": "Their new technique could help scientists explore gravity’s effects at the quantum scale.",
+      "firstSeen": "2026-12-07T19:44:28.205639+00:00"
     },
     {
       "id": "61d9ed248f2d8c4a",
