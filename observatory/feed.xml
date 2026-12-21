@@ -4,7 +4,23 @@
     <title>The Observatory</title>
     <link>https://sahirvhora.github.io/observatory/</link>
     <description>AI, physics and consulting. A small daily reading ritual.</description>
-    <lastBuildDate>Mon, 21 Dec 2026 15:33:01 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:36:54 +0000</lastBuildDate>
+    <item>
+      <title>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
+      <link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
+      <guid>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</guid>
+      <pubDate>Mon, 21 Dec 2026 18:12:39 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
+    <item>
+      <title>From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</title>
+      <link>https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</link>
+      <guid>https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</guid>
+      <pubDate>Mon, 21 Dec 2026 17:08:49 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
     <item>
       <title>Introducing OpenAI Voyager</title>
       <link>https://openai.com/index/voyager</link>
@@ -22,6 +38,14 @@
       <category>consulting</category>
     </item>
     <item>
+      <title>Magnetic-Field-Free Control of Josephson Diodes</title>
+      <link>http://link.aps.org/doi/10.1103/Physics.19.180</link>
+      <guid>http://link.aps.org/doi/10.1103/Physics.19.180</guid>
+      <pubDate>Mon, 21 Dec 2026 10:00:00 +0000</pubDate>
+      <description>Author(s): Fei Yang and Junwei Liu In carefully designed devices, geometry can control quantum interference and nonreciprocal currents in Josephson…</description>
+      <category>physics</category>
+    </item>
+    <item>
       <title>GPT-Ada helps physicists make progress on decades-old problems</title>
       <link>https://openai.com/index/gpt-ada-physics</link>
       <guid>https://openai.com/index/gpt-ada-physics</guid>
@@ -35,6 +59,14 @@
       <guid>https://openai.com/index/next-generation-game-development</guid>
       <pubDate>Mon, 21 Dec 2026 05:44:00 +0000</pubDate>
       <description>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite…</description>
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak</title>
+      <link>https://openai.com/index/introducing-gpt-6-2-cyber</link>
+      <guid>https://openai.com/index/introducing-gpt-6-2-cyber</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access…</description>
       <category>ai</category>
     </item>
     <item>
@@ -86,22 +118,6 @@
       <category>ai</category>
     </item>
     <item>
-      <title>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
-      <link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
-      <guid>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</guid>
-      <pubDate>Fri, 18 Dec 2026 05:00:13 +0000</pubDate>
-      <description />
-      <category>ai</category>
-    </item>
-    <item>
-      <title>Market beyond your means</title>
-      <link>https://openai.com/index/market-beyond-your-means</link>
-      <guid>https://openai.com/index/market-beyond-your-means</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</description>
-      <category>ai</category>
-    </item>
-    <item>
       <title>The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</title>
       <link>https://huggingface.co/blog/qwen4-harness-adapters</link>
       <guid>https://huggingface.co/blog/qwen4-harness-adapters</guid>
@@ -110,19 +126,19 @@
       <category>ai</category>
     </item>
     <item>
-      <title>Leading change at a legacy institution: Lessons from the World Bank</title>
-      <link>https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank</link>
-      <guid>https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The World Bank’s goals have profound real-world impact, from wider access to electricity to…</description>
-      <category>consulting</category>
-    </item>
-    <item>
       <title>China’s Rising Fashion Stars: From Domestic Champions to Global Challengers</title>
       <link>https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers</link>
       <guid>https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <description>For decades, international fashion companies have viewed China primarily as a major consumer market and…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>Leading change at a legacy institution: Lessons from the World Bank</title>
+      <link>https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank</link>
+      <guid>https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The World Bank’s goals have profound real-world impact, from wider access to electricity to…</description>
       <category>consulting</category>
     </item>
     <item>
@@ -218,14 +234,6 @@
       <link>https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/</link>
       <guid>https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/</guid>
       <pubDate>Wed, 16 Dec 2026 16:00:35 +0000</pubDate>
-      <description />
-      <category>ai</category>
-    </item>
-    <item>
-      <title>Hugging Face Memo Series</title>
-      <link>https://huggingface.co/blog/huggingface/hugging-face-memo-series-security</link>
-      <guid>https://huggingface.co/blog/huggingface/hugging-face-memo-series-security</guid>
-      <pubDate>Wed, 16 Dec 2026 12:20:44 +0000</pubDate>
       <description />
       <category>ai</category>
     </item>
@@ -363,14 +371,6 @@
       <guid>https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207</guid>
       <pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
       <description>Their new technique could help scientists explore gravity’s effects at the quantum scale.</description>
-      <category>physics</category>
-    </item>
-    <item>
-      <title>Magnetars in Milliseconds</title>
-      <link>http://link.aps.org/doi/10.1103/Physics.19.167</link>
-      <guid>http://link.aps.org/doi/10.1103/Physics.19.167</guid>
-      <pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
-      <description>Author(s): Ricard Aguilera Miret High-resolution simulations of merging neutron stars show that these collisions can generate incredibly strong magnetic fields almost immediately.…</description>
       <category>physics</category>
     </item>
     <item>

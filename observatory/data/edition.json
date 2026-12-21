@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T15:33:01.196980+00:00",
+  "updatedAt": "2026-12-21T23:36:54.505699+00:00",
   "sources": [
     {
       "name": "APS Physics",
@@ -62,6 +62,28 @@
   ],
   "stories": [
     {
+      "id": "67626c11204e8ab4",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-12-21T18:12:39+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-21T23:36:54.505699+00:00"
+    },
+    {
+      "id": "52890464b930b8e6",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "category": "ai",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
+      "published": "2026-12-21T17:08:49+00:00",
+      "excerpt": "",
+      "firstSeen": "2026-12-21T23:36:54.505699+00:00"
+    },
+    {
       "id": "9935b53850acd722",
       "title": "Introducing OpenAI Voyager",
       "url": "https://openai.com/index/voyager",
@@ -84,6 +106,17 @@
       "firstSeen": "2026-12-21T15:33:01.196980+00:00"
     },
     {
+      "id": "e78dfc5c468764f0",
+      "title": "Magnetic-Field-Free Control of Josephson Diodes",
+      "url": "http://link.aps.org/doi/10.1103/Physics.19.180",
+      "category": "physics",
+      "source": "APS Physics",
+      "evidence": "Research commentary",
+      "published": "2026-12-21T10:00:00+00:00",
+      "excerpt": "Author(s): Fei Yang and Junwei Liu In carefully designed devices, geometry can control quantum interference and nonreciprocal currents in Josephson…",
+      "firstSeen": "2026-12-21T23:36:54.505699+00:00"
+    },
+    {
       "id": "446ffdd3202a17c5",
       "title": "GPT-Ada helps physicists make progress on decades-old problems",
       "url": "https://openai.com/index/gpt-ada-physics",
@@ -104,6 +137,17 @@
       "published": "2026-12-21T05:44:00+00:00",
       "excerpt": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite…",
       "firstSeen": "2026-12-21T15:33:01.196980+00:00"
+    },
+    {
+      "id": "7bcfd617ed679f32",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-21T00:00:00+00:00",
+      "excerpt": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access…",
+      "firstSeen": "2026-12-21T23:36:54.505699+00:00"
     },
     {
       "id": "643084c6a9174e2f",
@@ -172,28 +216,6 @@
       "firstSeen": "2026-12-18T21:10:33.294210+00:00"
     },
     {
-      "id": "bfb1dfb3f52ab1a9",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-12-18T05:00:13+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-12-18T12:53:17.996468+00:00"
-    },
-    {
-      "id": "d83a856607b58afd",
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-18T00:00:00+00:00",
-      "excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "firstSeen": "2026-12-18T21:10:33.294210+00:00"
-    },
-    {
       "id": "69748ed582278ac1",
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
       "url": "https://huggingface.co/blog/qwen4-harness-adapters",
@@ -202,17 +224,6 @@
       "evidence": "Community / technical",
       "published": "2026-12-18T00:00:00+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-18T21:10:33.294210+00:00"
-    },
-    {
-      "id": "5dea83fd90db4d29",
-      "title": "Leading change at a legacy institution: Lessons from the World Bank",
-      "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-18T00:00:00+00:00",
-      "excerpt": "The World Bank’s goals have profound real-world impact, from wider access to electricity to…",
       "firstSeen": "2026-12-18T21:10:33.294210+00:00"
     },
     {
@@ -225,6 +236,17 @@
       "published": "2026-12-18T00:00:00+00:00",
       "excerpt": "For decades, international fashion companies have viewed China primarily as a major consumer market and…",
       "firstSeen": "2026-12-18T12:53:17.996468+00:00"
+    },
+    {
+      "id": "5dea83fd90db4d29",
+      "title": "Leading change at a legacy institution: Lessons from the World Bank",
+      "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-18T00:00:00+00:00",
+      "excerpt": "The World Bank’s goals have profound real-world impact, from wider access to electricity to…",
+      "firstSeen": "2026-12-18T21:10:33.294210+00:00"
     },
     {
       "id": "7104ffd43febe372",
@@ -359,17 +381,6 @@
       "excerpt": "",
       "firstSeen": "2026-12-16T17:19:03.556793+00:00",
       "retained": true
-    },
-    {
-      "id": "b274f631b75044d1",
-      "title": "Hugging Face Memo Series",
-      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-12-16T12:20:44+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-12-16T17:19:03.556793+00:00"
     },
     {
       "id": "2c34d1bbda87b221",
@@ -562,17 +573,6 @@
       "published": "2026-12-07T10:00:00+00:00",
       "excerpt": "Their new technique could help scientists explore gravity’s effects at the quantum scale.",
       "firstSeen": "2026-12-07T19:44:28.205639+00:00"
-    },
-    {
-      "id": "6e193feae228d37e",
-      "title": "Magnetars in Milliseconds",
-      "url": "http://link.aps.org/doi/10.1103/Physics.19.167",
-      "category": "physics",
-      "source": "APS Physics",
-      "evidence": "Research commentary",
-      "published": "2026-12-07T10:00:00+00:00",
-      "excerpt": "Author(s): Ricard Aguilera Miret High-resolution simulations of merging neutron stars show that these collisions can generate incredibly strong magnetic fields almost immediately.…",
-      "firstSeen": "2026-12-08T18:36:32.447345+00:00"
     },
     {
       "id": "61d9ed248f2d8c4a",
