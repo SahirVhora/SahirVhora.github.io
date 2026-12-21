@@ -4,7 +4,39 @@
     <title>The Observatory</title>
     <link>https://sahirvhora.github.io/observatory/</link>
     <description>AI, physics and consulting. A small daily reading ritual.</description>
-    <lastBuildDate>Sun, 20 Dec 2026 20:35:17 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 15:33:01 +0000</lastBuildDate>
+    <item>
+      <title>Introducing OpenAI Voyager</title>
+      <link>https://openai.com/index/voyager</link>
+      <guid>https://openai.com/index/voyager</guid>
+      <pubDate>Mon, 21 Dec 2026 14:00:00 +0000</pubDate>
+      <description>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding…</description>
+      <category>ai</category>
+    </item>
+    <item>
+      <title>SAP Customer Experience 2026: The Year Autonomous CX Arrived</title>
+      <link>https://news.sap.com/2026/12/sap-customer-experience-2026-year-autonomous-cx-arrived/</link>
+      <guid>https://news.sap.com/2026/12/sap-customer-experience-2026-year-autonomous-cx-arrived/</guid>
+      <pubDate>Mon, 21 Dec 2026 11:15:00 +0000</pubDate>
+      <description>Bringing together trusted AI, enterprise data, and business processes shaped SAP CX innovation in 2026.</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>GPT-Ada helps physicists make progress on decades-old problems</title>
+      <link>https://openai.com/index/gpt-ada-physics</link>
+      <guid>https://openai.com/index/gpt-ada-physics</guid>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+      <description>In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to…</description>
+      <category>ai</category>
+    </item>
+    <item>
+      <title>The next generation of game development</title>
+      <link>https://openai.com/index/next-generation-game-development</link>
+      <guid>https://openai.com/index/next-generation-game-development</guid>
+      <pubDate>Mon, 21 Dec 2026 05:44:00 +0000</pubDate>
+      <description>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite…</description>
+      <category>ai</category>
+    </item>
     <item>
       <title>The AI-Powered Future of Sales Performance Management</title>
       <link>https://news.sap.com/2026/12/ai-powered-future-of-sales-performance-management/</link>
@@ -62,30 +94,6 @@
       <category>ai</category>
     </item>
     <item>
-      <title>The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</title>
-      <link>https://huggingface.co/blog/qwen4-harness-adapters</link>
-      <guid>https://huggingface.co/blog/qwen4-harness-adapters</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description />
-      <category>ai</category>
-    </item>
-    <item>
-      <title>How a small wealth firm puts ChatGPT, Codex, and dots to work</title>
-      <link>https://openai.com/business/customer-stories/abundance-wealth-counselors</link>
-      <guid>https://openai.com/business/customer-stories/abundance-wealth-counselors</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch…</description>
-      <category>ai</category>
-    </item>
-    <item>
-      <title>Qodo reviews code 1.5x as fast with 50% fewer tokens</title>
-      <link>https://openai.com/business/customer-stories/qodo</link>
-      <guid>https://openai.com/business/customer-stories/qodo</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the…</description>
-      <category>ai</category>
-    </item>
-    <item>
       <title>Market beyond your means</title>
       <link>https://openai.com/index/market-beyond-your-means</link>
       <guid>https://openai.com/index/market-beyond-your-means</guid>
@@ -94,11 +102,11 @@
       <category>ai</category>
     </item>
     <item>
-      <title>From better models to faster inference with Etched</title>
-      <link>https://openai.com/index/faster-inference-with-etched</link>
-      <guid>https://openai.com/index/faster-inference-with-etched</guid>
+      <title>The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</title>
+      <link>https://huggingface.co/blog/qwen4-harness-adapters</link>
+      <guid>https://huggingface.co/blog/qwen4-harness-adapters</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3…</description>
+      <description />
       <category>ai</category>
     </item>
     <item>
@@ -110,19 +118,19 @@
       <category>consulting</category>
     </item>
     <item>
-      <title>Economic conditions outlook, 2026</title>
-      <link>https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook</link>
-      <guid>https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Our latest survey on economic sentiment finds that technological change is increasingly top of mind for respondents—for both its potential risks…</description>
-      <category>consulting</category>
-    </item>
-    <item>
       <title>China’s Rising Fashion Stars: From Domestic Champions to Global Challengers</title>
       <link>https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers</link>
       <guid>https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <description>For decades, international fashion companies have viewed China primarily as a major consumer market and…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>Economic conditions outlook, 2026</title>
+      <link>https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook</link>
+      <guid>https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Our latest survey on economic sentiment finds that technological change is increasingly top of mind for respondents—for both its potential risks…</description>
       <category>consulting</category>
     </item>
     <item>
@@ -310,14 +318,6 @@
       <category>ai</category>
     </item>
     <item>
-      <title>SAP CX Wins TrustRadius Buyer’s Choice 2027: Unveiling the SAP Autonomous Enterprise</title>
-      <link>https://news.sap.com/2026/12/sap-cx-wins-trustradius-buyers-choice-2027-unveiling-the-sap-autonomous-enterprise/</link>
-      <guid>https://news.sap.com/2026/12/sap-cx-wins-trustradius-buyers-choice-2027-unveiling-the-sap-autonomous-enterprise/</guid>
-      <pubDate>Fri, 11 Dec 2026 11:15:00 +0000</pubDate>
-      <description>The award is earned through authentic, verified customer feedback.</description>
-      <category>consulting</category>
-    </item>
-    <item>
       <title>Accurate, robust transcription for real-world audio</title>
       <link>https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/</link>
       <guid>https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/</guid>
@@ -358,19 +358,19 @@
       <category>physics</category>
     </item>
     <item>
-      <title>Magnetars in Milliseconds</title>
-      <link>http://link.aps.org/doi/10.1103/Physics.19.167</link>
-      <guid>http://link.aps.org/doi/10.1103/Physics.19.167</guid>
-      <pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
-      <description>Author(s): Ricard Aguilera Miret High-resolution simulations of merging neutron stars show that these collisions can generate incredibly strong magnetic fields almost immediately.…</description>
-      <category>physics</category>
-    </item>
-    <item>
       <title>Physicists “squeeze” the largest object yet, approaching a quantum state</title>
       <link>https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207</link>
       <guid>https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207</guid>
       <pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
       <description>Their new technique could help scientists explore gravity’s effects at the quantum scale.</description>
+      <category>physics</category>
+    </item>
+    <item>
+      <title>Magnetars in Milliseconds</title>
+      <link>http://link.aps.org/doi/10.1103/Physics.19.167</link>
+      <guid>http://link.aps.org/doi/10.1103/Physics.19.167</guid>
+      <pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
+      <description>Author(s): Ricard Aguilera Miret High-resolution simulations of merging neutron stars show that these collisions can generate incredibly strong magnetic fields almost immediately.…</description>
       <category>physics</category>
     </item>
     <item>

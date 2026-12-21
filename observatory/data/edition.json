@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T20:35:17.815404+00:00",
+  "updatedAt": "2026-12-21T15:33:01.196980+00:00",
   "sources": [
     {
       "name": "APS Physics",
@@ -61,6 +61,50 @@
     }
   ],
   "stories": [
+    {
+      "id": "9935b53850acd722",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-21T14:00:00+00:00",
+      "excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding…",
+      "firstSeen": "2026-12-21T15:33:01.196980+00:00"
+    },
+    {
+      "id": "6d2f89b165707d60",
+      "title": "SAP Customer Experience 2026: The Year Autonomous CX Arrived",
+      "url": "https://news.sap.com/2026/12/sap-customer-experience-2026-year-autonomous-cx-arrived/",
+      "category": "consulting",
+      "source": "SAP News",
+      "evidence": "Company announcement",
+      "published": "2026-12-21T11:15:00+00:00",
+      "excerpt": "Bringing together trusted AI, enterprise data, and business processes shaped SAP CX innovation in 2026.",
+      "firstSeen": "2026-12-21T15:33:01.196980+00:00"
+    },
+    {
+      "id": "446ffdd3202a17c5",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-21T06:00:00+00:00",
+      "excerpt": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to…",
+      "firstSeen": "2026-12-21T15:33:01.196980+00:00"
+    },
+    {
+      "id": "7686e777aa8296aa",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-21T05:44:00+00:00",
+      "excerpt": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite…",
+      "firstSeen": "2026-12-21T15:33:01.196980+00:00"
+    },
     {
       "id": "643084c6a9174e2f",
       "title": "The AI-Powered Future of Sales Performance Management",
@@ -139,39 +183,6 @@
       "firstSeen": "2026-12-18T12:53:17.996468+00:00"
     },
     {
-      "id": "69748ed582278ac1",
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "category": "ai",
-      "source": "Hugging Face",
-      "evidence": "Community / technical",
-      "published": "2026-12-18T00:00:00+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-12-18T21:10:33.294210+00:00"
-    },
-    {
-      "id": "5bd559d3620895a8",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-18T00:00:00+00:00",
-      "excerpt": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch…",
-      "firstSeen": "2026-12-19T12:19:14.251265+00:00"
-    },
-    {
-      "id": "cafa28babd98a68f",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-18T00:00:00+00:00",
-      "excerpt": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the…",
-      "firstSeen": "2026-12-19T12:19:14.251265+00:00"
-    },
-    {
       "id": "d83a856607b58afd",
       "title": "Market beyond your means",
       "url": "https://openai.com/index/market-beyond-your-means",
@@ -183,15 +194,15 @@
       "firstSeen": "2026-12-18T21:10:33.294210+00:00"
     },
     {
-      "id": "30bc467cf00aa228",
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
+      "id": "69748ed582278ac1",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
       "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
+      "source": "Hugging Face",
+      "evidence": "Community / technical",
       "published": "2026-12-18T00:00:00+00:00",
-      "excerpt": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3…",
-      "firstSeen": "2026-12-19T12:19:14.251265+00:00"
+      "excerpt": "",
+      "firstSeen": "2026-12-18T21:10:33.294210+00:00"
     },
     {
       "id": "5dea83fd90db4d29",
@@ -205,17 +216,6 @@
       "firstSeen": "2026-12-18T21:10:33.294210+00:00"
     },
     {
-      "id": "7104ffd43febe372",
-      "title": "Economic conditions outlook, 2026",
-      "url": "https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-18T00:00:00+00:00",
-      "excerpt": "Our latest survey on economic sentiment finds that technological change is increasingly top of mind for respondents—for both its potential risks…",
-      "firstSeen": "2026-12-18T21:10:33.294210+00:00"
-    },
-    {
       "id": "9f8a5688fd69747f",
       "title": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
       "url": "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
@@ -225,6 +225,17 @@
       "published": "2026-12-18T00:00:00+00:00",
       "excerpt": "For decades, international fashion companies have viewed China primarily as a major consumer market and…",
       "firstSeen": "2026-12-18T12:53:17.996468+00:00"
+    },
+    {
+      "id": "7104ffd43febe372",
+      "title": "Economic conditions outlook, 2026",
+      "url": "https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-18T00:00:00+00:00",
+      "excerpt": "Our latest survey on economic sentiment finds that technological change is increasingly top of mind for respondents—for both its potential risks…",
+      "firstSeen": "2026-12-18T21:10:33.294210+00:00"
     },
     {
       "id": "26040c66e29ca444",
@@ -486,17 +497,6 @@
       "retained": true
     },
     {
-      "id": "29010a2ff61a4ede",
-      "title": "SAP CX Wins TrustRadius Buyer’s Choice 2027: Unveiling the SAP Autonomous Enterprise",
-      "url": "https://news.sap.com/2026/12/sap-cx-wins-trustradius-buyers-choice-2027-unveiling-the-sap-autonomous-enterprise/",
-      "category": "consulting",
-      "source": "SAP News",
-      "evidence": "Company announcement",
-      "published": "2026-12-11T11:15:00+00:00",
-      "excerpt": "The award is earned through authentic, verified customer feedback.",
-      "firstSeen": "2026-12-11T23:37:53.274974+00:00"
-    },
-    {
       "id": "6aa30f785d4a7dc8",
       "title": "Accurate, robust transcription for real-world audio",
       "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
@@ -553,17 +553,6 @@
       "firstSeen": "2026-12-09T21:10:11.965246+00:00"
     },
     {
-      "id": "6e193feae228d37e",
-      "title": "Magnetars in Milliseconds",
-      "url": "http://link.aps.org/doi/10.1103/Physics.19.167",
-      "category": "physics",
-      "source": "APS Physics",
-      "evidence": "Research commentary",
-      "published": "2026-12-07T10:00:00+00:00",
-      "excerpt": "Author(s): Ricard Aguilera Miret High-resolution simulations of merging neutron stars show that these collisions can generate incredibly strong magnetic fields almost immediately.…",
-      "firstSeen": "2026-12-08T18:36:32.447345+00:00"
-    },
-    {
       "id": "b9a2bc0e5e87ae14",
       "title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
       "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
@@ -573,6 +562,17 @@
       "published": "2026-12-07T10:00:00+00:00",
       "excerpt": "Their new technique could help scientists explore gravity’s effects at the quantum scale.",
       "firstSeen": "2026-12-07T19:44:28.205639+00:00"
+    },
+    {
+      "id": "6e193feae228d37e",
+      "title": "Magnetars in Milliseconds",
+      "url": "http://link.aps.org/doi/10.1103/Physics.19.167",
+      "category": "physics",
+      "source": "APS Physics",
+      "evidence": "Research commentary",
+      "published": "2026-12-07T10:00:00+00:00",
+      "excerpt": "Author(s): Ricard Aguilera Miret High-resolution simulations of merging neutron stars show that these collisions can generate incredibly strong magnetic fields almost immediately.…",
+      "firstSeen": "2026-12-08T18:36:32.447345+00:00"
     },
     {
       "id": "61d9ed248f2d8c4a",
