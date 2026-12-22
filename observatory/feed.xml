@@ -4,7 +4,15 @@
     <title>The Observatory</title>
     <link>https://sahirvhora.github.io/observatory/</link>
     <description>AI, physics and consulting. A small daily reading ritual.</description>
-    <lastBuildDate>Tue, 22 Dec 2026 14:10:40 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 22:02:28 +0000</lastBuildDate>
+    <item>
+      <title>The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
+      <link>https://openai.com/index/chatgpt-financial-services-updates</link>
+      <guid>https://openai.com/index/chatgpt-financial-services-updates</guid>
+      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
+      <description>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved…</description>
+      <category>ai</category>
+    </item>
     <item>
       <title>Bringing real-time security oversight to AI agents</title>
       <link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</link>
@@ -14,12 +22,36 @@
       <category>ai</category>
     </item>
     <item>
+      <title>An update on OpenAI’s approach to safety cases</title>
+      <link>https://openai.com/index/openai-safety-cases-update</link>
+      <guid>https://openai.com/index/openai-safety-cases-update</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+      <description>OpenAI uses safety cases to decide when to start or pause a training run. We explain how…</description>
+      <category>ai</category>
+    </item>
+    <item>
+      <title>How Current Destroys Superconductivity</title>
+      <link>http://link.aps.org/doi/10.1103/Physics.19.s161</link>
+      <guid>http://link.aps.org/doi/10.1103/Physics.19.s161</guid>
+      <pubDate>Tue, 22 Dec 2026 10:00:00 +0000</pubDate>
+      <description>Author(s): Charles Day A new theory shows that two different predictions for the maximum possible superconducting current in a thin strip…</description>
+      <category>physics</category>
+    </item>
+    <item>
       <title>Entering into Exclusive Negotiations with Pigment Shareholders: SAP to Acquire Pigment to Deliver Autonomous Enterprise Planning</title>
       <link>https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/</link>
       <guid>https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/</guid>
       <pubDate>Tue, 22 Dec 2026 07:30:00 +0000</pubDate>
       <description>WALLDORF and PARIS — The planned acquisition represents a…</description>
       <category>consulting</category>
+    </item>
+    <item>
+      <title>Opening an OpenAI Office in Canada</title>
+      <link>https://openai.com/index/opening-an-openai-office-in-canada</link>
+      <guid>https://openai.com/index/opening-an-openai-office-in-canada</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory…</description>
+      <category>ai</category>
     </item>
     <item>
       <title>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
@@ -86,28 +118,12 @@
       <category>ai</category>
     </item>
     <item>
-      <title>Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak</title>
-      <link>https://openai.com/index/introducing-gpt-6-2-cyber</link>
-      <guid>https://openai.com/index/introducing-gpt-6-2-cyber</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access…</description>
-      <category>ai</category>
-    </item>
-    <item>
       <title>The AI-Powered Future of Sales Performance Management</title>
       <link>https://news.sap.com/2026/12/ai-powered-future-of-sales-performance-management/</link>
       <guid>https://news.sap.com/2026/12/ai-powered-future-of-sales-performance-management/</guid>
       <pubDate>Fri, 18 Dec 2026 12:15:00 +0000</pubDate>
       <description>SAP is helping organizations move toward a more intelligent and adaptive model for revenue operations.</description>
       <category>consulting</category>
-    </item>
-    <item>
-      <title>Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
-      <link>https://openai.com/index/human-oversight-of-ai-research</link>
-      <guid>https://openai.com/index/human-oversight-of-ai-research</guid>
-      <pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
-      <description>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing…</description>
-      <category>ai</category>
     </item>
     <item>
       <title>New Measurement of Nuclear Size</title>
@@ -126,14 +142,6 @@
       <category>physics</category>
     </item>
     <item>
-      <title>How we built Intelligent UI in ChatGPT</title>
-      <link>https://openai.com/index/how-we-built-intelligent-ui</link>
-      <guid>https://openai.com/index/how-we-built-intelligent-ui</guid>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
-      <description>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and…</description>
-      <category>ai</category>
-    </item>
-    <item>
       <title>The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</title>
       <link>https://huggingface.co/blog/qwen4-harness-adapters</link>
       <guid>https://huggingface.co/blog/qwen4-harness-adapters</guid>
@@ -142,19 +150,19 @@
       <category>ai</category>
     </item>
     <item>
-      <title>Leading change at a legacy institution: Lessons from the World Bank</title>
-      <link>https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank</link>
-      <guid>https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The World Bank’s goals have profound real-world impact, from wider access to electricity to…</description>
-      <category>consulting</category>
-    </item>
-    <item>
       <title>China’s Rising Fashion Stars: From Domestic Champions to Global Challengers</title>
       <link>https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers</link>
       <guid>https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <description>For decades, international fashion companies have viewed China primarily as a major consumer market and…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>Leading change at a legacy institution: Lessons from the World Bank</title>
+      <link>https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank</link>
+      <guid>https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The World Bank’s goals have profound real-world impact, from wider access to electricity to…</description>
       <category>consulting</category>
     </item>
     <item>
@@ -339,14 +347,6 @@
       <guid>http://link.aps.org/doi/10.1103/Physics.19.s154</guid>
       <pubDate>Thu, 10 Dec 2026 10:00:00 +0000</pubDate>
       <description>Author(s): Rachel Berkowitz Experiments confirm the existence of a long-range outward force acting on a charged particle as it…</description>
-      <category>physics</category>
-    </item>
-    <item>
-      <title>Efficiency Boost for Particle Accelerators</title>
-      <link>http://link.aps.org/doi/10.1103/Physics.19.s162</link>
-      <guid>http://link.aps.org/doi/10.1103/Physics.19.s162</guid>
-      <pubDate>Thu, 10 Dec 2026 10:00:00 +0000</pubDate>
-      <description>Author(s): Ryan Wilkinson A new device accelerates electrons to high energies while limiting power demands and reducing operating costs. [Physics…</description>
       <category>physics</category>
     </item>
     <item>

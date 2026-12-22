@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T14:10:40.153386+00:00",
+  "updatedAt": "2026-12-22T22:02:28.130139+00:00",
   "sources": [
     {
       "name": "APS Physics",
@@ -13,8 +13,9 @@
       "name": "Google DeepMind",
       "category": "ai",
       "url": "https://deepmind.google/blog/rss.xml",
-      "ok": true,
-      "count": 7
+      "ok": false,
+      "count": 7,
+      "error": "ParseError"
     },
     {
       "name": "Hugging Face",
@@ -61,6 +62,17 @@
   ],
   "stories": [
     {
+      "id": "485b3725f878d0a2",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-22T19:00:00+00:00",
+      "excerpt": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved…",
+      "firstSeen": "2026-12-22T22:02:28.130139+00:00"
+    },
+    {
       "id": "3df0162a4f68cdb9",
       "title": "Bringing real-time security oversight to AI agents",
       "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
@@ -69,7 +81,30 @@
       "evidence": "Company research",
       "published": "2026-12-22T14:02:46+00:00",
       "excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "firstSeen": "2026-12-22T14:10:40.153386+00:00"
+      "firstSeen": "2026-12-22T14:10:40.153386+00:00",
+      "retained": true
+    },
+    {
+      "id": "bcb138e2775990be",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-22T12:00:00+00:00",
+      "excerpt": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how…",
+      "firstSeen": "2026-12-22T22:02:28.130139+00:00"
+    },
+    {
+      "id": "5156124df5a97bfb",
+      "title": "How Current Destroys Superconductivity",
+      "url": "http://link.aps.org/doi/10.1103/Physics.19.s161",
+      "category": "physics",
+      "source": "APS Physics",
+      "evidence": "Research commentary",
+      "published": "2026-12-22T10:00:00+00:00",
+      "excerpt": "Author(s): Charles Day A new theory shows that two different predictions for the maximum possible superconducting current in a thin strip…",
+      "firstSeen": "2026-12-22T22:02:28.130139+00:00"
     },
     {
       "id": "0dfc6f635f5b862c",
@@ -81,6 +116,17 @@
       "published": "2026-12-22T07:30:00+00:00",
       "excerpt": "WALLDORF and PARIS — The planned acquisition represents a…",
       "firstSeen": "2026-12-22T14:10:40.153386+00:00"
+    },
+    {
+      "id": "f0d10c2831494cc6",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-22T00:00:00+00:00",
+      "excerpt": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory…",
+      "firstSeen": "2026-12-22T22:02:28.130139+00:00"
     },
     {
       "id": "67626c11204e8ab4",
@@ -171,17 +217,6 @@
       "firstSeen": "2026-12-22T14:10:40.153386+00:00"
     },
     {
-      "id": "7bcfd617ed679f32",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-21T00:00:00+00:00",
-      "excerpt": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access…",
-      "firstSeen": "2026-12-21T23:36:54.505699+00:00"
-    },
-    {
       "id": "643084c6a9174e2f",
       "title": "The AI-Powered Future of Sales Performance Management",
       "url": "https://news.sap.com/2026/12/ai-powered-future-of-sales-performance-management/",
@@ -191,17 +226,6 @@
       "published": "2026-12-18T12:15:00+00:00",
       "excerpt": "SAP is helping organizations move toward a more intelligent and adaptive model for revenue operations.",
       "firstSeen": "2026-12-18T12:53:17.996468+00:00"
-    },
-    {
-      "id": "88f5bfc0a828ea1a",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-18T11:30:00+00:00",
-      "excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing…",
-      "firstSeen": "2026-12-18T21:10:33.294210+00:00"
     },
     {
       "id": "88915ff27a41ed29",
@@ -226,17 +250,6 @@
       "firstSeen": "2026-12-19T12:19:14.251265+00:00"
     },
     {
-      "id": "88243b2551bd3a7b",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-18T08:00:00+00:00",
-      "excerpt": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and…",
-      "firstSeen": "2026-12-18T21:10:33.294210+00:00"
-    },
-    {
       "id": "69748ed582278ac1",
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
       "url": "https://huggingface.co/blog/qwen4-harness-adapters",
@@ -245,17 +258,6 @@
       "evidence": "Community / technical",
       "published": "2026-12-18T00:00:00+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-18T21:10:33.294210+00:00"
-    },
-    {
-      "id": "5dea83fd90db4d29",
-      "title": "Leading change at a legacy institution: Lessons from the World Bank",
-      "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-18T00:00:00+00:00",
-      "excerpt": "The World Bank’s goals have profound real-world impact, from wider access to electricity to…",
       "firstSeen": "2026-12-18T21:10:33.294210+00:00"
     },
     {
@@ -268,6 +270,17 @@
       "published": "2026-12-18T00:00:00+00:00",
       "excerpt": "For decades, international fashion companies have viewed China primarily as a major consumer market and…",
       "firstSeen": "2026-12-18T12:53:17.996468+00:00"
+    },
+    {
+      "id": "5dea83fd90db4d29",
+      "title": "Leading change at a legacy institution: Lessons from the World Bank",
+      "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-18T00:00:00+00:00",
+      "excerpt": "The World Bank’s goals have profound real-world impact, from wider access to electricity to…",
+      "firstSeen": "2026-12-18T21:10:33.294210+00:00"
     },
     {
       "id": "7104ffd43febe372",
@@ -388,7 +401,8 @@
       "evidence": "Company research",
       "published": "2026-12-16T20:03:38+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-18T21:10:33.294210+00:00"
+      "firstSeen": "2026-12-18T21:10:33.294210+00:00",
+      "retained": true
     },
     {
       "id": "ec20092f3711ddfa",
@@ -399,7 +413,8 @@
       "evidence": "Company research",
       "published": "2026-12-16T16:00:35+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-16T17:19:03.556793+00:00"
+      "firstSeen": "2026-12-16T17:19:03.556793+00:00",
+      "retained": true
     },
     {
       "id": "2c34d1bbda87b221",
@@ -432,7 +447,8 @@
       "evidence": "Company research",
       "published": "2026-12-15T18:01:30+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
+      "firstSeen": "2026-12-16T02:24:23.245933+00:00",
+      "retained": true
     },
     {
       "id": "eae2e5f8a61966bb",
@@ -443,7 +459,8 @@
       "evidence": "Company research",
       "published": "2026-12-15T17:53:30+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
+      "firstSeen": "2026-12-16T02:24:23.245933+00:00",
+      "retained": true
     },
     {
       "id": "bb36d927ddee9cc4",
@@ -476,7 +493,8 @@
       "evidence": "Company research",
       "published": "2026-12-15T09:55:26+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
+      "firstSeen": "2026-12-16T02:24:23.245933+00:00",
+      "retained": true
     },
     {
       "id": "cb814cf41d29dd35",
@@ -509,7 +527,8 @@
       "evidence": "Company research",
       "published": "2026-12-11T14:59:34+00:00",
       "excerpt": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "firstSeen": "2026-12-15T01:55:50.674105+00:00"
+      "firstSeen": "2026-12-15T01:55:50.674105+00:00",
+      "retained": true
     },
     {
       "id": "62b6784c18cc174c",
@@ -520,17 +539,6 @@
       "evidence": "Research commentary",
       "published": "2026-12-10T10:00:00+00:00",
       "excerpt": "Author(s): Rachel Berkowitz Experiments confirm the existence of a long-range outward force acting on a charged particle as it…",
-      "firstSeen": "2026-12-10T22:54:08.908769+00:00"
-    },
-    {
-      "id": "b0cb73fef343dbae",
-      "title": "Efficiency Boost for Particle Accelerators",
-      "url": "http://link.aps.org/doi/10.1103/Physics.19.s162",
-      "category": "physics",
-      "source": "APS Physics",
-      "evidence": "Research commentary",
-      "published": "2026-12-10T10:00:00+00:00",
-      "excerpt": "Author(s): Ryan Wilkinson A new device accelerates electrons to high energies while limiting power demands and reducing operating costs. [Physics…",
       "firstSeen": "2026-12-10T22:54:08.908769+00:00"
     },
     {
