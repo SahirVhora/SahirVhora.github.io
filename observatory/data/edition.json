@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T23:36:54.505699+00:00",
+  "updatedAt": "2026-12-22T14:10:40.153386+00:00",
   "sources": [
     {
       "name": "APS Physics",
@@ -13,9 +13,8 @@
       "name": "Google DeepMind",
       "category": "ai",
       "url": "https://deepmind.google/blog/rss.xml",
-      "ok": false,
-      "count": 7,
-      "error": "ParseError"
+      "ok": true,
+      "count": 7
     },
     {
       "name": "Hugging Face",
@@ -61,6 +60,28 @@
     }
   ],
   "stories": [
+    {
+      "id": "3df0162a4f68cdb9",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "category": "ai",
+      "source": "Google DeepMind",
+      "evidence": "Company research",
+      "published": "2026-12-22T14:02:46+00:00",
+      "excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "firstSeen": "2026-12-22T14:10:40.153386+00:00"
+    },
+    {
+      "id": "0dfc6f635f5b862c",
+      "title": "Entering into Exclusive Negotiations with Pigment Shareholders: SAP to Acquire Pigment to Deliver Autonomous Enterprise Planning",
+      "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+      "category": "consulting",
+      "source": "SAP News",
+      "evidence": "Company announcement",
+      "published": "2026-12-22T07:30:00+00:00",
+      "excerpt": "WALLDORF and PARIS — The planned acquisition represents a…",
+      "firstSeen": "2026-12-22T14:10:40.153386+00:00"
+    },
     {
       "id": "67626c11204e8ab4",
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -139,6 +160,17 @@
       "firstSeen": "2026-12-21T15:33:01.196980+00:00"
     },
     {
+      "id": "8d12fe1fc95325c9",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-21T00:00:00+00:00",
+      "excerpt": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and…",
+      "firstSeen": "2026-12-22T14:10:40.153386+00:00"
+    },
+    {
       "id": "7bcfd617ed679f32",
       "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
@@ -205,17 +237,6 @@
       "firstSeen": "2026-12-18T21:10:33.294210+00:00"
     },
     {
-      "id": "59a3bc9939b05d6b",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-18T08:00:00+00:00",
-      "excerpt": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding…",
-      "firstSeen": "2026-12-18T21:10:33.294210+00:00"
-    },
-    {
       "id": "69748ed582278ac1",
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
       "url": "https://huggingface.co/blog/qwen4-harness-adapters",
@@ -224,6 +245,17 @@
       "evidence": "Community / technical",
       "published": "2026-12-18T00:00:00+00:00",
       "excerpt": "",
+      "firstSeen": "2026-12-18T21:10:33.294210+00:00"
+    },
+    {
+      "id": "5dea83fd90db4d29",
+      "title": "Leading change at a legacy institution: Lessons from the World Bank",
+      "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-18T00:00:00+00:00",
+      "excerpt": "The World Bank’s goals have profound real-world impact, from wider access to electricity to…",
       "firstSeen": "2026-12-18T21:10:33.294210+00:00"
     },
     {
@@ -236,17 +268,6 @@
       "published": "2026-12-18T00:00:00+00:00",
       "excerpt": "For decades, international fashion companies have viewed China primarily as a major consumer market and…",
       "firstSeen": "2026-12-18T12:53:17.996468+00:00"
-    },
-    {
-      "id": "5dea83fd90db4d29",
-      "title": "Leading change at a legacy institution: Lessons from the World Bank",
-      "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-18T00:00:00+00:00",
-      "excerpt": "The World Bank’s goals have profound real-world impact, from wider access to electricity to…",
-      "firstSeen": "2026-12-18T21:10:33.294210+00:00"
     },
     {
       "id": "7104ffd43febe372",
@@ -367,8 +388,7 @@
       "evidence": "Company research",
       "published": "2026-12-16T20:03:38+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-18T21:10:33.294210+00:00",
-      "retained": true
+      "firstSeen": "2026-12-18T21:10:33.294210+00:00"
     },
     {
       "id": "ec20092f3711ddfa",
@@ -379,8 +399,7 @@
       "evidence": "Company research",
       "published": "2026-12-16T16:00:35+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-16T17:19:03.556793+00:00",
-      "retained": true
+      "firstSeen": "2026-12-16T17:19:03.556793+00:00"
     },
     {
       "id": "2c34d1bbda87b221",
@@ -413,8 +432,7 @@
       "evidence": "Company research",
       "published": "2026-12-15T18:01:30+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00",
-      "retained": true
+      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
     },
     {
       "id": "eae2e5f8a61966bb",
@@ -425,8 +443,7 @@
       "evidence": "Company research",
       "published": "2026-12-15T17:53:30+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00",
-      "retained": true
+      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
     },
     {
       "id": "bb36d927ddee9cc4",
@@ -459,19 +476,7 @@
       "evidence": "Company research",
       "published": "2026-12-15T09:55:26+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00",
-      "retained": true
-    },
-    {
-      "id": "6786d1ed96559f91",
-      "title": "CEEC Moves to SAP Cloud ERP and Becomes Brazil’s First SAP GROW Fast Customer",
-      "url": "https://news.sap.com/2026/12/ceec-moves-to-sap-cloud-erp-sap-grow-fast/",
-      "category": "consulting",
-      "source": "SAP News",
-      "evidence": "Company announcement",
-      "published": "2026-12-14T11:15:00+00:00",
-      "excerpt": "CEEC joined forces with SAP AppHaus Network partner Exed Consulting for…",
-      "firstSeen": "2026-12-15T01:55:50.674105+00:00"
+      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
     },
     {
       "id": "cb814cf41d29dd35",
@@ -504,20 +509,7 @@
       "evidence": "Company research",
       "published": "2026-12-11T14:59:34+00:00",
       "excerpt": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "firstSeen": "2026-12-15T01:55:50.674105+00:00",
-      "retained": true
-    },
-    {
-      "id": "6aa30f785d4a7dc8",
-      "title": "Accurate, robust transcription for real-world audio",
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "category": "ai",
-      "source": "Google DeepMind",
-      "evidence": "Company research",
-      "published": "2026-12-10T17:06:40+00:00",
-      "excerpt": "",
-      "firstSeen": "2026-12-10T22:54:08.908769+00:00",
-      "retained": true
+      "firstSeen": "2026-12-15T01:55:50.674105+00:00"
     },
     {
       "id": "62b6784c18cc174c",

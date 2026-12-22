@@ -4,7 +4,23 @@
     <title>The Observatory</title>
     <link>https://sahirvhora.github.io/observatory/</link>
     <description>AI, physics and consulting. A small daily reading ritual.</description>
-    <lastBuildDate>Mon, 21 Dec 2026 23:36:54 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 14:10:40 +0000</lastBuildDate>
+    <item>
+      <title>Bringing real-time security oversight to AI agents</title>
+      <link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</link>
+      <guid>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</guid>
+      <pubDate>Tue, 22 Dec 2026 14:02:46 +0000</pubDate>
+      <description>An early assessment of Google DeepMind’s built-in security oversight agent.</description>
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Entering into Exclusive Negotiations with Pigment Shareholders: SAP to Acquire Pigment to Deliver Autonomous Enterprise Planning</title>
+      <link>https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/</link>
+      <guid>https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/</guid>
+      <pubDate>Tue, 22 Dec 2026 07:30:00 +0000</pubDate>
+      <description>WALLDORF and PARIS — The planned acquisition represents a…</description>
+      <category>consulting</category>
+    </item>
     <item>
       <title>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
       <link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
@@ -62,6 +78,14 @@
       <category>ai</category>
     </item>
     <item>
+      <title>Hebbia gets the right answer in 40% fewer steps with GPT-6.3</title>
+      <link>https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</link>
+      <guid>https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and…</description>
+      <category>ai</category>
+    </item>
+    <item>
       <title>Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak</title>
       <link>https://openai.com/index/introducing-gpt-6-2-cyber</link>
       <guid>https://openai.com/index/introducing-gpt-6-2-cyber</guid>
@@ -110,14 +134,6 @@
       <category>ai</category>
     </item>
     <item>
-      <title>Introducing GPT-Live-1.2 with full-duplex video</title>
-      <link>https://openai.com/index/introducing-gpt-live-1-2</link>
-      <guid>https://openai.com/index/introducing-gpt-live-1-2</guid>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
-      <description>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding…</description>
-      <category>ai</category>
-    </item>
-    <item>
       <title>The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</title>
       <link>https://huggingface.co/blog/qwen4-harness-adapters</link>
       <guid>https://huggingface.co/blog/qwen4-harness-adapters</guid>
@@ -126,19 +142,19 @@
       <category>ai</category>
     </item>
     <item>
-      <title>China’s Rising Fashion Stars: From Domestic Champions to Global Challengers</title>
-      <link>https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers</link>
-      <guid>https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>For decades, international fashion companies have viewed China primarily as a major consumer market and…</description>
-      <category>consulting</category>
-    </item>
-    <item>
       <title>Leading change at a legacy institution: Lessons from the World Bank</title>
       <link>https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank</link>
       <guid>https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <description>The World Bank’s goals have profound real-world impact, from wider access to electricity to…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>China’s Rising Fashion Stars: From Domestic Champions to Global Challengers</title>
+      <link>https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers</link>
+      <guid>https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>For decades, international fashion companies have viewed China primarily as a major consumer market and…</description>
       <category>consulting</category>
     </item>
     <item>
@@ -294,14 +310,6 @@
       <category>ai</category>
     </item>
     <item>
-      <title>CEEC Moves to SAP Cloud ERP and Becomes Brazil’s First SAP GROW Fast Customer</title>
-      <link>https://news.sap.com/2026/12/ceec-moves-to-sap-cloud-erp-sap-grow-fast/</link>
-      <guid>https://news.sap.com/2026/12/ceec-moves-to-sap-cloud-erp-sap-grow-fast/</guid>
-      <pubDate>Mon, 14 Dec 2026 11:15:00 +0000</pubDate>
-      <description>CEEC joined forces with SAP AppHaus Network partner Exed Consulting for…</description>
-      <category>consulting</category>
-    </item>
-    <item>
       <title>The Dawn of Nuclear Timekeeping</title>
       <link>http://link.aps.org/doi/10.1103/Physics.19.172</link>
       <guid>http://link.aps.org/doi/10.1103/Physics.19.172</guid>
@@ -323,14 +331,6 @@
       <guid>https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/</guid>
       <pubDate>Fri, 11 Dec 2026 14:59:34 +0000</pubDate>
       <description>CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.</description>
-      <category>ai</category>
-    </item>
-    <item>
-      <title>Accurate, robust transcription for real-world audio</title>
-      <link>https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/</link>
-      <guid>https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/</guid>
-      <pubDate>Thu, 10 Dec 2026 17:06:40 +0000</pubDate>
-      <description />
       <category>ai</category>
     </item>
     <item>
