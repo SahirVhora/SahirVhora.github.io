@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T13:54:55.537827+00:00",
+  "updatedAt": "2026-12-23T21:57:13.986302+00:00",
   "sources": [
     {
       "name": "APS Physics",
@@ -13,8 +13,9 @@
       "name": "Google DeepMind",
       "category": "ai",
       "url": "https://deepmind.google/blog/rss.xml",
-      "ok": true,
-      "count": 7
+      "ok": false,
+      "count": 7,
+      "error": "ParseError"
     },
     {
       "name": "Hugging Face",
@@ -61,6 +62,39 @@
   ],
   "stories": [
     {
+      "id": "69a10536a2b6ea78",
+      "title": "Physicists use light to “see” an atom, without actually illuminating it",
+      "url": "https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223",
+      "category": "physics",
+      "source": "MIT Physics",
+      "evidence": "University reporting",
+      "published": "2026-12-23T17:30:00+00:00",
+      "excerpt": "Offering a nondestructive way to measure an atom’s quantum state, the technique could speed…",
+      "firstSeen": "2026-12-23T21:57:13.986302+00:00"
+    },
+    {
+      "id": "7c825765ca7384c2",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "category": "ai",
+      "source": "OpenAI",
+      "evidence": "Company announcement",
+      "published": "2026-12-23T00:00:00+00:00",
+      "excerpt": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "firstSeen": "2026-12-23T21:57:13.986302+00:00"
+    },
+    {
+      "id": "661cae1979c2c941",
+      "title": "2026: The year in charts—UK edition",
+      "url": "https://www.mckinsey.com/uk/our-insights/2026-the-year-in-charts-uk-edition",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-23T00:00:00+00:00",
+      "excerpt": "Nine charts paint a picture of the UK economy—including how it compares with other G7 countries on innovation and…",
+      "firstSeen": "2026-12-23T21:57:13.986302+00:00"
+    },
+    {
       "id": "485b3725f878d0a2",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -80,7 +114,8 @@
       "evidence": "Company research",
       "published": "2026-12-22T14:02:46+00:00",
       "excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "firstSeen": "2026-12-22T14:10:40.153386+00:00"
+      "firstSeen": "2026-12-22T14:10:40.153386+00:00",
+      "retained": true
     },
     {
       "id": "bcb138e2775990be",
@@ -204,17 +239,6 @@
       "firstSeen": "2026-12-21T15:33:01.196980+00:00"
     },
     {
-      "id": "8d12fe1fc95325c9",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "category": "ai",
-      "source": "OpenAI",
-      "evidence": "Company announcement",
-      "published": "2026-12-21T00:00:00+00:00",
-      "excerpt": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and…",
-      "firstSeen": "2026-12-22T14:10:40.153386+00:00"
-    },
-    {
       "id": "643084c6a9174e2f",
       "title": "The AI-Powered Future of Sales Performance Management",
       "url": "https://news.sap.com/2026/12/ai-powered-future-of-sales-performance-management/",
@@ -270,17 +294,6 @@
       "firstSeen": "2026-12-18T21:10:33.294210+00:00"
     },
     {
-      "id": "9f8a5688fd69747f",
-      "title": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
-      "url": "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-18T00:00:00+00:00",
-      "excerpt": "For decades, international fashion companies have viewed China primarily as a major consumer market and…",
-      "firstSeen": "2026-12-18T12:53:17.996468+00:00"
-    },
-    {
       "id": "7104ffd43febe372",
       "title": "Economic conditions outlook, 2026",
       "url": "https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook",
@@ -290,6 +303,17 @@
       "published": "2026-12-18T00:00:00+00:00",
       "excerpt": "Our latest survey on economic sentiment finds that technological change is increasingly top of mind for respondents—for both its potential risks…",
       "firstSeen": "2026-12-18T21:10:33.294210+00:00"
+    },
+    {
+      "id": "9f8a5688fd69747f",
+      "title": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
+      "url": "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-18T00:00:00+00:00",
+      "excerpt": "For decades, international fashion companies have viewed China primarily as a major consumer market and…",
+      "firstSeen": "2026-12-18T12:53:17.996468+00:00"
     },
     {
       "id": "26040c66e29ca444",
@@ -380,17 +404,6 @@
       "firstSeen": "2026-12-17T21:16:39.327275+00:00"
     },
     {
-      "id": "6d33514005816696",
-      "title": "Out-invent, don’t out-execute: Noubar Afeyan on turning ideas into companies",
-      "url": "https://www.mckinsey.com/industries/life-sciences/our-insights/out-invent-dont-out-execute-noubar-afeyan-on-turning-ideas-into-companies",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-17T00:00:00+00:00",
-      "excerpt": "The founder and CEO of Flagship Pioneering and cofounder and chairman of Moderna explains how…",
-      "firstSeen": "2026-12-17T21:16:39.327275+00:00"
-    },
-    {
       "id": "f2fa605e58ec3ccf",
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
@@ -399,7 +412,8 @@
       "evidence": "Company research",
       "published": "2026-12-16T20:03:38+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-18T21:10:33.294210+00:00"
+      "firstSeen": "2026-12-18T21:10:33.294210+00:00",
+      "retained": true
     },
     {
       "id": "ec20092f3711ddfa",
@@ -410,7 +424,8 @@
       "evidence": "Company research",
       "published": "2026-12-16T16:00:35+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-16T17:19:03.556793+00:00"
+      "firstSeen": "2026-12-16T17:19:03.556793+00:00",
+      "retained": true
     },
     {
       "id": "2c34d1bbda87b221",
@@ -443,7 +458,8 @@
       "evidence": "Company research",
       "published": "2026-12-15T18:01:30+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
+      "firstSeen": "2026-12-16T02:24:23.245933+00:00",
+      "retained": true
     },
     {
       "id": "eae2e5f8a61966bb",
@@ -454,7 +470,8 @@
       "evidence": "Company research",
       "published": "2026-12-15T17:53:30+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
+      "firstSeen": "2026-12-16T02:24:23.245933+00:00",
+      "retained": true
     },
     {
       "id": "bb36d927ddee9cc4",
@@ -487,7 +504,8 @@
       "evidence": "Company research",
       "published": "2026-12-15T09:55:26+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
+      "firstSeen": "2026-12-16T02:24:23.245933+00:00",
+      "retained": true
     },
     {
       "id": "cb814cf41d29dd35",
@@ -520,7 +538,8 @@
       "evidence": "Company research",
       "published": "2026-12-11T14:59:34+00:00",
       "excerpt": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "firstSeen": "2026-12-15T01:55:50.674105+00:00"
+      "firstSeen": "2026-12-15T01:55:50.674105+00:00",
+      "retained": true
     },
     {
       "id": "62b6784c18cc174c",
@@ -609,17 +628,6 @@
       "published": "2026-11-20T21:00:00+00:00",
       "excerpt": "MIT researchers combined superconducting and magnetic layers in a tiny device offering persistent memory and…",
       "firstSeen": "2026-11-20T23:07:01.062435+00:00"
-    },
-    {
-      "id": "3cbf012c5545ff09",
-      "title": "If tiny “primordial” black holes exist, here’s how we might find them",
-      "url": "https://news.mit.edu/2026/if-tiny-primordial-black-holes-exist-heres-how-we-might-find-them-1119",
-      "category": "physics",
-      "source": "MIT Physics",
-      "evidence": "University reporting",
-      "published": "2026-11-19T15:00:00+00:00",
-      "excerpt": "When engulfed by a star, the small but massive object should devour the…",
-      "firstSeen": "2026-11-19T23:36:06.715636+00:00"
     },
     {
       "id": "6b58f7f5b6967ffa",
