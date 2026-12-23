@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T22:02:28.130139+00:00",
+  "updatedAt": "2026-12-23T13:54:55.537827+00:00",
   "sources": [
     {
       "name": "APS Physics",
@@ -13,9 +13,8 @@
       "name": "Google DeepMind",
       "category": "ai",
       "url": "https://deepmind.google/blog/rss.xml",
-      "ok": false,
-      "count": 7,
-      "error": "ParseError"
+      "ok": true,
+      "count": 7
     },
     {
       "name": "Hugging Face",
@@ -81,8 +80,7 @@
       "evidence": "Company research",
       "published": "2026-12-22T14:02:46+00:00",
       "excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "firstSeen": "2026-12-22T14:10:40.153386+00:00",
-      "retained": true
+      "firstSeen": "2026-12-22T14:10:40.153386+00:00"
     },
     {
       "id": "bcb138e2775990be",
@@ -261,17 +259,6 @@
       "firstSeen": "2026-12-18T21:10:33.294210+00:00"
     },
     {
-      "id": "9f8a5688fd69747f",
-      "title": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
-      "url": "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-18T00:00:00+00:00",
-      "excerpt": "For decades, international fashion companies have viewed China primarily as a major consumer market and…",
-      "firstSeen": "2026-12-18T12:53:17.996468+00:00"
-    },
-    {
       "id": "5dea83fd90db4d29",
       "title": "Leading change at a legacy institution: Lessons from the World Bank",
       "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank",
@@ -281,6 +268,17 @@
       "published": "2026-12-18T00:00:00+00:00",
       "excerpt": "The World Bank’s goals have profound real-world impact, from wider access to electricity to…",
       "firstSeen": "2026-12-18T21:10:33.294210+00:00"
+    },
+    {
+      "id": "9f8a5688fd69747f",
+      "title": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
+      "url": "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-18T00:00:00+00:00",
+      "excerpt": "For decades, international fashion companies have viewed China primarily as a major consumer market and…",
+      "firstSeen": "2026-12-18T12:53:17.996468+00:00"
     },
     {
       "id": "7104ffd43febe372",
@@ -401,8 +399,7 @@
       "evidence": "Company research",
       "published": "2026-12-16T20:03:38+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-18T21:10:33.294210+00:00",
-      "retained": true
+      "firstSeen": "2026-12-18T21:10:33.294210+00:00"
     },
     {
       "id": "ec20092f3711ddfa",
@@ -413,8 +410,7 @@
       "evidence": "Company research",
       "published": "2026-12-16T16:00:35+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-16T17:19:03.556793+00:00",
-      "retained": true
+      "firstSeen": "2026-12-16T17:19:03.556793+00:00"
     },
     {
       "id": "2c34d1bbda87b221",
@@ -447,8 +443,7 @@
       "evidence": "Company research",
       "published": "2026-12-15T18:01:30+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00",
-      "retained": true
+      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
     },
     {
       "id": "eae2e5f8a61966bb",
@@ -459,8 +454,7 @@
       "evidence": "Company research",
       "published": "2026-12-15T17:53:30+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00",
-      "retained": true
+      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
     },
     {
       "id": "bb36d927ddee9cc4",
@@ -493,8 +487,7 @@
       "evidence": "Company research",
       "published": "2026-12-15T09:55:26+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00",
-      "retained": true
+      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
     },
     {
       "id": "cb814cf41d29dd35",
@@ -527,8 +520,7 @@
       "evidence": "Company research",
       "published": "2026-12-11T14:59:34+00:00",
       "excerpt": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "firstSeen": "2026-12-15T01:55:50.674105+00:00",
-      "retained": true
+      "firstSeen": "2026-12-15T01:55:50.674105+00:00"
     },
     {
       "id": "62b6784c18cc174c",
