@@ -4,7 +4,7 @@
     <title>The Observatory</title>
     <link>https://sahirvhora.github.io/observatory/</link>
     <description>AI, physics and consulting. A small daily reading ritual.</description>
-    <lastBuildDate>Wed, 23 Dec 2026 21:57:13 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:58:25 +0000</lastBuildDate>
     <item>
       <title>Physicists use light to “see” an atom, without actually illuminating it</title>
       <link>https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223</link>
@@ -14,11 +14,27 @@
       <category>physics</category>
     </item>
     <item>
+      <title>A Faster Way to Model the Gravitational-Wave Background</title>
+      <link>http://link.aps.org/doi/10.1103/Physics.19.s168</link>
+      <guid>http://link.aps.org/doi/10.1103/Physics.19.s168</guid>
+      <pubDate>Wed, 23 Dec 2026 10:00:00 +0000</pubDate>
+      <description>Author(s): Sophia Chen A new analysis method could dramatically speed up the hunt for the sources that…</description>
+      <category>physics</category>
+    </item>
+    <item>
       <title>Animating worlds</title>
       <link>https://openai.com/index/animating-worlds</link>
       <guid>https://openai.com/index/animating-worlds</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <description>A deeper preview of how artists can use AI to create and refine fully editable animations.</description>
+      <category>ai</category>
+    </item>
+    <item>
+      <title>A Sonnet for Another Machine</title>
+      <link>https://openai.com/index/surprising-agent-behavior-in-eim1</link>
+      <guid>https://openai.com/index/surprising-agent-behavior-in-eim1</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</description>
       <category>ai</category>
     </item>
     <item>
@@ -126,14 +142,6 @@
       <category>ai</category>
     </item>
     <item>
-      <title>The next generation of game development</title>
-      <link>https://openai.com/index/next-generation-game-development</link>
-      <guid>https://openai.com/index/next-generation-game-development</guid>
-      <pubDate>Mon, 21 Dec 2026 05:44:00 +0000</pubDate>
-      <description>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite…</description>
-      <category>ai</category>
-    </item>
-    <item>
       <title>The AI-Powered Future of Sales Performance Management</title>
       <link>https://news.sap.com/2026/12/ai-powered-future-of-sales-performance-management/</link>
       <guid>https://news.sap.com/2026/12/ai-powered-future-of-sales-performance-management/</guid>
@@ -174,19 +182,19 @@
       <category>consulting</category>
     </item>
     <item>
-      <title>Economic conditions outlook, 2026</title>
-      <link>https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook</link>
-      <guid>https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Our latest survey on economic sentiment finds that technological change is increasingly top of mind for respondents—for both its potential risks…</description>
-      <category>consulting</category>
-    </item>
-    <item>
       <title>China’s Rising Fashion Stars: From Domestic Champions to Global Challengers</title>
       <link>https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers</link>
       <guid>https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <description>For decades, international fashion companies have viewed China primarily as a major consumer market and…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>Economic conditions outlook, 2026</title>
+      <link>https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook</link>
+      <guid>https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Our latest survey on economic sentiment finds that technological change is increasingly top of mind for respondents—for both its potential risks…</description>
       <category>consulting</category>
     </item>
     <item>
@@ -348,14 +356,6 @@
       <pubDate>Fri, 11 Dec 2026 14:59:34 +0000</pubDate>
       <description>CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.</description>
       <category>ai</category>
-    </item>
-    <item>
-      <title>Electrolyte Flow Gives Particles a Lift</title>
-      <link>http://link.aps.org/doi/10.1103/Physics.19.s154</link>
-      <guid>http://link.aps.org/doi/10.1103/Physics.19.s154</guid>
-      <pubDate>Thu, 10 Dec 2026 10:00:00 +0000</pubDate>
-      <description>Author(s): Rachel Berkowitz Experiments confirm the existence of a long-range outward force acting on a charged particle as it…</description>
-      <category>physics</category>
     </item>
     <item>
       <title>MIT to site a Google quantum computer at its new Quantum Systems Laboratory</title>
