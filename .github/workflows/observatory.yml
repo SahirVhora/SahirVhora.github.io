@@ -7,7 +7,7 @@ on:
 
 permissions:
   contents: write
-  pages: write
+  actions: write
 
 concurrency:
   group: observatory-refresh
@@ -36,7 +36,7 @@ jobs:
             git pull --rebase origin main
             git push
           fi
-      - name: Request Pages rebuild
+      - name: Trigger Pages deployment
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh api --method POST repos/${{ github.repository }}/pages/builds
+        run: gh workflow run deploy.yml -R ${{ github.repository }} --ref main
