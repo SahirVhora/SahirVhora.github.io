@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T13:55:47.017785+00:00",
+  "updatedAt": "2026-12-25T15:42:11.745611+00:00",
   "sources": [
     {
       "name": "APS Physics",
@@ -292,17 +292,6 @@
       "firstSeen": "2026-12-18T21:10:33.294210+00:00"
     },
     {
-      "id": "9f8a5688fd69747f",
-      "title": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
-      "url": "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-18T00:00:00+00:00",
-      "excerpt": "For decades, international fashion companies have viewed China primarily as a major consumer market and…",
-      "firstSeen": "2026-12-18T12:53:17.996468+00:00"
-    },
-    {
       "id": "5dea83fd90db4d29",
       "title": "Leading change at a legacy institution: Lessons from the World Bank",
       "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank",
@@ -323,6 +312,17 @@
       "published": "2026-12-18T00:00:00+00:00",
       "excerpt": "Our latest survey on economic sentiment finds that technological change is increasingly top of mind for respondents—for both its potential risks…",
       "firstSeen": "2026-12-18T21:10:33.294210+00:00"
+    },
+    {
+      "id": "9f8a5688fd69747f",
+      "title": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
+      "url": "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-18T00:00:00+00:00",
+      "excerpt": "For decades, international fashion companies have viewed China primarily as a major consumer market and…",
+      "firstSeen": "2026-12-18T12:53:17.996468+00:00"
     },
     {
       "id": "26040c66e29ca444",
