@@ -191,9 +191,9 @@ h1{font-weight:400;letter-spacing:-.055em;line-height:1.04;font-size:clamp(44px,
 <div class="section view">
   <div class="section-header">
     <h2 id="tools">Architecture tools in practice</h2>
-    
+
   </div>
-  <p class="catalog-intro">These open-source SuccessFactors projects show how I turn recurring delivery questions into repeatable checks. Start with Config Compare for tenant differences, Position Integrity Checker for organisational data, or Impact Brief for release planning.</p><div class="card-grid">
+  <p class="catalog-intro">These open-source SuccessFactors projects show how I turn recurring delivery questions into repeatable checks. Start with SF Change Ledger for configuration differences, Position Integrity Checker for organisational data, or Impact Brief for release planning.</p><div class="card-grid">
 
     <div class="card">
       <img class="card-img" src="images/sf-compass.png" alt="SF Compass screenshot" loading="lazy">
@@ -205,13 +205,13 @@ h1{font-weight:400;letter-spacing:-.055em;line-height:1.04;font-size:clamp(44px,
       </div>
     </div>
 
-    <div class="card" id="release">
-      <img class="card-img" src="images/sf-release-update.png" alt="Release Tracker screenshot" loading="lazy">
+    <div class="card" id="config">
+      <img class="card-img" src="images/sf-change-ledger.png" alt="SF Change Ledger screenshot" loading="lazy">
       <div class="card-body">
-        <h3>Release Tracker</h3>
-        <div class="desc">Review half-yearly SuccessFactors releases and use impact summaries to prioritise testing.</div>
-        <div class="tags"><span>Python</span><span>Playwright</span><span>HTML</span></div>
-        <div class="links"><a href="https://github.com/SahirVhora/sf-release-update">Source code</a> <a href="https://sahirvhora.github.io/sf-release-update/">Open tool ↗</a></div>
+        <h3>SF Change Ledger</h3>
+        <div class="desc">Compare SuccessFactors configuration snapshots, score regression risk, and generate audit-ready change packs.</div>
+        <div class="tags"><span>Python</span><span>Flask</span><span>HTML</span></div>
+        <div class="links"><a href="https://github.com/SahirVhora/sf-change-ledger">Source code</a> <a href="https://sahirvhora.github.io/sf-change-ledger/">Open tool ↗</a></div>
       </div>
     </div>
 
@@ -235,16 +235,6 @@ h1{font-weight:400;letter-spacing:-.055em;line-height:1.04;font-size:clamp(44px,
       </div>
     </div>
 
-    <div class="card" id="config">
-      <img class="card-img" src="images/sf-config-compare.png" alt="Config Compare screenshot" loading="lazy">
-      <div class="card-body">
-        <h3>Config Compare</h3>
-        <div class="desc">Compare metadata and picklists across tenants. Diff reports for before/after change tracking.</div>
-        <div class="tags"><span>Python</span><span>HTML</span></div>
-        <div class="links"><a href="https://github.com/SahirVhora/sf-config-compare">Source code</a> <a href="https://sahirvhora.github.io/sf-config-compare/">View demo ↗</a></div>
-      </div>
-    </div>
-
     <div class="card">
       <img class="card-img" src="images/sf-impact-brief.png" alt="Impact Brief screenshot" loading="lazy">
       <div class="card-body">
@@ -256,42 +246,12 @@ h1{font-weight:400;letter-spacing:-.055em;line-height:1.04;font-size:clamp(44px,
     </div>
 
     <div class="card">
-      <img class="card-img" src="images/sf-pay-transparency.png" alt="Pay Transparency screenshot" loading="lazy">
-      <div class="card-body">
-        <h3>Pay Transparency</h3>
-        <div class="desc">EU Pay Transparency Directive readiness. Pay range disclosure, Article 9 reporting, evidence workflows.</div>
-        <div class="tags"><span>Python</span><span>HTML</span><span>EU</span></div>
-        <div class="links"><a href="https://github.com/SahirVhora/sf-pay-transparency">Source code</a> <a href="https://sahirvhora.github.io/sf-pay-transparency/">View demo ↗</a></div>
-      </div>
-    </div>
-
-    <div class="card">
-      <img class="card-img" src="images/sf-agent-workforce.png" alt="SF Agent Workforce screenshot" loading="lazy">
-      <div class="card-body">
-        <h3>Agent Workforce</h3>
-        <div class="desc">Govern AI agents in SuccessFactors like workers. Data model, 15 checks mapped to the EU AI Act, free HR audit checklist.</div>
-        <div class="tags"><span>Python</span><span>EU AI Act</span><span>MDF</span></div>
-        <div class="links"><a href="https://github.com/SahirVhora/sf-agent-workforce">Source code</a> <a href="https://sahirvhora.github.io/sf-agent-workforce/">Open tool ↗</a></div>
-      </div>
-    </div>
-
-    <div class="card">
       <img class="card-img" src="images/sf-value-navigator.png" alt="Value Navigator screenshot" loading="lazy">
       <div class="card-body">
         <h3>Value Navigator</h3>
         <div class="desc">Interactive consulting framework for EC, Compensation, and Performance & Goals value realisation.</div>
         <div class="tags"><span>HTML</span><span>JS</span></div>
         <div class="links"><a href="https://github.com/SahirVhora/sf-value-navigator">Source code</a> <a href="https://sahirvhora.github.io/sf-value-navigator/">View demo ↗</a></div>
-      </div>
-    </div>
-
-    <div class="card">
-      <img class="card-img" src="images/sf-agent-skills.png" alt="Agent Skills screenshot" loading="lazy">
-      <div class="card-body">
-        <h3>Agent Skills</h3>
-        <div class="desc">AI skills for SF consultants: config health, migration readiness, position audit, HR transformation workflows.</div>
-        <div class="tags"><span>AI</span><span>Skills</span></div>
-        <div class="links"><a href="https://github.com/SahirVhora/sf-agent-skills">Source code</a> <a href="https://sahirvhora.github.io/sf-agent-skills/">Site &rarr;</a></div>
       </div>
     </div>
 
@@ -306,20 +266,16 @@ h1{font-weight:400;letter-spacing:-.055em;line-height:1.04;font-size:clamp(44px,
     <h2 id="projects">Beyond HR technology</h2>
   </div>
   <div class="project-list">
+    <a href="https://sahirvhora.github.io/learning-hub/" class="project-item">
+      <div class="left"><span class="emoji">📚</span><div><div class="name">StudySpark Learning Hub</div><div class="brief">Unified KS2 learning suite — daily drills, Word Workout, printable worksheets, Year 4 SATs &amp; Weekly Practice Packs</div></div></div>
+      <span class="arrow">&rarr;</span>
+    </a>
+    <a href="https://sahirvhora.github.io/uk-postcode-checker" class="project-item">
+      <div class="left"><span class="emoji">🏡</span><div><div class="name">UK Property Suite</div><div class="brief">UK postcode area intelligence, comparison, shortlist, Home Finder/SDLT, ONS Census &amp; Buyer Dossier</div></div></div>
+      <span class="arrow">&rarr;</span>
+    </a>
     <a href="https://sahirvhora.github.io/ai-yesterday" class="project-item">
       <div class="left"><span class="emoji">🤖</span><div><div class="name">AI Yesterday</div><div class="brief">Daily AI briefing - plain-English summaries of yesterday's AI news</div></div></div>
-      <span class="arrow">&rarr;</span>
-    </a>
-    <a href="https://sahirvhora.github.io/starlearn" class="project-item">
-      <div class="left"><span class="emoji">📚</span><div><div class="name">StarLearn</div><div class="brief">Free UK primary school learning - 494 topics, Years 4-6</div></div></div>
-      <span class="arrow">&rarr;</span>
-    </a>
-    <a href="https://sahirvhora.github.io/year4-prep" class="project-item">
-      <div class="left"><span class="emoji">✏️</span><div><div class="name">Year 4 Prep</div><div class="brief">SATs practice papers - 36 verified PDFs, auto-updated weekly</div></div></div>
-      <span class="arrow">&rarr;</span>
-    </a>
-    <a href="https://github.com/SahirVhora/worksheet-generator" class="project-item">
-      <div class="left"><span class="emoji">📝</span><div><div class="name">Worksheet Generator</div><div class="brief">Print SATs-style worksheets - Maths, Reading, SPaG</div></div></div>
       <span class="arrow">&rarr;</span>
     </a>
 
