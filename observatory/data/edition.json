@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T21:57:55.910501+00:00",
+  "updatedAt": "2026-12-26T13:14:39.471283+00:00",
   "sources": [
     {
       "name": "APS Physics",
@@ -292,17 +292,6 @@
       "firstSeen": "2026-12-18T21:10:33.294210+00:00"
     },
     {
-      "id": "5dea83fd90db4d29",
-      "title": "Leading change at a legacy institution: Lessons from the World Bank",
-      "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-18T00:00:00+00:00",
-      "excerpt": "The World Bank’s goals have profound real-world impact, from wider access to electricity to…",
-      "firstSeen": "2026-12-18T21:10:33.294210+00:00"
-    },
-    {
       "id": "9f8a5688fd69747f",
       "title": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
       "url": "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
@@ -312,6 +301,17 @@
       "published": "2026-12-18T00:00:00+00:00",
       "excerpt": "For decades, international fashion companies have viewed China primarily as a major consumer market and…",
       "firstSeen": "2026-12-18T12:53:17.996468+00:00"
+    },
+    {
+      "id": "5dea83fd90db4d29",
+      "title": "Leading change at a legacy institution: Lessons from the World Bank",
+      "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-18T00:00:00+00:00",
+      "excerpt": "The World Bank’s goals have profound real-world impact, from wider access to electricity to…",
+      "firstSeen": "2026-12-18T21:10:33.294210+00:00"
     },
     {
       "id": "7104ffd43febe372",
