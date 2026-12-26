@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="One Rollout, Two Payroll Calendars">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07101d"/>
+      <stop offset="100%" stop-color="#152338"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <rect x="9" y="16" width="20" height="24" rx="4" fill="#101927" stroke="#60a5fa" stroke-width="2.5"/>
+  <path d="M9 23H29" stroke="#60a5fa" stroke-width="3"/>
+  <rect x="14" y="28" width="4" height="4" rx="1" fill="#60a5fa"/>
+  <rect x="20" y="28" width="4" height="4" rx="1" fill="#edf4ff" opacity="0.7"/>
+  <rect x="35" y="24" width="20" height="24" rx="4" fill="#101927" stroke="#34d399" stroke-width="2.5"/>
+  <path d="M35 31H55" stroke="#34d399" stroke-width="3"/>
+  <rect x="40" y="36" width="4" height="4" rx="1" fill="#34d399"/>
+  <rect x="46" y="36" width="4" height="4" rx="1" fill="#edf4ff" opacity="0.7"/>
+  <path d="M26 22C31 15 38 15 43 21" fill="none" stroke="#fbbf24" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M39 20L43 21L42 17" fill="none" stroke="#fbbf24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M38 44C33 50 26 50 21 43" fill="none" stroke="#fbbf24" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M25 44L21 43L22 47" fill="none" stroke="#fbbf24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
