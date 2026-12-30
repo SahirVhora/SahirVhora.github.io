@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T22:43:26.522149+00:00",
+  "updatedAt": "2026-12-30T14:26:07.403851+00:00",
   "sources": [
     {
       "name": "APS Physics",
@@ -13,9 +13,8 @@
       "name": "Google DeepMind",
       "category": "ai",
       "url": "https://deepmind.google/blog/rss.xml",
-      "ok": false,
-      "count": 7,
-      "error": "ParseError"
+      "ok": true,
+      "count": 7
     },
     {
       "name": "Hugging Face",
@@ -81,8 +80,7 @@
       "evidence": "Company research",
       "published": "2026-12-27T14:50:31+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-28T16:48:11.592485+00:00",
-      "retained": true
+      "firstSeen": "2026-12-28T16:48:11.592485+00:00"
     },
     {
       "id": "69a10536a2b6ea78",
@@ -159,8 +157,7 @@
       "evidence": "Company research",
       "published": "2026-12-22T14:02:46+00:00",
       "excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "firstSeen": "2026-12-22T14:10:40.153386+00:00",
-      "retained": true
+      "firstSeen": "2026-12-22T14:10:40.153386+00:00"
     },
     {
       "id": "bcb138e2775990be",
@@ -328,17 +325,6 @@
       "firstSeen": "2026-12-18T21:10:33.294210+00:00"
     },
     {
-      "id": "9f8a5688fd69747f",
-      "title": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
-      "url": "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
-      "category": "consulting",
-      "source": "McKinsey",
-      "evidence": "Consulting perspective",
-      "published": "2026-12-18T00:00:00+00:00",
-      "excerpt": "For decades, international fashion companies have viewed China primarily as a major consumer market and…",
-      "firstSeen": "2026-12-18T12:53:17.996468+00:00"
-    },
-    {
       "id": "7104ffd43febe372",
       "title": "Economic conditions outlook, 2026",
       "url": "https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook",
@@ -348,6 +334,17 @@
       "published": "2026-12-18T00:00:00+00:00",
       "excerpt": "Our latest survey on economic sentiment finds that technological change is increasingly top of mind for respondents—for both its potential risks…",
       "firstSeen": "2026-12-18T21:10:33.294210+00:00"
+    },
+    {
+      "id": "9f8a5688fd69747f",
+      "title": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
+      "url": "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
+      "category": "consulting",
+      "source": "McKinsey",
+      "evidence": "Consulting perspective",
+      "published": "2026-12-18T00:00:00+00:00",
+      "excerpt": "For decades, international fashion companies have viewed China primarily as a major consumer market and…",
+      "firstSeen": "2026-12-18T12:53:17.996468+00:00"
     },
     {
       "id": "26040c66e29ca444",
@@ -416,15 +413,15 @@
       "firstSeen": "2026-12-18T12:53:17.996468+00:00"
     },
     {
-      "id": "06a43b8d6e043d5f",
-      "title": "Beyond the balance sheet: Technology is reshaping commercial deposits",
-      "url": "https://www.mckinsey.com/industries/financial-services/our-insights/beyond-the-balance-sheet-technology-is-reshaping-commercial-deposits",
+      "id": "6d33514005816696",
+      "title": "Out-invent, don’t out-execute: Noubar Afeyan on turning ideas into companies",
+      "url": "https://www.mckinsey.com/industries/life-sciences/our-insights/out-invent-dont-out-execute-noubar-afeyan-on-turning-ideas-into-companies",
       "category": "consulting",
       "source": "McKinsey",
       "evidence": "Consulting perspective",
       "published": "2026-12-17T00:00:00+00:00",
-      "excerpt": "As technology transforms corporate liquidity, banks will need to move beyond deposit-centric strategies and compete for…",
-      "firstSeen": "2026-12-17T21:16:39.327275+00:00"
+      "excerpt": "The founder and CEO of Flagship Pioneering and cofounder and chairman of Moderna explains how…",
+      "firstSeen": "2026-12-30T14:26:07.403851+00:00"
     },
     {
       "id": "f2fa605e58ec3ccf",
@@ -435,8 +432,7 @@
       "evidence": "Company research",
       "published": "2026-12-16T20:03:38+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-18T21:10:33.294210+00:00",
-      "retained": true
+      "firstSeen": "2026-12-18T21:10:33.294210+00:00"
     },
     {
       "id": "ec20092f3711ddfa",
@@ -447,8 +443,7 @@
       "evidence": "Company research",
       "published": "2026-12-16T16:00:35+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-16T17:19:03.556793+00:00",
-      "retained": true
+      "firstSeen": "2026-12-16T17:19:03.556793+00:00"
     },
     {
       "id": "2c34d1bbda87b221",
@@ -481,8 +476,7 @@
       "evidence": "Company research",
       "published": "2026-12-15T18:01:30+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00",
-      "retained": true
+      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
     },
     {
       "id": "eae2e5f8a61966bb",
@@ -493,8 +487,7 @@
       "evidence": "Company research",
       "published": "2026-12-15T17:53:30+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00",
-      "retained": true
+      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
     },
     {
       "id": "bb36d927ddee9cc4",
@@ -527,8 +520,7 @@
       "evidence": "Company research",
       "published": "2026-12-15T09:55:26+00:00",
       "excerpt": "",
-      "firstSeen": "2026-12-16T02:24:23.245933+00:00",
-      "retained": true
+      "firstSeen": "2026-12-16T02:24:23.245933+00:00"
     },
     {
       "id": "cb814cf41d29dd35",
