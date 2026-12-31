@@ -4,7 +4,15 @@
     <title>The Observatory</title>
     <link>https://sahirvhora.github.io/observatory/</link>
     <description>AI, physics and consulting. A small daily reading ritual.</description>
-    <lastBuildDate>Thu, 31 Dec 2026 14:38:08 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 22:40:51 +0000</lastBuildDate>
+    <item>
+      <title>Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data</title>
+      <link>https://huggingface.co/blog/agentic-resource-discovery</link>
+      <guid>https://huggingface.co/blog/agentic-resource-discovery</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description />
+      <category>ai</category>
+    </item>
     <item>
       <title>Five ecommerce trends in 2027: How agentic AI will reshape the way we shop</title>
       <link>https://www.mckinsey.com/cn/our-insights/our-insights/five-ecommerce-trends-in-2027-how-agentic-ai-will-reshape-the-way-we-shop</link>
@@ -198,19 +206,19 @@
       <category>consulting</category>
     </item>
     <item>
-      <title>China’s Rising Fashion Stars: From Domestic Champions to Global Challengers</title>
-      <link>https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers</link>
-      <guid>https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>For decades, international fashion companies have viewed China primarily as a major consumer market and…</description>
-      <category>consulting</category>
-    </item>
-    <item>
       <title>Economic conditions outlook, 2026</title>
       <link>https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook</link>
       <guid>https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <description>Our latest survey on economic sentiment finds that technological change is increasingly top of mind for respondents—for both its potential risks…</description>
+      <category>consulting</category>
+    </item>
+    <item>
+      <title>China’s Rising Fashion Stars: From Domestic Champions to Global Challengers</title>
+      <link>https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers</link>
+      <guid>https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>For decades, international fashion companies have viewed China primarily as a major consumer market and…</description>
       <category>consulting</category>
     </item>
     <item>
@@ -241,14 +249,6 @@
       <title>Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness</title>
       <link>https://huggingface.co/blog/mapping-evaluation-ecosystem</link>
       <guid>https://huggingface.co/blog/mapping-evaluation-ecosystem</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description />
-      <category>ai</category>
-    </item>
-    <item>
-      <title>SmolSwarm: learning to collaborate through self-distillation</title>
-      <link>https://huggingface.co/blog/smolswarm</link>
-      <guid>https://huggingface.co/blog/smolswarm</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <description />
       <category>ai</category>
